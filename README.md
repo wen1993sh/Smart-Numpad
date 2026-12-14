@@ -1,6 +1,8 @@
 # Smart-Numpad
 DIY 智能数字小键盘，包含硬件设计、固件、屏幕交互及PCB工程
 
+[路线图](01_Docs/Numpad_Roadmap.md) · [V0.1 麦克风实验](03_Prototype/V0.1/01_V0_Mic.md) · [屏幕交互](06_UI/Numpad_Screen_Interaction.md) · [交接包索引](01_Docs/Handoff.md)
+
 **从这里继续** → [当前进度](PROGRESS.md) · [面包板练习](03_Prototype/README.md) · [硬件清单](02_Hardware/README.md)
 
 | 目录 | 内容 |
