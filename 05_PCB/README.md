@@ -1,6 +1,6 @@
 # PCB V1 工程验证版
 
-[设计输入](Design-V1.md) · [核心 BOM](BOM-V1.csv) · [引脚表](GPIO-V1.csv) · [矩阵](Matrix-V1.csv)
+[设计输入](Design-V1.md) · [电源与限流](Power-V1.md) · [预算表](Power-V1.csv) · [核心 BOM](BOM-V1.csv) · [引脚表](GPIO-V1.csv) · [矩阵](Matrix-V1.csv)
 
 [面包板 A–C](../03_Prototype/README.md)通过后开始正式设计。成熟电路沿用参考设计，不另购矩阵、二极管或灯珠做面包板实验。
 

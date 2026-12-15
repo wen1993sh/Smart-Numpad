@@ -3,4 +3,4 @@ ROW0,NumLock,Divide,Multiply,Voice
 ROW1,7,8,9,Minus
 ROW2,4,5,6,Plus
 ROW3,1,2,3,Enter
-ROW4,0,Backspace,Decimal,NC
+ROW4,0,Backspace,Decimal,ENC_SW

@@ -1,6 +1,7 @@
 GPIO,网络,用途
 1,BAT_SENSE,ADC1电池分压采样
 2,VBUS_DET,经掉电隔离的USB存在检测
+3,CHG_EN2,复位外部下拉；启动后用于USB挂起
 4,MIC_BCLK,I2S时钟
 5,MIC_WS,I2S字选择
 6,MIC_SD,I2S数据输入
@@ -22,7 +23,7 @@ GPIO,网络,用途
 38,COL1,矩阵列
 39,COL2,矩阵列
 40,COL3,矩阵列
-41,ENC_SW,旋钮按压独立输入
+41,CHG_EN1,外部下拉；USB配置后切换输入限流
 42,RGB_DATA,经U5到首灯
 43,UART_TX,调试焊盘
 44,UART_RX,调试焊盘
