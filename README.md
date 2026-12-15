@@ -5,7 +5,7 @@ DIY 智能数字小键盘，包含硬件设计、固件、屏幕交互及PCB工�
 
 **2026-12-15 台架** · [三键和旋钮接线](02_Hardware/Bench.md) · [固件及 Windows 工具](04_Firmware/README.md) · [测试记录](03_Prototype/V1/Results.md)
 
-**从这里继续** → [当前进度](PROGRESS.md) · [面包板练习](03_Prototype/README.md) · [硬件清单](02_Hardware/README.md)
+**从这里继续** → [当前进度](PROGRESS.md) · [面包板测试计划](03_Prototype/README.md) · [硬件清单](02_Hardware/README.md)
 
 | 目录 | 内容 |
 | --- | --- |
