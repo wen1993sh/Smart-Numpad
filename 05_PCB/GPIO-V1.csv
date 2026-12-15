@@ -1,0 +1,30 @@
+GPIO,网络,用途
+1,BAT_SENSE,ADC1电池分压采样
+2,VBUS_DET,经掉电隔离的USB存在检测
+4,MIC_BCLK,I2S时钟
+5,MIC_WS,I2S字选择
+6,MIC_SD,I2S数据输入
+7,ROW0,矩阵行
+8,ROW1,矩阵行
+9,ROW2,矩阵行
+10,LCD_CS,片选
+11,LCD_MOSI,数据
+12,LCD_SCLK,时钟
+13,ENC_A,旋钮A
+14,ENC_B,旋钮B
+15,LCD_RST,复位
+16,LCD_DC,命令数据选择
+17,ROW3,矩阵行
+18,ROW4,矩阵行
+19,USB_DM,原生USB D-
+20,USB_DP,原生USB D+
+21,COL0,矩阵列
+38,COL1,矩阵列
+39,COL2,矩阵列
+40,COL3,矩阵列
+41,ENC_SW,旋钮按压独立输入
+42,RGB_DATA,经U5到首灯
+43,UART_TX,调试焊盘
+44,UART_RX,调试焊盘
+47,RGB_EN,控制5V升压使能默认下拉
+48,LCD_BLK,低关背光
