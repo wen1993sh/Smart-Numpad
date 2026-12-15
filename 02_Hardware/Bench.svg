@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 874" width="1140" height="874" role="img" aria-labelledby="title desc">
+<title id="title">三键、旋钮与麦克风台架接线</title>
+<desc id="desc">开发板正面朝上，天线在上。旋钮从绿色底面看，三脚朝下。负轨四个连续孔为示例。</desc>
+<style>
+text{font-family:'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#173248;font-size:19px}
+.head{font-size:24px;font-weight:700}.big{font-size:30px;font-weight:700}.small{font-size:16px}
+.panel{fill:white;stroke:#cbd9e2;stroke-width:2}.wire{fill:none;stroke:#14806e;stroke-width:4}
+.gnd{stroke:#326aa0;stroke-width:4;fill:none}.port{fill:#e0edf8}.note{fill:#7a4415}
+</style>
+<rect width="1140" height="874" fill="#f3f7fa"/>
+<text x="38" y="50" class="big">Smart Numpad　·　三键台架</text>
+<text x="1100" y="48" text-anchor="end">2026-12-15　｜　断电接线</text>
+<rect class="panel" x="30" y="78" width="520" height="373" rx="16"/>
+<text class="head" x="54" y="119">01　I²S 麦克风</text>
+<text x="54" y="151" class="small">按模块丝印逐线连接，左右两列为功能对照</text>
+<text x="62" y="190">模块</text><text x="460" y="190" text-anchor="end">ESP32-S3</text>
+<g transform="translate(0 224)"><text x="62">VDD / VCC</text><path d="M205 -6H360" stroke="#bc5528" stroke-width="4"/><circle cx="205" cy="-6" r="5" fill="#bc5528"/><circle cx="360" cy="-6" r="5" fill="#bc5528"/><text x="462" text-anchor="end">3V3</text></g>
+<g transform="translate(0 262)"><text x="62">GND</text><path d="M205 -6H360" stroke="#326aa0" stroke-width="4"/><circle cx="205" cy="-6" r="5" fill="#326aa0"/><circle cx="360" cy="-6" r="5" fill="#326aa0"/><text x="462" text-anchor="end">GND</text></g>
+<g transform="translate(0 300)"><text x="62">L/R</text><path d="M205 -6H360" stroke="#326aa0" stroke-width="4"/><circle cx="205" cy="-6" r="5" fill="#326aa0"/><circle cx="360" cy="-6" r="5" fill="#326aa0"/><text x="462" text-anchor="end">GND</text></g>
+<g transform="translate(0 338)"><text x="62">SCK</text><path d="M205 -6H360" stroke="#14806e" stroke-width="4"/><circle cx="205" cy="-6" r="5" fill="#14806e"/><circle cx="360" cy="-6" r="5" fill="#14806e"/><text x="462" text-anchor="end">G4</text></g>
+<g transform="translate(0 376)"><text x="62">WS</text><path d="M205 -6H360" stroke="#14806e" stroke-width="4"/><circle cx="205" cy="-6" r="5" fill="#14806e"/><circle cx="360" cy="-6" r="5" fill="#14806e"/><text x="462" text-anchor="end">G5</text></g>
+<g transform="translate(0 414)"><text x="62">SD</text><path d="M205 -6H360" stroke="#14806e" stroke-width="4"/><circle cx="205" cy="-6" r="5" fill="#14806e"/><circle cx="360" cy="-6" r="5" fill="#14806e"/><text x="462" text-anchor="end">G6</text></g>
+<rect class="panel" x="570" y="78" width="540" height="373" rx="16"/>
+<text class="head" x="594" y="119">02　红轴与公共地</text>
+<text class="small" x="594" y="151">每颗轴夹两只金属脚，内部上拉，按下接地</text>
+<g transform="translate(0 203)"><text x="608">G7</text><path class="wire" d="M657 -7H750"/><rect x="750" y="-28" width="126" height="42" rx="8" fill="#e1f4ed"/><text x="813" text-anchor="middle">1　黑夹</text><path class="gnd" d="M876 -7H952"/><text x="965">GND 直连</text></g>
+<g transform="translate(0 257)"><text x="608">G8</text><path class="wire" d="M657 -7H750"/><rect x="750" y="-28" width="126" height="42" rx="8" fill="#e1f4ed"/><text x="813" text-anchor="middle">2　蓝夹</text><path class="gnd" d="M876 -7H952"/><text x="965">负轨 ②</text></g>
+<g transform="translate(0 311)"><text x="608">G9</text><path class="wire" d="M657 -7H750"/><rect x="750" y="-28" width="126" height="42" rx="8" fill="#e1f4ed"/><text x="813" text-anchor="middle">+　绿夹</text><path class="gnd" d="M876 -7H952"/><text x="965">负轨 ③</text></g>
+<text x="594" y="367">MB-102 蓝色 − 轨，同一段连续四孔示例</text>
+<path class="gnd" d="M607 394H1070"/>
+<circle cx="657" cy="394" r="8" fill="#326aa0"/><text x="657" y="428" text-anchor="middle" class="small">① 板 GND</text>
+<circle cx="778" cy="394" r="8" fill="#326aa0"/><text x="778" y="428" text-anchor="middle" class="small">② 轴 2</text>
+<circle cx="899" cy="394" r="8" fill="#326aa0"/><text x="899" y="428" text-anchor="middle" class="small">③ 轴 +</text>
+<circle cx="1020" cy="394" r="8" fill="#326aa0"/><text x="1020" y="428" text-anchor="middle" class="small">④ 旋钮 C</text>
+<rect class="panel" x="30" y="475" width="520" height="319" rx="16"/>
+<text x="54" y="516" class="head">03　EC11E15244G1</text>
+<text x="54" y="551">绿色底面朝你，金属轴背向你</text>
+<rect x="79" y="613" width="195" height="83" rx="13" fill="#136850"/>
+<path d="M121 613V582 M231 613V582" stroke="#8795a2" stroke-width="9"/>
+<text x="299" y="591" class="small">上排两脚：按压，暂不接</text>
+<text x="299" y="648" class="small">两侧固定片不接线</text>
+<text x="299" y="685" class="small">中脚 C 接负轨 ④</text>
+<text x="299" y="729" class="small">方向从金属轴一面判断</text>
+<path d="M106 696v43" stroke="#14806e" stroke-width="8"/><text x="106" y="767" text-anchor="middle">G13</text>
+<path d="M177 696v43" stroke="#326aa0" stroke-width="8"/><text x="177" y="767" text-anchor="middle">GND</text>
+<path d="M248 696v43" stroke="#14806e" stroke-width="8"/><text x="248" y="767" text-anchor="middle">G14</text>
+<rect class="panel" x="570" y="475" width="540" height="319" rx="16"/>
+<text x="594" y="516" class="head">04　双 USB-C 开发板正面</text>
+<text x="594" y="552">天线在上，接口在下，左排从上往下读</text>
+<text x="594" y="593">3V3 · 3V3 · RST · G4 · G5 · G6 · G7</text>
+<text x="594" y="628">G15 · G16 · G17 · G18 · G8 · G3 · G46</text>
+<text x="594" y="663">G9 · G10 · G11 · G12 · G13 · G14 · 5V · GND</text>
+<text x="594" y="699" class="small">本板 G8 与 G9 不相邻，地线可用其他 GND 脚</text>
+<rect class="port" x="595" y="721" width="232" height="49" rx="8"/><rect class="port" x="846" y="721" width="241" height="49" rx="8"/>
+<text x="711" y="753" text-anchor="middle">左 OTG · USB 收音</text><text x="966" y="753" text-anchor="middle">右 UART · 烧录配网</text>
+<text x="40" y="841" class="note">按键和旋钮触点不接电源。麦克风供电仅接 3V3。麦克风、按键和旋钮共地，勿将 5V 当作 GND。</text>
+</svg>

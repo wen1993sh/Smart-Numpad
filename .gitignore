@@ -7,3 +7,26 @@ Thumbs.db
 .DS_Store
 .pio/
 __pycache__/
+
+# Local devices, credentials, backups, audio and toolchains
+.local-test/
+.idf-local/
+.venv/
+*.wav
+*.pcm
+*.raw
+*.bin
+*.elf
+*.map
+*.log
+*.py[cod]
+*.pfx
+*.p12
+board.ip
+sdkconfig
+sdkconfig.old
+build/
+build-*/
+managed_components/
+.vscode/
+.idea/
