@@ -25,23 +25,22 @@
 
 屏幕顺序为 GND、3V3、12、11、15、16、10、48。最后一脚 BLK 台架悬空，正式板拟通过开漏拉低关背光。旋钮 A/B 用 13/14，按压经 D20 接 ROW4/COL3，GPIO41 改作 CHG_EN1。按键 7–9 改作行线，旧台架的加号切换映射不直接用于成品。
 
-## MIC1 · 指定 INMP441
+## MIC1 · ICS-43434（C5656610）
 
-采用 INMP441ACEZ-R7 裸器件，按[TDK 数据表](https://product.tdk.com.cn/system/files/dam/doc/product/sw_piezo/mic/mems-mic/data_sheet/inmp441.pdf)核对封装和底视方向。台架只确认接口兼容，不能据此认定裸芯片来源。
+2026-12-16 用户确认 V1 使用停产余料，替代 INMP441。用户提供的嘉立创国内截图显示 5616 颗、标准型 SMT 专用，单颗档 25.97 元。仅代表查询时库存，未锁料。下单前复核可用量、批次、追溯及工艺。[TDK DS-000069 v1.2](https://product.tdk.com/system/files/dam/doc/product/sw_piezo/mic/mems-mic/data_sheet/ds-000069-ics-43434-v1.2.pdf) · [停产记录](https://www.digikey.com/en/products/detail/tdk-invensense/ics-43434/6140298)
 
 | 脚 | 网络 | 接线 |
 |---|---|---|
-| 1 SCK | MIC_BCLK | GPIO4 输出 |
-| 2 SD | MIC_SD | GPIO6 输入，100 kΩ 下拉 |
-| 3 WS | MIC_WS | GPIO5 输出 |
-| 4 L/R | GND | 左声道 |
-| 5、6、9 | GND | 全部接地 |
-| 7 VDD | 3V3 | 100 nF 紧靠 7 与 6 |
-| 8 CHIPEN | 3V3 | 保持使能，停时钟待机 |
+| 1 WS | MIC_WS | GPIO5 输出 |
+| 2 LR | GND | 固定左声道 |
+| 3 GND | GND | 声孔周围四段同号焊盘 |
+| 4 SCK | MIC_BCLK | GPIO4 输出 |
+| 5 VDD | 3V3 | CMIC1 100 nF 就近接地 |
+| 6 SD | MIC_SD | GPIO6 输入，RMIC1 100 kΩ 下拉 |
 
-16 kHz × 2 槽 × 32 位 = 1.024 MHz，落在 0.5–3.2 MHz 范围。首次上电按 2^18 个 SCK 周期预留约 256 ms，现有 10 帧预热约 200 ms，正式固件需核对首次有效采样。底部声孔对准 PCB 非金属化开孔和壳体声道，避开轴座、升压电感及灯珠，交付贴片厂确认防堵孔工艺。
+无 CHIPEN。每帧两个 32 位槽，24 位 I²S。无线 16 kHz 对应 1.024 MHz 低功耗模式，USB 48 kHz 对应 3.072 MHz 高性能模式。停用时停止 SCK 和 WS 并保持低电平。原台架结果保留，首板核对开机有效帧、声道、位对齐、底噪及增益。
 
-**供料风险**　[原厂停产通知存档](https://www.ic-components.nl/files/44/INMP441ACEZ-R7.pdf)覆盖该订货号。锁定封装前确认可追溯余料、贴装方式和批次，不擅自换型。缺料时先评估已有模块的结构空间和接线，不默认采购。
+项目派生封装 NP_D060 保留 C5656610 的焊盘与方向。按原厂图 13 和声孔建议（至少 0.5 mm），第 12 层圆形开口由直径 0.40 调至 0.60 mm，局部中心 (+0.786, 0) mm。底视引脚图与板顶视注意镜像，1 脚在库顶视左下。G2 需复核开口加工属性、四段地焊盘及钢网，声孔禁上锡。避开轴座、灯珠及升压电感。未进行板级开孔或布局。
 
 ## 电源与 USB-C 草案
 

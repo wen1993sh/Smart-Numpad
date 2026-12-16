@@ -4,7 +4,7 @@
 
 ## 本版决定
 
-采用 [ESP32-S3-WROOM-1-N16R8](https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf) 和指定的 INMP441。沿用台架存储配置与 I²S 接口。板载天线侧按模组图留出净空。GPIO 表用芯片编号，模组焊盘需另对照。
+采用 [ESP32-S3-WROOM-1-N16R8](https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf) 和ICS-43434（V1.3，3V3 供电，无 CHIPEN）。沿用台架存储配置与 I²S 接口。板载天线侧按模组图留出净空。GPIO 表用芯片编号，模组焊盘需另对照。
 
 USB-C 5 V 经输入保护接 U2 BQ24074 的 IN，单节带保护电芯接 BAT，OUT 为 SYS。SYS 分两路，U3 TPS63070 输出 3V3，U4 TPS61023 输出 5V_LED。侧拨 OFF 必须直接禁止两路 EN，充电路径保持。ON 允许 U3 启动，U4 还需 RGB_EN 有效。建议双极开关分别控制 U3 EN 和 U4 EN 信号通路，两路有独立下拉，不把 SYS 送到 MCU 引脚。
 
