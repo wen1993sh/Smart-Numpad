@@ -1,4 +1,13 @@
-# Smart Numpad 进度 · 2026-12-15
+# Smart Numpad 进度 · 2026-12-16
+
+## 2026-12-16 · V1.2 待审
+
+- 已完成五页嘉立创 EDA 原理图草案。项目源文件在 05_PCB/Numpad-V1。凯华 CPG151101S11 对应 K01–K19。其余新增料号为候选。
+- 已导出[同版审图包](05_PCB/Review/inputs/2026-12-16/README.md)。双网表 414 个端点一致，严格 ERC 0 错误、两组警告。G1、G2 未通过，待审查方出具 Review-XX。电池检测、供电边界、库存和实物匹配待确认。
+- 已确认全 3D 打印外壳。[测量清单](07_Enclosure/Measurements-V1.csv)待实测。原 L 形示意只作参考，未出新 1:1 图。G3–G5 本轮不适用，不进入 Layout。
+
+### 以下为此前记录
+
 
 **当前实物为三颗红轴、EC11 旋转和一只 I²S 麦克风。** 板上运行 [ble-key](04_Firmware/ble-key/README.md)，保留 Wi-Fi 采音。最近一次通过的是蓝牙旋钮慢转调节 Windows 音量。旋钮按压两脚仍悬空。
 
@@ -6,7 +15,7 @@
 
 ## 下次先做什么
 
-[面包板联调](03_Prototype/V1/Results.md)通过。先确定键位表和正式器件，再分配 GPIO，进入[正式设计与 PCB V1](05_PCB/README.md)。
+[面包板联调](03_Prototype/V1/Results.md)通过。当前等待原理图和封装审查，见[正式设计与 PCB V1](05_PCB/README.md)。
 
 ## 结构试摆
 
