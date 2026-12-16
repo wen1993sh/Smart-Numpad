@@ -1,0 +1,9 @@
+Protel2 = enet 411 connections 93 nets
+GPIO 30, matrix 20, LEDs 19 + 19 capacitors, power, USB, I2S, SPI, switches and TP nets OK
+BOM = enet 141 refs
+extra pads ENC1 {'6', '7'}
+pad numbers checked; mechanical fit, stock, electrical ratings not inferred
+ERC strict gate: False
+ATTRMATCHCODE warn 29
+CHECKFLOATPIN warn 18
+MIC1 ICS-43434 C5656610 pinout OK; remaining 140 pin maps unchanged; source and PNG snapshots OK
