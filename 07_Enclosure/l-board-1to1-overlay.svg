@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" font-family="Microsoft YaHei, SimHei, sans-serif" role="img" aria-labelledby="title"><title id="title">Smart Numpad A4 L 形主板透视对照</title><rect width="297" height="210" fill="white"/>
+<text x="11" y="12" font-size="4.7" fill="#263238" text-anchor="start">Smart Numpad · 壳内 PCB 透视对照</text>
+<text x="11" y="19" font-size="2.85" fill="#53636b" text-anchor="start">A4 横向   /   俯视 1:1   /   单位 mm</text>
+<path d="M11 23L286 23" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M10 33L137 33" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M10 31.7L10 34.3" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M137 31.7L137 34.3" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="73.5" y="31.55" font-size="2.5" fill="#53636b" text-anchor="middle">127 外宽</text>
+<rect x="10" y="37" width="127" height="150" rx="6" fill="none" stroke="#53636b" stroke-width="0.42"/>
+<rect x="15" y="76" width="29" height="96" rx="3" fill="#edf4f9" stroke="#315d87" stroke-width="0.25" stroke-dasharray="1.4 0.9"/>
+<polygon points="20,40 133,40 133,182 50,182 50,71 20,71" fill="#e2efe6" stroke="#266a54" stroke-width=".36" stroke-linejoin="round" stroke-dasharray="1.4 .9"/>
+<text x="29.5" y="109" font-size="3" fill="#315d87" text-anchor="middle">左侧电池仓</text>
+<text x="29.5" y="115" font-size="2.45" fill="#53636b" text-anchor="middle">29 × 96 平面占位</text>
+<text x="51" y="180" font-size="2.25" fill="#266a54" text-anchor="start">L 形主 PCB 外形示意</text>
+<rect x="34.5" y="37" width="9" height="6" rx="1" fill="white" stroke="#315d87" stroke-width="0.25" stroke-dasharray="1.4 0.9"/>
+<text x="39" y="47" font-size="2.25" fill="#315d87" text-anchor="middle">后沿 USB-C</text>
+<rect x="45" y="46" width="48" height="31" rx="0" fill="none" stroke="#315d87" stroke-width="0.25" stroke-dasharray="1.4 0.9"/>
+<rect x="50.28" y="46.46" width="37.43" height="30.07" rx="2.5" fill="none" stroke="#315d87" stroke-width="0.25" stroke-dasharray="1.4 0.9"/>
+<text x="69" y="63" font-size="2.65" fill="#315d87" text-anchor="middle">屏幕板 48 × 31</text>
+<circle cx="113" cy="51" r="10" fill="none" stroke="#315d87" stroke-width=".2"/>
+<text x="113" y="55" font-size="2.25" fill="#315d87" text-anchor="middle">EC11</text>
+<rect x="14" y="50" width="25.5" height="18" rx="1" fill="#f8fbf8" stroke="#266a54" stroke-width="0.25"/>
+<rect x="14" y="50" width="6" height="18" rx="0" fill="#a6c7b6" stroke="#266a54" stroke-width="0.25" stroke-dasharray="1.4 0.9"/>
+<text x="29.5" y="58" font-size="2.25" fill="#266a54" text-anchor="middle">S3 模组</text>
+<text x="29.5" y="63" font-size="1.9" fill="#266a54" text-anchor="middle">25.5 × 18</text>
+<rect x="94.25" y="65.65" width="36.8" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="108.45" y="71.925" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M111.35 74.525L113.95 74.525" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M112.65 73.225L112.65 75.825" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="112.65" y="70.325" font-size="2.2" fill="#263238" text-anchor="middle">Backspace</text>
+<rect x="56.15" y="86.65" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="60.825" y="92.925" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M63.725 95.525L66.325 95.525" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M65.025 94.225L65.025 96.825" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="65.025" y="91.325" font-size="2.2" fill="#263238" text-anchor="middle">Num</text>
+<rect x="75.2" y="86.65" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="79.875" y="92.925" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M82.775 95.525L85.375 95.525" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M84.075 94.225L84.075 96.825" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="84.075" y="91.325" font-size="2.2" fill="#263238" text-anchor="middle">/</text>
+<rect x="94.25" y="86.65" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="98.925" y="92.925" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M101.825 95.525L104.425 95.525" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M103.125 94.225L103.125 96.825" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="103.125" y="91.325" font-size="2.2" fill="#263238" text-anchor="middle">×</text>
+<rect x="113.3" y="86.65" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="117.975" y="92.925" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M120.875 95.525L123.475 95.525" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M122.175 94.225L122.175 96.825" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="122.175" y="91.325" font-size="2.2" fill="#263238" text-anchor="middle">语音</text>
+<rect x="56.15" y="105.7" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="60.825" y="111.975" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M63.725 114.575L66.325 114.575" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M65.025 113.275L65.025 115.875" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="65.025" y="110.375" font-size="2.2" fill="#263238" text-anchor="middle">7</text>
+<rect x="75.2" y="105.7" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="79.875" y="111.975" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M82.775 114.575L85.375 114.575" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M84.075 113.275L84.075 115.875" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="84.075" y="110.375" font-size="2.2" fill="#263238" text-anchor="middle">8</text>
+<rect x="94.25" y="105.7" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="98.925" y="111.975" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M101.825 114.575L104.425 114.575" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M103.125 113.275L103.125 115.875" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="103.125" y="110.375" font-size="2.2" fill="#263238" text-anchor="middle">9</text>
+<rect x="113.3" y="105.7" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="117.975" y="111.975" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M120.875 114.575L123.475 114.575" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M122.175 113.275L122.175 115.875" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="122.175" y="110.375" font-size="2.2" fill="#263238" text-anchor="middle">−</text>
+<rect x="56.15" y="124.75" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="60.825" y="131.025" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M63.725 133.625L66.325 133.625" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M65.025 132.325L65.025 134.925" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="65.025" y="129.425" font-size="2.2" fill="#263238" text-anchor="middle">4</text>
+<rect x="75.2" y="124.75" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="79.875" y="131.025" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M82.775 133.625L85.375 133.625" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M84.075 132.325L84.075 134.925" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="84.075" y="129.425" font-size="2.2" fill="#263238" text-anchor="middle">5</text>
+<rect x="94.25" y="124.75" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="98.925" y="131.025" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M101.825 133.625L104.425 133.625" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M103.125 132.325L103.125 134.925" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="103.125" y="129.425" font-size="2.2" fill="#263238" text-anchor="middle">6</text>
+<rect x="113.3" y="124.75" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="117.975" y="131.025" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M120.875 133.625L123.475 133.625" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M122.175 132.325L122.175 134.925" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="122.175" y="129.425" font-size="2.2" fill="#263238" text-anchor="middle">+</text>
+<rect x="56.15" y="143.8" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="60.825" y="150.075" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M63.725 152.675L66.325 152.675" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M65.025 151.375L65.025 153.975" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="65.025" y="148.475" font-size="2.2" fill="#263238" text-anchor="middle">1</text>
+<rect x="75.2" y="143.8" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="79.875" y="150.075" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M82.775 152.675L85.375 152.675" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M84.075 151.375L84.075 153.975" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="84.075" y="148.475" font-size="2.2" fill="#263238" text-anchor="middle">2</text>
+<rect x="94.25" y="143.8" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="98.925" y="150.075" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M101.825 152.675L104.425 152.675" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M103.125 151.375L103.125 153.975" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="103.125" y="148.475" font-size="2.2" fill="#263238" text-anchor="middle">3</text>
+<rect x="113.3" y="143.8" width="17.75" height="36.8" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="117.975" y="159.6" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M120.875 162.2L123.475 162.2" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M122.175 160.9L122.175 163.5" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="122.175" y="158" font-size="2.2" fill="#263238" text-anchor="middle">Enter</text>
+<rect x="56.15" y="162.85" width="36.8" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="70.35" y="169.125" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M73.25 171.725L75.85 171.725" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M74.55 170.425L74.55 173.025" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="74.55" y="167.525" font-size="2.2" fill="#263238" text-anchor="middle">0</text>
+<rect x="94.25" y="162.85" width="17.75" height="17.75" rx="1.1" fill="none" stroke="#53636b" stroke-width="0.15" stroke-dasharray="1.4 0.9"/>
+<rect x="98.925" y="169.125" width="8.4" height="5.2" rx="0.7" fill="white" stroke="#266a54" stroke-width="0.25"/>
+<path d="M101.825 171.725L104.425 171.725" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M103.125 170.425L103.125 173.025" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="103.125" y="167.525" font-size="2.2" fill="#263238" text-anchor="middle">.</text>
+<text x="151" y="40" font-size="3.5" fill="#266a54" text-anchor="start">对照图说明</text>
+<text x="151" y="50" font-size="2.65" fill="#53636b" text-anchor="start">灰线是外壳和键帽轮廓，绿色是主 PCB 占位。</text>
+<text x="151" y="57" font-size="2.65" fill="#53636b" text-anchor="start">每个小矩形标出轴位，供比较键区与主板的关系。</text>
+<text x="151" y="64" font-size="2.65" fill="#53636b" text-anchor="start">蓝框显示上方的屏幕、旋钮与左侧电池仓。</text>
+<text x="151" y="71" font-size="2.65" fill="#53636b" text-anchor="start">主板沿后沿向左伸出，电池仓从延伸区下方开始。</text>
+<text x="151" y="78" font-size="2.65" fill="#53636b" text-anchor="start">S3 横放在左上角，深绿色块示意朝左的天线端。</text>
+<text x="151" y="85" font-size="2.65" fill="#53636b" text-anchor="start">USB-C 放在后沿左侧，与天线端错开，间距待核对。</text>
+<text x="151" y="92" font-size="2.65" fill="#53636b" text-anchor="start">PCB 板框、固定孔与器件坐标留待结构试装确认。</text>
+<path d="M145 184L245 184" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M145 182.7L145 185.3" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<path d="M245 182.7L245 185.3" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="195" y="182.55" font-size="2.5" fill="#53636b" text-anchor="middle">打印校准线 · 100 mm</text>
+<path d="M11 198L286 198" fill="none" stroke="#53636b" stroke-width="0.18"/>
+<text x="11" y="203" font-size="2.5" fill="#53636b" text-anchor="start">A4 横向按 100% 打印。PCB 占位用于装配对照，轴座、稳定器和器件封装以正式 PCB 为准。</text>
+</svg>

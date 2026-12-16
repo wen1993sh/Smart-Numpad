@@ -8,6 +8,10 @@
 
 [面包板联调](03_Prototype/V1/Results.md)通过。先确定键位表和正式器件，再分配 GPIO，进入[正式设计与 PCB V1](05_PCB/README.md)。
 
+## 结构试摆
+
+当前候选采用 3D 打印外壳与 L 形主板，S3 在左上角，USB-C 在后沿左侧。先打印 [1:1 结构图](07_Enclosure/L-Board-Layout.md)，核对屏幕接头、电池仓和天线净空，再锁 PCB 板框。绘板与实物对位见 [审图协议](05_PCB/Review/PCB_Review_Protocol.md)。
+
 ## 已实测
 
 - [x] 独立供电，500 ms 预缓冲，180 秒无重连、耗尽或队列丢弃。最长收帧间隔 469 ms。
