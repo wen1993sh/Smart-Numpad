@@ -1,0 +1,105 @@
+"""Run from this package with Python 3.10+ inside the repository."""
+from pathlib import Path
+import json, csv, re, hashlib,zipfile
+from collections import defaultdict
+d=Path(__file__).resolve().parent
+b=d.parents[2]
+def txt(p):return (d/p).read_text(encoding='utf-8-sig')
+def read(n):return json.loads(txt(n))
+def table(p):return list(csv.reader(txt(p).splitlines()))[1:]
+def write(p,rows):
+ with (d/p).open('w',encoding='utf-8-sig',newline='') as f:csv.writer(f).writerows(rows)
+a={i['props']['Designator']:i for i in read('Numpad-V1.enet')['components'].values()}
+assert len(a)==141
+pins={r:{n:p['net'] for n,p in v['pinInfoMap'].items()} for r,v in a.items()}
+allpins={r+'-'+n:v for r,x in pins.items() for n,v in x.items() if v}
+prot={}
+for grp in re.findall(r'(?ms)^\(\n(.*?)^\)',txt('Protel.net')):
+ lines=grp.strip().splitlines()
+ for l in lines[1:]:
+  p=l.split()[0]
+  assert p not in prot,p
+  prot[p]=lines[0].strip()
+assert prot==allpins,(set(prot.items())^set(allpins.items()))
+print('Protel2 = enet',len(prot),'connections',len(set(prot.values())),'nets')
+def verify(r,seq,val=None):
+ nets=seq.replace('-','').split() if '-' not in seq else [n if n!='-' else '' for n in seq.split()]
+ assert all(pins[r][str(i)]==n for i,n in enumerate(nets,1)),r
+ if val:assert a[r]['props']['Value']==val,r
+pads='39 38 15 4 5 6 7 12 17 18 19 20 21 22 8 9 10 11 13 14 23 31 32 33 34 35 37 36 24 25'.split()
+gp='1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 38 39 40 41 42 43 44 47 48'.split()
+rows=[['GPIO','U1 pad','expected','actual']]
+for g,n,_ in table(b/'GPIO-V1.csv'):
+ p=pads[gp.index(g)];actual=pins['U1'][p];assert n==actual;rows.append([g,p,n,actual])
+assert len(rows)==31
+write('GPIO-check.csv',rows)
+for p,n in [('1','GND'),('2','3V3'),('3','EN'),('27','BOOT'),('40','GND'),('41','GND')]:assert pins['U1'][p]==n
+rows=[['key','COL','switch','A','diode','K']]
+for i,row in enumerate(table(b/'Matrix-V1.csv')):
+ for j,key in enumerate(row[1:]):
+  k='%02d'%(i*4+j+1);col='COL'+str(j);kd='KD'+k
+  if k=='20':
+   assert pins['ENC1']==dict(A='ENC_A',B='ENC_B',C='GND',D=col,E=kd) and key=='ENC_SW'
+  else:verify('K'+k,col+' '+kd,key)
+  verify('D'+k,row[0]+' '+kd,'4148W')
+  assert a['D'+k]['pinInfoMap']['1']['name']=='K'
+  rows.append([key,col,'K'+k if k!='20' else 'ENC1.D/E',kd,'D'+k,row[0]])
+write('Matrix-check.csv',rows)
+for i in range(1,20):
+ k='%02d'%i
+ verify('LED'+k,'GND PIX'+k+' 5V_LED '+('PIX%02d'%(i+1) if i<19 else '-'))
+ verify('CLED'+k,'5V_LED GND','100nF')
+for r,seq in {'U2':'TS BAT BAT GND CHG_EN2 CHG_EN1 - GND - SYS SYS ILIM VBUS - - ISET GND','U3':'SYS - VAUX GND FB3 - 3V3 3V3 LX2 GND LX1 SYS SYS EN_3V3 GND','U4':'FB5 EN_LED SYS GND SW5 5V_LED','U5':'GND RGB_DATA GND BUF 5V_LED','SWP':'- SYS EN_3V3 - RGB_EN EN_LED - -','J2':'BAT TS GND','J3':'GND 3V3 LCD_SCLK LCD_MOSI LCD_RST LCD_DC LCD_CS LCD_BLK','J4':'GND UART_TX UART_RX 3V3','MIC1':'MIC_BCLK MIC_SD MIC_WS GND GND GND 3V3 3V3 GND','ESD1':'DP DM GND','Q1':'VBUS GND VBUS_DET','S1':'EN GND','S2':'BOOT GND'}.items():verify(r,seq)
+for row in """R1 3V3 EN 10k
+C3 EN GND 1uF
+R2 3V3 BOOT 10k
+REN1 CHG_EN1 GND 10k
+REN2 CHG_EN2 GND 10k
+RSET ISET GND 3.01k
+RILIM ILIM GND 4.32k
+R31 3V3 FB3 470k
+R32 FB3 GND 150k
+R41 5V_LED FB5 732k
+R42 FB5 GND 100k
+L1 LX1 LX2 1.5uH
+L2 SYS SW5 1uH
+R9 RGB_EN GND 100k
+R8 EN_LED GND 100k
+R7 EN_3V3 GND 100k
+R3 3V3 VBUS_DET 47k
+R5 RGB_DATA GND 100k
+R6 BUF PIX01 330R
+C5 5V_LED GND 100nF
+RMIC1 MIC_SD GND 100k
+CMIC1 3V3 GND 100nF
+RCC1 CC1 GND 5.1k
+RCC2 CC2 GND 5.1k
+RDP DP USB_DP 22R
+RDM DM USB_DM 22R""".splitlines():
+ r,p,q,v=row.split();verify(r,p+' '+q,v)
+for s in 'AB':
+ for i,n in zip([1,4,5,6,7,8,9,12],['GND','VBUS','CC1' if s=='A' else 'CC2','DP','DM','','VBUS','GND']):assert pins['J1'][s+str(i)]==n
+for i,n in enumerate('VBUS BAT SYS 3V3 5V_LED GND BAT_SENSE'.split(),1):verify('TP'+str(i),n)
+print('GPIO 30, matrix 20, LEDs 19 + 19 capacitors, power, USB, I2S, SPI, switches and TP nets OK')
+fp=defaultdict(set)
+for f in (d/'Numpad-V1').rglob('*.esch2'):
+ assert f.read_bytes()==(b/f.relative_to(d)).read_bytes()
+ for l in f.read_text(encoding='utf8').splitlines():
+  x,y=map(json.loads,l.rstrip('|').split('||',1))
+  if x['type']=='DOCHEAD':u=y['uuid']
+  if x['type']=='PAD':fp[u].add(y['num'])
+bom={}
+for row in csv.DictReader(txt('BOM-native.tsv').splitlines(),delimiter='\t'):
+ for r in row['Designator'].split(','):
+  assert r not in bom
+  bom[r]=row
+assert set(bom)==set(pins)
+print('BOM = enet',len(bom),'refs')
+for r,c in a.items():
+ u=c['props']['Footprint']
+ assert u and set(pins[r])<=fp[u],(r,set(pins[r])-fp[u])
+ if fp[u]-set(pins[r]):print('extra pads',r,fp[u]-set(pins[r]))
+print('pad numbers checked; mechanical fit, stock, electrical ratings not inferred')
+print('ERC strict gate:',read('ERC.json')['gate'])
+for t in read('ERC.json')['items']:print(t['rule'],t['type'],len(t['primitives']))
+
