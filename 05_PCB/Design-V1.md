@@ -23,7 +23,7 @@
 
 [GPIO 初分配](GPIO-V1.csv)使用 GPIO 编号，画图时再对模组焊盘号。30 路已分配，含 UART 焊盘。GPIO0 仅作 BOOT，EN 作 RESET；GPIO3 外部下拉用于 CHG_EN2，复核 JTAG 绑带；避开 45、46 启动脚和 35–37 八线内存占用脚。39–42 已作应用信号，不能同时接外部四线 JTAG。充电状态暂不分配 GPIO。保留 UART、地、3V3、VBUS、SYS 和 BAT 测试点。
 
-屏幕顺序为 GND、3V3、12、11、15、16、10、48。最后一脚 BLK 台架悬空，正式板拟通过开漏拉低关背光。旋钮 A/B 用 13/14，按压经 D20 接 ROW4/COL3，GPIO41 改作 CHG_EN1。按键 7–9 改作行线，旧台架的加号切换映射不直接用于成品。
+屏幕顺序为 GND、3V3、12、11、15、16、10、48。最后一脚 BLK 台架悬空，正式板拟通过开漏拉低关背光。旋钮 A/B 用 13/14，按压经 D20 接 ROW4/COL3，GPIO41_SP 仅作备用测点。按键 7–9 改作行线，旧台架的加号切换映射不直接用于成品。
 
 ## MIC1 · ICS-43434（C5656610）
 
@@ -50,7 +50,7 @@ USB-C 5 V 经输入保护至 [BQ24074](https://www.ti.com/product/BQ24074) IN，
 
 - SYS → [TPS63070](https://www.ti.com/product/TPS63070) → 3V3，供主控、屏幕、麦克风与逻辑。
 - SYS → [TPS61023](https://www.ti.com/product/TPS61023) → 5V_LED，仅供 19 颗反贴 OPSCO SK6812MINI-E（C5149201，限 [SK6812MINI-E-012 B/1](https://datasheet.lcsc.com/datasheet/pdf/0907a34a701b4aef568078003f6e9eae.pdf?productCode=C5149201) 12 mA 版本，禁止相似替代，1 GND、2 DIN、3 VDD、4 DOUT） 和 [SN74AHCT1G125](https://www.ti.com/product/SN74AHCT1G125)。数据先拉低再断灯轨，验证关断隔离、掉电反灌及首灯误亮。
-- 侧拨 OFF 禁灯，接 USB 且 BAT_OK 时保留最小通信，GPIO1 低表示关机请求，不能同时测电量。ON 仅在电池合格时允许主轨启动，再由主控决定 RGB_EN。关机接电脑须可充电，主机睡眠可暂停。V1.6 用 J2 四针识别插头，U6 B 版门控，GPIO3 送 SOF 脉冲，GPIO41 请求限流档，U7 超时保护仅在主轨有效时工作，待审，见 [电源约束](Power-V1.md)。低电量先禁灯，预留欠压关断。USB 维护时开机，BOOT 与复位独立。
+- V1.7 方案 M 侧拨 OFF 时断开主轨与灯轨，仅保留充电及电池保护支路，不枚举，允许电脑睡眠后仍供电充电。ON 且 BAT_OK 才能启动。J2 四针、U6 B 版门控、Q7 钳位保留。GPIO3 只按本次授权后的有效 SOF 触发 U7，GPIO41 无充电许可功能。见 [电源约束](Power-V1.md)。低电量先禁灯，预留欠压关断。USB 维护时开机，BOOT 与复位独立。
 
 ### 进入原理图前的检查
 

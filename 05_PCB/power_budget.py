@@ -10,7 +10,7 @@ ETA = 0.85
 LOGIC_MA = 650
 SYS_MIN = 3.0
 USB_SYS = 4.3
-USB_LIMIT = 450
+USB_LIMIT = 90
 RESERVE = 20
 
 def rows():
@@ -30,7 +30,7 @@ def check():
     pins={int(r[0]):r[1] for r in gpio}
     assert len(pins)==len(gpio)==len(set(pins.values()))==30
     assert not set(pins)&{0,35,36,37,45,46}
-    assert pins[3]=='CHG_EN2' and pins[41]=='CHG_EN1'
+    assert pins[3]=='CHG_EN2' and pins[41]=='GPIO41_SP'
     matrix=[cell for r in read('Matrix-V1.csv') for cell in r[1:]]
     assert len(set(matrix))==len(matrix)==N+1 and matrix[-1]=='ENC_SW'
     bom={r[0]:r[1] for r in read('BOM-V1.csv')}
@@ -42,6 +42,6 @@ if __name__=='__main__':
     check()
     with (ROOT/'Power-V1.csv').open('w',encoding='utf-8-sig',newline='') as f:
         out=csv.writer(f)
-        out.writerow(['mode','LED_5V_mA','SYS_W','SYS_3V_mA','SYS_4V3_mA','USB500_margin_mA'])
+        out.writerow(['mode','LED_5V_mA','SYS_W','SYS_3V_mA','SYS_4V3_mA','USB100_margin_mA'])
         for name,*values in rows():
             out.writerow([name,*[round(v,3) for v in values]])
