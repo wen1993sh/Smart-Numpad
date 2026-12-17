@@ -1,14 +1,14 @@
-Protel2 = enet 462 connections 101 nets
+Protel2 = enet 476 connections 103 nets
 GPIO 30, matrix 20, LEDs 19 + 19 capacitors, power, USB, I2S, SPI, switches and TP nets OK
-BOM = enet 163 refs
+BOM = enet 168 refs
 extra pads ENC1 {'6', '7'}
 pad numbers checked; mechanical fit, stock, electrical ratings not inferred
 ERC strict gate: False
 ATTRMATCHCODE warn 30
 ATTRMATCHCODE warn 30
 ATTRMATCHCODE warn 30
-ATTRMATCHCODE warn 18
-CHECKFLOATPIN warn 18
+ATTRMATCHCODE warn 20
+CHECKFLOATPIN warn 17
 MIC1 ICS-43434 C5656610 pinout OK; V1.4 delta checked; source and PNG snapshots OK
-156 BOM parts with MPN and code; 7 TP excluded; 19 switches + 19 sockets + 19 caps and 3 stabilizers mapped
-126 warning records mapped; all schematic file validation reports checked
+161 BOM parts with MPN and code; 7 TP excluded; 19 switches + 19 sockets + 19 caps and 3 stabilizers mapped
+127 warning records mapped; all schematic file validation reports checked

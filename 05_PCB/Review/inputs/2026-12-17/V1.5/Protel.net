@@ -6945,6 +6945,216 @@ LCSC
 
 *
 ]
+[
+DESIGNATOR
+Q5
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+AO3401A
+DESCRIPTION
+undefined
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+AO3401A
+PCB Layer
+Default
+Symbol
+AO3401A
+Designator
+Q5
+Unique ID
+gge164
+Value
+AO3401A
+Name
+AO3401A
+Footprint Name
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+Manufacturer Part
+AO3401A
+Manufacturer
+TECH PUBLIC(台舟)
+Supplier Part
+C5122001
+Supplier
+LCSC
+
+*
+]
+[
+DESIGNATOR
+Q6
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+2N7002
+DESCRIPTION
+undefined
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+2N7002
+PCB Layer
+Default
+Symbol
+2N7002
+Designator
+Q6
+Unique ID
+gge165
+Value
+2N7002
+Name
+2N7002
+Footprint Name
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+Manufacturer Part
+2N7002
+Manufacturer
+TWGMC(迪嘉)
+Supplier Part
+C727149
+Supplier
+LCSC
+
+*
+]
+[
+DESIGNATOR
+Q7
+FOOTPRINT
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+PARTTYPE
+2N7002
+DESCRIPTION
+undefined
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+2N7002
+PCB Layer
+Default
+Symbol
+2N7002
+Designator
+Q7
+Unique ID
+gge166
+Value
+2N7002
+Name
+2N7002
+Footprint Name
+SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR
+Manufacturer Part
+2N7002
+Manufacturer
+TWGMC(迪嘉)
+Supplier Part
+C727149
+Supplier
+LCSC
+
+*
+]
+[
+DESIGNATOR
+R62
+FOOTPRINT
+R0603
+PARTTYPE
+R
+DESCRIPTION
+undefined
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R
+PCB Layer
+Default
+Symbol
+R
+Designator
+R62
+Unique ID
+gge167
+Value
+100k
+Name
+100k
+Footprint Name
+R0603
+Manufacturer Part
+0603WAF1003T5E
+Manufacturer
+UNI-ROYAL(厚声)
+Supplier Part
+C25803
+Supplier
+LCSC
+
+*
+]
+[
+DESIGNATOR
+R63
+FOOTPRINT
+R0603
+PARTTYPE
+R
+DESCRIPTION
+undefined
+Component Kind
+Standard
+Add into BOM
+yes
+Convert to PCB
+yes
+Device
+R
+PCB Layer
+Default
+Symbol
+R
+Designator
+R63
+Unique ID
+gge168
+Value
+100k
+Name
+100k
+Footprint Name
+R0603
+Manufacturer Part
+0603WAF1003T5E
+Manufacturer
+UNI-ROYAL(厚声)
+Supplier Part
+C25803
+Supplier
+LCSC
+
+*
+]
 (
 GND 
 U1-1 ESP32-S3-WROOM-1-N16R8-GND Passive 
@@ -7060,6 +7270,9 @@ R61-2 R-2 Passive
 ESD2-2 TPD1E10B06DPYR-IO Passive 
 ESD3-2 TPD1E10B06DPYR-IO Passive 
 ESD4-2 TPD1E10B06DPYR-IO Passive 
+Q6-2 2N7002-S Passive 
+Q7-2 2N7002-S Passive 
+R63-2 R-2 Passive 
 )
 (
 3V3 
@@ -7283,6 +7496,7 @@ U1-39 ESP32-S3-WROOM-1-N16R8-IO1 Passive
 TP7-1 TEST-TP Passive 
 R57-2 R-2 Passive 
 C53-1 C-1 Passive 
+Q7-3 2N7002-D Passive 
 )
 (
 VBUS 
@@ -7296,6 +7510,7 @@ U2-13 BQ24074-IN Passive
 CIN-1 C-1 Passive 
 TP1-1 TEST-TP Passive 
 ESD2-1 TPD1E10B06DPYR-IO Passive 
+Q6-1 2N7002-G Passive 
 )
 (
 CC1 
@@ -7629,18 +7844,27 @@ BAT_OK
 SWP-2 DPST ON/OFF-IN1 Passive 
 U6-1 TLV3012AIDBVR-OUT Passive 
 R53-1 R-1 Passive 
+Q5-2 AO3401A-S Passive 
+R62-1 R-1 Passive 
 )
 (
 EN_3V3 
 SWP-3 DPST ON/OFF-OUT1 Passive 
 R7-1 R-1 Passive 
 U3-14 TPS63070-EN Passive 
+Q5-3 AO3401A-D Passive 
 )
 (
 EN_LED 
 SWP-6 DPST ON/OFF-OUT2 Passive 
 R8-1 R-1 Passive 
 U4-2 TPS61023-EN Passive 
+)
+(
+OFF_REQ 
+SWP-1 DPST ON/OFF-OFF Passive 
+Q7-1 2N7002-G Passive 
+R63-1 R-1 Passive 
 )
 (
 VAUX 
@@ -7709,4 +7933,10 @@ OE_DELAY
 Q4-1 2N7002-G Passive 
 R59-2 R-2 Passive 
 C54-1 C-1 Passive 
+)
+(
+KEEP_G 
+Q5-1 AO3401A-G Passive 
+Q6-3 2N7002-D Passive 
+R62-2 R-2 Passive 
 )

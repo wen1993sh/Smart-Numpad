@@ -6696,9 +6696,9 @@
             },
             "pinInfoMap": {
                 "1": {
-                    "name": "NC",
+                    "name": "OFF",
                     "number": "1",
-                    "net": "",
+                    "net": "OFF_REQ",
                     "pinClass": "",
                     "pinDifferentialPairClass": "",
                     "props": {
@@ -9741,6 +9741,286 @@
                     }
                 }
             }
+        },
+        "gge164": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "636c3fb6e10c72b9",
+                "Footprint": "bdad16194d454cb292a50525f39c3ffd",
+                "PCB Layer": "Default",
+                "Symbol": "44952383a87d3225",
+                "Designator": "Q5",
+                "Unique ID": "gge164",
+                "Value": "AO3401A",
+                "Name": "AO3401A",
+                "Footprint Name": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+                "Manufacturer Part": "AO3401A",
+                "Manufacturer": "TECH PUBLIC(台舟)",
+                "Supplier Part": "C5122001",
+                "Supplier": "LCSC",
+                "Group ID": "",
+                "Channel ID": "$5I23",
+                "Reuse Block": "",
+                "DeviceName": "AO3401A",
+                "FootprintName": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "G",
+                    "number": "1",
+                    "net": "KEEP_G",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "S",
+                    "number": "2",
+                    "net": "BAT_OK",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "D",
+                    "number": "3",
+                    "net": "EN_3V3",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                }
+            }
+        },
+        "gge165": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "52883d332e9b36c5",
+                "Footprint": "bdad16194d454cb292a50525f39c3ffd",
+                "PCB Layer": "Default",
+                "Symbol": "ea28b6fb60ecc653",
+                "Designator": "Q6",
+                "Unique ID": "gge165",
+                "Value": "2N7002",
+                "Name": "2N7002",
+                "Footprint Name": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+                "Manufacturer Part": "2N7002",
+                "Manufacturer": "TWGMC(迪嘉)",
+                "Supplier Part": "C727149",
+                "Supplier": "LCSC",
+                "Group ID": "",
+                "Channel ID": "$5I24",
+                "Reuse Block": "",
+                "DeviceName": "2N7002",
+                "FootprintName": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "G",
+                    "number": "1",
+                    "net": "VBUS",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "S",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "D",
+                    "number": "3",
+                    "net": "KEEP_G",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                }
+            }
+        },
+        "gge166": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "52883d332e9b36c5",
+                "Footprint": "bdad16194d454cb292a50525f39c3ffd",
+                "PCB Layer": "Default",
+                "Symbol": "ea28b6fb60ecc653",
+                "Designator": "Q7",
+                "Unique ID": "gge166",
+                "Value": "2N7002",
+                "Name": "2N7002",
+                "Footprint Name": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+                "Manufacturer Part": "2N7002",
+                "Manufacturer": "TWGMC(迪嘉)",
+                "Supplier Part": "C727149",
+                "Supplier": "LCSC",
+                "Group ID": "",
+                "Channel ID": "$5I25",
+                "Reuse Block": "",
+                "DeviceName": "2N7002",
+                "FootprintName": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "G",
+                    "number": "1",
+                    "net": "OFF_REQ",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "S",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                },
+                "3": {
+                    "name": "D",
+                    "number": "3",
+                    "net": "BAT_SENSE",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "3"
+                    }
+                }
+            }
+        },
+        "gge167": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "6252ba22b9b32c94",
+                "Footprint": "50b4943912284dab97752312e589e9e2",
+                "PCB Layer": "Default",
+                "Symbol": "e460b96f7d8030e0",
+                "Designator": "R62",
+                "Unique ID": "gge167",
+                "Value": "100k",
+                "Name": "100k",
+                "Footprint Name": "R0603",
+                "Manufacturer Part": "0603WAF1003T5E",
+                "Manufacturer": "UNI-ROYAL(厚声)",
+                "Supplier Part": "C25803",
+                "Supplier": "LCSC",
+                "Group ID": "",
+                "Channel ID": "$5I26",
+                "Reuse Block": "",
+                "DeviceName": "R",
+                "FootprintName": "R0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "BAT_OK",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "KEEP_G",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
+        },
+        "gge168": {
+            "props": {
+                "Add into BOM": "yes",
+                "Convert to PCB": "yes",
+                "Device": "6252ba22b9b32c94",
+                "Footprint": "50b4943912284dab97752312e589e9e2",
+                "PCB Layer": "Default",
+                "Symbol": "e460b96f7d8030e0",
+                "Designator": "R63",
+                "Unique ID": "gge168",
+                "Value": "100k",
+                "Name": "100k",
+                "Footprint Name": "R0603",
+                "Manufacturer Part": "0603WAF1003T5E",
+                "Manufacturer": "UNI-ROYAL(厚声)",
+                "Supplier Part": "C25803",
+                "Supplier": "LCSC",
+                "Group ID": "",
+                "Channel ID": "$5I27",
+                "Reuse Block": "",
+                "DeviceName": "R",
+                "FootprintName": "R0603"
+            },
+            "altLibs": {
+                "devices": [],
+                "footprints": []
+            },
+            "pinInfoMap": {
+                "1": {
+                    "name": "1",
+                    "number": "1",
+                    "net": "OFF_REQ",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "1"
+                    }
+                },
+                "2": {
+                    "name": "2",
+                    "number": "2",
+                    "net": "GND",
+                    "pinClass": "",
+                    "pinDifferentialPairClass": "",
+                    "props": {
+                        "Pin Number": "2"
+                    }
+                }
+            }
         }
     },
     "designRule": {
@@ -10341,6 +10621,12 @@
                     "TrackPhysics": ""
                 }
             },
+            "OFF_REQ": {
+                "net": "OFF_REQ",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
             "UV_IN": {
                 "net": "UV_IN",
                 "ruleMap": {
@@ -10373,6 +10659,12 @@
             },
             "OE_DELAY": {
                 "net": "OE_DELAY",
+                "ruleMap": {
+                    "TrackPhysics": ""
+                }
+            },
+            "KEEP_G": {
+                "net": "KEEP_G",
                 "ruleMap": {
                     "TrackPhysics": ""
                 }

@@ -10,7 +10,7 @@ def table(p):return list(csv.reader(txt(p).splitlines()))[1:]
 def write(p,rows):
  with (d/p).open('w',encoding='utf-8-sig',newline='') as f:csv.writer(f).writerows(rows)
 a={i['props']['Designator']:i for i in read('Numpad-V1.enet')['components'].values()}
-assert len(a)==163
+assert len(a)==168
 pins={r:{n:p['net'] for n,p in v['pinInfoMap'].items()} for r,v in a.items()}
 allpins={r+'-'+n:v for r,x in pins.items() for n,v in x.items() if v}
 prot={}
@@ -49,7 +49,7 @@ for i in range(1,20):
  k='%02d'%i
  verify('LED'+k,'GND PIX'+k+' 5V_LED '+('PIX%02d'%(i+1) if i<19 else '-'))
  verify('CLED'+k,'5V_LED GND','100nF')
-for r,seq in {'U2':'TS BAT BAT GND CHG_EN2 CHG_EN1 - GND - SYS SYS ILIM VBUS - - ISET GND','U3':'SYS - VAUX GND FB3 - 3V3 3V3 LX2 GND LX1 SYS SYS EN_3V3 GND','U4':'FB5 EN_LED SYS GND SW5 5V_LED','U5':'LED_OEN RGB_DATA GND BUF 5V_LED','SWP':'- BAT_OK EN_3V3 - RGB_EN EN_LED - -','J2':'BAT TS GND','J3':'GND 3V3 LCD_SCLK LCD_MOSI LCD_RST LCD_DC LCD_CS LCD_BLK','J4':'GND UART_TX UART_RX 3V3','MIC1':'MIC_WS GND GND MIC_BCLK 3V3 MIC_SD','ESD1':'DP DM GND','Q1':'VBUS GND VBUS_DET','S1':'EN GND','S2':'BOOT GND'}.items():verify(r,seq)
+for r,seq in {'U2':'TS BAT BAT GND CHG_EN2 CHG_EN1 - GND - SYS SYS ILIM VBUS - - ISET GND','U3':'SYS - VAUX GND FB3 - 3V3 3V3 LX2 GND LX1 SYS SYS EN_3V3 GND','U4':'FB5 EN_LED SYS GND SW5 5V_LED','U5':'LED_OEN RGB_DATA GND BUF 5V_LED','SWP':'OFF_REQ BAT_OK EN_3V3 - RGB_EN EN_LED - -','J2':'BAT TS GND','J3':'GND 3V3 LCD_SCLK LCD_MOSI LCD_RST LCD_DC LCD_CS LCD_BLK','J4':'GND UART_TX UART_RX 3V3','MIC1':'MIC_WS GND GND MIC_BCLK 3V3 MIC_SD','ESD1':'DP DM GND','Q1':'VBUS GND VBUS_DET','S1':'EN GND','S2':'BOOT GND'}.items():verify(r,seq)
 for row in """R1 3V3 EN 10k
 C3 EN GND 1uF
 R2 3V3 BOOT 10k
@@ -107,9 +107,14 @@ for t in read('ERC.json')['items']:print(t['rule'],t['type'],len(t['primitives']
 
 prev=read('../../2026-12-16/V1.4/Numpad-V1.enet')['components']
 old={c['props']['Designator']:{k:v['net'] for k,v in c['pinInfoMap'].items()} for c in prev.values()}
-old['SWP']['2']='BAT_OK';old['U5']['1']='LED_OEN'
+old['SWP']['1']='OFF_REQ';old['SWP']['2']='BAT_OK';old['U5']['1']='LED_OEN'
 assert all(pins[r]==v for r,v in old.items())
-for line in """U6 BAT_OK GND UV_IN UV_REF UV_REF SYS
+for line in """Q5 KEEP_G BAT_OK EN_3V3
+Q6 VBUS GND KEEP_G
+Q7 OFF_REQ GND BAT_SENSE
+R62 BAT_OK KEEP_G
+R63 OFF_REQ GND
+U6 BAT_OK GND UV_IN UV_REF UV_REF SYS
 Q2 ADC_GATE BAT ADC_SRC
 Q3 3V3 GND ADC_GATE
 Q4 OE_DELAY GND LED_OEN
@@ -155,11 +160,11 @@ for i in range(1,20):
  assert asm['X'+k][3]=='CPG151101S11'
 assert {l[1] for l in asm.values() if l[0].startswith('STAB')}=={'K16','K17','K18'}
 assert {l[1] for l in asm.values() if l[1]!='-'}=={k for k in bom if not k.startswith('TP')}
-print('156 BOM parts with MPN and code; 7 TP excluded; 19 switches + 19 sockets + 19 caps and 3 stabilizers mapped')
+print('161 BOM parts with MPN and code; 7 TP excluded; 19 switches + 19 sockets + 19 caps and 3 stabilizers mapped')
 ev=[(t['rule'],t['type'],x['name'],x['primitiveId']) for t in read('ERC.json')['items'] for x in t['primitives']]
 assert ev==[(l[1],l[2],l[3],l[5]) for l in table('ERC-disposition.csv')]
-assert len(ev)==126 and all(x[1]=='warn' for x in ev)
+assert len(ev)==127 and all(x[1]=='warn' for x in ev)
 for f in (d/'Numpad-V1').rglob('*.esch2'):
  v=read(f.stem+'-validate.json')['value']
  assert not v['summary']['error'] and not v['summary']['warning'] and v['input']['bytes']==f.stat().st_size
-print('126 warning records mapped; all schematic file validation reports checked')
+print('127 warning records mapped; all schematic file validation reports checked')

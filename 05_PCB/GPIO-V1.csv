@@ -1,5 +1,5 @@
 GPIO,网络,用途
-1,BAT_SENSE,ADC1电池分压采样
+1,BAT_SENSE,ADC1电池分压采样；OFF接USB时Q7拉低表示关机请求
 2,VBUS_DET,经掉电隔离的USB存在检测
 3,CHG_EN2,复位外部下拉；启动后用于USB挂起
 4,MIC_BCLK,I2S时钟

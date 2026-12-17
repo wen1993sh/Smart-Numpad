@@ -50,7 +50,7 @@ USB-C 5 V 经输入保护至 [BQ24074](https://www.ti.com/product/BQ24074) IN，
 
 - SYS → [TPS63070](https://www.ti.com/product/TPS63070) → 3V3，供主控、屏幕、麦克风与逻辑。
 - SYS → [TPS61023](https://www.ti.com/product/TPS61023) → 5V_LED，仅供 19 颗反贴 OPSCO SK6812MINI-E（C5149201，限 [SK6812MINI-E-012 B/1](https://datasheet.lcsc.com/datasheet/pdf/0907a34a701b4aef568078003f6e9eae.pdf?productCode=C5149201) 12 mA 版本，禁止相似替代，1 GND、2 DIN、3 VDD、4 DOUT） 和 [SN74AHCT1G125](https://www.ti.com/product/SN74AHCT1G125)。数据先拉低再断灯轨，验证关断隔离、掉电反灌及首灯误亮。
-- 侧拨 OFF 硬件禁止两路转换器，保留充电。ON 仅在电池合格时允许主轨启动，再由主控决定 RGB_EN。关机接电脑须可充电，主机睡眠可暂停。V1.4 尚未实现门控和独立挂起检测，见 [电源约束](Power-V1.md)。低电量先禁灯，预留欠压关断。USB 维护时开机，BOOT 与复位独立。
+- 侧拨 OFF 禁灯，接 USB 且 BAT_OK 时保留最小通信，GPIO1 低表示关机请求，不能同时测电量。ON 仅在电池合格时允许主轨启动，再由主控决定 RGB_EN。关机接电脑须可充电，主机睡眠可暂停。V1.5 已加电压门控，缺包识别及独立挂起保护待补，见 [电源约束](Power-V1.md)。低电量先禁灯，预留欠压关断。USB 维护时开机，BOOT 与复位独立。
 
 ### 进入原理图前的检查
 
