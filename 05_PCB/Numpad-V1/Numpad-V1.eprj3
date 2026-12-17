@@ -62,6 +62,15 @@
         "source": "",
         "version": "1797347853654",
         "updateTime": 1797347853654
+      },
+      "968ff6ad316ba66a": {
+        "uuid": "968ff6ad316ba66a",
+        "title": "06_Guards",
+        "schematic_uuid": "4c0de61f97332023",
+        "zIndex": 6,
+        "source": "",
+        "version": "1797432439825",
+        "updateTime": 1797432439825
       }
     },
     "pcbs": {
