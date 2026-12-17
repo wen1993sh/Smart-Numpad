@@ -1,0 +1,422 @@
+{
+  "IRRBUSNAME": {
+    "level": 1,
+    "enforce": true
+  },
+  "IRRNETNAME": {
+    "level": 0,
+    "enforce": true
+  },
+  "NETNAMEOVERLONG": {
+    "level": 1,
+    "enforce": true
+  },
+  "IRRBUSENTRYNAME": {
+    "level": 0,
+    "enforce": true
+  },
+  "NUMBERTOPIN": {
+    "level": 0,
+    "enforce": true
+  },
+  "PORTNEEDTITLE": {
+    "level": 1,
+    "enforce": true
+  },
+  "GLOBALNETSHORTED": {
+    "level": 2,
+    "enforce": true
+  },
+  "OVERLAPPIN": {
+    "level": 0,
+    "enforce": true
+  },
+  "SHOWFLOATING": {
+    "level": 2,
+    "enforce": true
+  },
+  "SHOWDANDLING": {
+    "level": 2,
+    "enforce": true
+  },
+  "PORTTONET": {
+    "level": 2,
+    "enforce": true
+  },
+  "PORTTOBUS": {
+    "level": 2,
+    "enforce": true
+  },
+  "FLAGTONET": {
+    "level": 2,
+    "enforce": true
+  },
+  "FLAGTOBUS": {
+    "level": 2,
+    "enforce": true
+  },
+  "OFFPAGETONET": {
+    "level": 2,
+    "enforce": true
+  },
+  "OFFPAGETOBUS": {
+    "level": 2,
+    "enforce": true
+  },
+  "PORTNONET": {
+    "level": 3,
+    "enforce": true
+  },
+  "SHOWNAME": {
+    "level": 3,
+    "enforce": true
+  },
+  "ONENETNAME": {
+    "level": 2,
+    "enforce": true
+  },
+  "DIFFERENCEPAIRINPAIR": {
+    "level": 1,
+    "enforce": true
+  },
+  "OBJECTOUTSIDESHEET": {
+    "level": 2,
+    "enforce": true
+  },
+  "NETOBJECTONGRID": {
+    "level": 2,
+    "enforce": true
+  },
+  "RATLINEALLCONNECT": {
+    "level": 2,
+    "enforce": true
+  },
+  "MISSDEVICE": {
+    "level": 1,
+    "enforce": true
+  },
+  "MISSFOOTPRINT": {
+    "level": 0,
+    "enforce": true
+  },
+  "MISSVALUE": {
+    "level": 3,
+    "enforce": true
+  },
+  "MISSNUMBER": {
+    "level": 0,
+    "enforce": true
+  },
+  "PIN2PAD": {
+    "level": 1,
+    "enforce": true
+  },
+  "INCONALLATTR": {
+    "level": 0,
+    "enforce": true
+  },
+  "INCONPARTATTR": {
+    "level": 2,
+    "enforce": true
+  },
+  "ATTRMATCHCODE": {
+    "level": 2,
+    "enforce": true
+  },
+  "ALLPARTSHOW": {
+    "level": 3,
+    "enforce": true
+  },
+  "CHECKFLOATPIN": {
+    "level": 2,
+    "enforce": true
+  },
+  "IRRREFDES": {
+    "level": 3,
+    "enforce": true
+  },
+  "AUTOREFDES": {
+    "level": 3,
+    "enforce": true
+  },
+  "REPEATREFDES": {
+    "level": 3,
+    "enforce": true
+  },
+  "ONLYSYMBOL": {
+    "level": 0,
+    "enforce": true
+  },
+  "PORTTOPIN": {
+    "level": 1,
+    "enforce": true
+  },
+  "BOTTOMPORTCONNECT": {
+    "level": 1,
+    "enforce": true
+  },
+  "IN-IN": {
+    "level": 4,
+    "enforce": false
+  },
+  "OUT-IN": {
+    "level": 4,
+    "enforce": false
+  },
+  "OUT-OUT": {
+    "level": 1,
+    "enforce": false
+  },
+  "BI-IN": {
+    "level": 4,
+    "enforce": false
+  },
+  "BI-OUT": {
+    "level": 2,
+    "enforce": false
+  },
+  "BI-BI": {
+    "level": 4,
+    "enforce": false
+  },
+  "Passive-IN": {
+    "level": 4,
+    "enforce": false
+  },
+  "Passive-OUT": {
+    "level": 4,
+    "enforce": false
+  },
+  "Passive-BI": {
+    "level": 4,
+    "enforce": false
+  },
+  "Passive-Passive": {
+    "level": 4,
+    "enforce": false
+  },
+  "Open Collector-IN": {
+    "level": 4,
+    "enforce": false
+  },
+  "Open Collector-OUT": {
+    "level": 1,
+    "enforce": false
+  },
+  "Open Collector-BI": {
+    "level": 4,
+    "enforce": false
+  },
+  "Open Collector-Passive": {
+    "level": 4,
+    "enforce": false
+  },
+  "Open Collector-Open Collector": {
+    "level": 4,
+    "enforce": false
+  },
+  "Open Emitter-IN": {
+    "level": 4,
+    "enforce": false
+  },
+  "Open Emitter-OUT": {
+    "level": 1,
+    "enforce": false
+  },
+  "Open Emitter-BI": {
+    "level": 4,
+    "enforce": false
+  },
+  "Open Emitter-Passive": {
+    "level": 4,
+    "enforce": false
+  },
+  "Open Emitter-Open Collector": {
+    "level": 2,
+    "enforce": false
+  },
+  "Open Emitter-Open Emitter": {
+    "level": 2,
+    "enforce": false
+  },
+  "Power-IN": {
+    "level": 4,
+    "enforce": false
+  },
+  "Power-OUT": {
+    "level": 1,
+    "enforce": false
+  },
+  "Power-BI": {
+    "level": 2,
+    "enforce": false
+  },
+  "Power-Passive": {
+    "level": 4,
+    "enforce": false
+  },
+  "Power-Open Collector": {
+    "level": 1,
+    "enforce": false
+  },
+  "Power-Open Emitter": {
+    "level": 1,
+    "enforce": false
+  },
+  "Power-Power": {
+    "level": 4,
+    "enforce": false
+  },
+  "Ground-IN": {
+    "level": 1,
+    "enforce": false
+  },
+  "Ground-OUT": {
+    "level": 1,
+    "enforce": false
+  },
+  "Ground-BI": {
+    "level": 1,
+    "enforce": false
+  },
+  "Ground-Passive": {
+    "level": 4,
+    "enforce": false
+  },
+  "Ground-Open Collector": {
+    "level": 4,
+    "enforce": false
+  },
+  "Ground-Open Emitter": {
+    "level": 4,
+    "enforce": false
+  },
+  "Ground-Power": {
+    "level": 1,
+    "enforce": false
+  },
+  "Ground-Ground": {
+    "level": 4,
+    "enforce": false
+  },
+  "HIZ-IN": {
+    "level": 1,
+    "enforce": false
+  },
+  "HIZ-OUT": {
+    "level": 1,
+    "enforce": false
+  },
+  "HIZ-BI": {
+    "level": 4,
+    "enforce": false
+  },
+  "HIZ-Passive": {
+    "level": 4,
+    "enforce": false
+  },
+  "HIZ-Open Collector": {
+    "level": 4,
+    "enforce": false
+  },
+  "HIZ-Open Emitter": {
+    "level": 4,
+    "enforce": false
+  },
+  "HIZ-Power": {
+    "level": 1,
+    "enforce": false
+  },
+  "HIZ-Ground": {
+    "level": 4,
+    "enforce": false
+  },
+  "HIZ-HIZ": {
+    "level": 4,
+    "enforce": false
+  },
+  "Terminator-IN": {
+    "level": 4,
+    "enforce": false
+  },
+  "Terminator-OUT": {
+    "level": 4,
+    "enforce": false
+  },
+  "Terminator-BI": {
+    "level": 4,
+    "enforce": false
+  },
+  "Terminator-Passive": {
+    "level": 4,
+    "enforce": false
+  },
+  "Terminator-Open Collector": {
+    "level": 4,
+    "enforce": false
+  },
+  "Terminator-Open Emitter": {
+    "level": 4,
+    "enforce": false
+  },
+  "Terminator-Power": {
+    "level": 4,
+    "enforce": false
+  },
+  "Terminator-Ground": {
+    "level": 4,
+    "enforce": false
+  },
+  "Terminator-HIZ": {
+    "level": 4,
+    "enforce": false
+  },
+  "Terminator-Terminator": {
+    "level": 4,
+    "enforce": false
+  },
+  "Undefined-IN": {
+    "level": 2,
+    "enforce": false
+  },
+  "Undefined-OUT": {
+    "level": 2,
+    "enforce": false
+  },
+  "Undefined-BI": {
+    "level": 2,
+    "enforce": false
+  },
+  "Undefined-Passive": {
+    "level": 2,
+    "enforce": false
+  },
+  "Undefined-Open Collector": {
+    "level": 2,
+    "enforce": false
+  },
+  "Undefined-Open Emitter": {
+    "level": 2,
+    "enforce": false
+  },
+  "Undefined-Power": {
+    "level": 2,
+    "enforce": false
+  },
+  "Undefined-Ground": {
+    "level": 2,
+    "enforce": false
+  },
+  "Undefined-HIZ": {
+    "level": 2,
+    "enforce": false
+  },
+  "Undefined-Terminator": {
+    "level": 2,
+    "enforce": false
+  },
+  "Undefined-Undefined": {
+    "level": 2,
+    "enforce": false
+  }
+}
