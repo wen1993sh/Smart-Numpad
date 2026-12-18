@@ -1,0 +1,106 @@
+﻿Rule,Level,Enforce
+IRRBUSNAME,1,True
+IRRNETNAME,0,True
+NETNAMEOVERLONG,1,True
+IRRBUSENTRYNAME,0,True
+NUMBERTOPIN,0,True
+PORTNEEDTITLE,1,True
+GLOBALNETSHORTED,2,True
+OVERLAPPIN,0,True
+SHOWFLOATING,2,True
+SHOWDANDLING,2,True
+PORTTONET,2,True
+PORTTOBUS,2,True
+FLAGTONET,2,True
+FLAGTOBUS,2,True
+OFFPAGETONET,2,True
+OFFPAGETOBUS,2,True
+PORTNONET,3,True
+SHOWNAME,3,True
+ONENETNAME,2,True
+DIFFERENCEPAIRINPAIR,1,True
+OBJECTOUTSIDESHEET,2,True
+NETOBJECTONGRID,2,True
+RATLINEALLCONNECT,2,True
+MISSDEVICE,1,True
+MISSFOOTPRINT,0,True
+MISSVALUE,3,True
+MISSNUMBER,0,True
+PIN2PAD,1,True
+INCONALLATTR,0,True
+INCONPARTATTR,2,True
+ATTRMATCHCODE,2,True
+ALLPARTSHOW,3,True
+CHECKFLOATPIN,2,True
+IRRREFDES,3,True
+AUTOREFDES,3,True
+REPEATREFDES,3,True
+ONLYSYMBOL,0,True
+PORTTOPIN,1,True
+BOTTOMPORTCONNECT,1,True
+IN-IN,4,True
+OUT-IN,4,True
+OUT-OUT,1,True
+BI-IN,4,True
+BI-OUT,2,True
+BI-BI,4,True
+Passive-IN,4,True
+Passive-OUT,4,True
+Passive-BI,4,True
+Passive-Passive,4,True
+Open Collector-IN,4,True
+Open Collector-OUT,1,True
+Open Collector-BI,4,True
+Open Collector-Passive,4,True
+Open Collector-Open Collector,4,True
+Open Emitter-IN,4,True
+Open Emitter-OUT,1,True
+Open Emitter-BI,4,True
+Open Emitter-Passive,4,True
+Open Emitter-Open Collector,2,True
+Open Emitter-Open Emitter,2,True
+Power-IN,4,True
+Power-OUT,1,True
+Power-BI,2,True
+Power-Passive,4,True
+Power-Open Collector,1,True
+Power-Open Emitter,1,True
+Power-Power,4,True
+Ground-IN,1,True
+Ground-OUT,1,True
+Ground-BI,1,True
+Ground-Passive,4,True
+Ground-Open Collector,4,True
+Ground-Open Emitter,4,True
+Ground-Power,1,True
+Ground-Ground,4,True
+HIZ-IN,1,True
+HIZ-OUT,1,True
+HIZ-BI,4,True
+HIZ-Passive,4,True
+HIZ-Open Collector,4,True
+HIZ-Open Emitter,4,True
+HIZ-Power,1,True
+HIZ-Ground,4,True
+HIZ-HIZ,4,True
+Terminator-IN,4,True
+Terminator-OUT,4,True
+Terminator-BI,4,True
+Terminator-Passive,4,True
+Terminator-Open Collector,4,True
+Terminator-Open Emitter,4,True
+Terminator-Power,4,True
+Terminator-Ground,4,True
+Terminator-HIZ,4,True
+Terminator-Terminator,4,True
+Undefined-IN,2,True
+Undefined-OUT,2,True
+Undefined-BI,2,True
+Undefined-Passive,2,True
+Undefined-Open Collector,2,True
+Undefined-Open Emitter,2,True
+Undefined-Power,2,True
+Undefined-Ground,2,True
+Undefined-HIZ,2,True
+Undefined-Terminator,2,True
+Undefined-Undefined,2,True
