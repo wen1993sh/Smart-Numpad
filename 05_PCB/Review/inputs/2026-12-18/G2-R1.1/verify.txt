@@ -1,0 +1,3 @@
+R1 hashes 29/29, references 189/189, four footprint bindings match R1 enet.
+Status matches V1.8 for every row. MIC1 EOL and standard SMT conditions preserved.
+BOM.csv SHA256 ba0c2ec42816fcbf51cf733df9160e5e8dfd0557df4b7f44b8974d5974aa9c1b

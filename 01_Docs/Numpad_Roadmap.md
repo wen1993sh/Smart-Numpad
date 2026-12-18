@@ -1,5 +1,7 @@
 # Numpad 项目路线图
 
+> [Review-09 响应](../05_PCB/Review/Response-09-G2-R1.md) 当前使用 [G2-R1.1 BOM](../05_PCB/Review/inputs/2026-12-18/G2-R1.1/BOM.csv)，工程沿用 G2-R1。MIC1 采购条件已恢复，RV18-01 待复查。G1 静态通过，G2 未通过，先核 J1 和 ENC1 成品槽孔，暂停 Layout。
+
 > 2026-12-18 [第八轮结论](../05_PCB/Review/Response-08-V1.8.md) V1.8 方案 M 的 G1 静态通过，RV17-03 关闭。G2 未通过，下一步按[料号清单](../05_PCB/Review/G2-V1.8.csv)核对，暂停 Layout。以下为历史记录与设计依据。
 
 > 2026-12-18 [V1.8 原理图及第七轮响应](../05_PCB/Review/inputs/2026-12-18/V1.8/README.md) 方案 M 硬件不变。527 脚已建模，冲突检测已启用。Ground-IN 一组、130 项警告待审。下一步独立复审与 G2，未放行 Layout。下方旧记录按日期追溯。
