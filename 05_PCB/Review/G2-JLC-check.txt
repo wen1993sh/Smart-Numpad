@@ -1,0 +1,12 @@
+J1.1 slot 0.600 x 1.700, L/W 2.833, nominal minimum ring 0.200
+J1.2 slot 0.600 x 1.700, L/W 2.833, nominal minimum ring 0.200
+J1.3 slot 0.600 x 1.400, L/W 2.333, nominal minimum ring 0.200
+J1.4 slot 0.600 x 1.400, L/W 2.333, nominal minimum ring 0.200
+ENC1.6 slot 1.500 x 3.000, L/W 2.000, nominal minimum ring 0.400
+ENC1.7 slot 1.500 x 3.000, L/W 2.000, nominal minimum ring 0.400
+ENC1 signal hole standard range 0.970 to 1.180
+J1 NPTH x=2.890 nearest signal row pad B1, clearance 0.1451
+J1 NPTH x=-2.890 nearest signal row pad B12, clearance 0.1451
+U3 mask=False minimum gap 0.1500 (10,9)
+U3 mask=True minimum gap 0.1250 (15,1)
+MIC1 NPTH D=0.600, minimum ring clearance 0.2124, D+0.10 concentric 0.1624
