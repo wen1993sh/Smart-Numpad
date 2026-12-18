@@ -1,0 +1,3 @@
+189 references, only four footprint bindings changed. 510 endpoints / 107 nets unchanged.
+Seven pages saved, no overlap. Native BOM checked. J1, ENC1, MIC1 and U3 geometry spot checks passed.
+ERC gate false: Ground-IN group (35 objects), 131 warning objects. No PCB DRC or manufacturing approval.

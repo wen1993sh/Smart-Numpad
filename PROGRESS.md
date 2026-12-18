@@ -1,5 +1,7 @@
 # Smart Numpad 进度 · 2026-12-18
 
+> [G2-R1 封装候选](05_PCB/Review/inputs/2026-12-18/G2-R1/README.md) 工作工程已更新 J1、ENC1、U3、MIC1，原 V1.8 包保留。双网表连接一致，ERC 新增 ENC1 匹配警告。固定槽、阻焊、钢网待复核。G2 未通过，不进入 Layout。
+
 > [G2 封装复核](05_PCB/Review/G2-Geometry.md) J1 固定槽偏小、ENC1 信号孔偏大，U3 阻焊及 MIC1 钢网待核。19 颗灯串联网络已核。G1 静态通过，G2 未通过，冻结 V1.8，暂停 Layout。
 
 > [G2 电源初核](05_PCB/Review/G2-Power.md) 43 组焊盘编号已核，五颗 IC 与 TI 示例有尺寸差异，待公差及钢网复核。G1 维持通过，G2 未通过，V1.8 未改图。

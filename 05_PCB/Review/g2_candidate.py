@@ -24,6 +24,51 @@ def change(ref, x):
     if ref == 'ENC1' and n in 'ABCDE':
         x['hole'].update(width=mil(1.05),height=mil(1.05))
         x['centerX'] = mil({'A':-2.5,'B':2.5,'C':0,'D':-2.5,'E':2.5}[n])
+    if ref == 'MIC1':
+        if n != '3':
+            p.update(width=mil(.600), height=mil(.522))
+            x['topPasteExpansion'] = mil(-.050)
+        else:
+            # Keep the four existing GND terminals. Use independent stencil sectors.
+            sx = 1 if x['centerX'] > 30.945 else -1
+            sy = 1 if x['centerY'] > 0 else -1
+            def sector(inner, gap):
+                pts = []
+                for r, rev in ((.8125,False),(inner,True)):
+                    a = math.asin(gap/2/r)
+                    for i in range(33):
+                        t = a + (math.pi/2-2*a)*(32-i if rev else i)/32
+                        pts.extend([round(30.945+sx*mil(r*math.cos(t)),5), sy*mil(r*math.sin(t))])
+                return pts[:2]+['L']+pts[2:]+pts[:2]
+            p['path'] = sector(.5125,.10)
+            x['topPasteExpansion'] = -3937
+            x['topSolderExpansion'] = 0
+            return [(7,sector(.5625,.10))]
+    if ref == 'U3':
+        i = int(n)
+        y0 = .1835  # body centre from layer 48
+        smd = 7 <= i <= 13
+        length = {9:1.35,10:1.70,11:1.35}.get(i,.60)
+        x['topSolderExpansion'] = mil(-.05 if smd else .05)
+        x['topPasteExpansion'] = mil(-.05) if smd else 0
+        p.update(width=mil(.35 if smd else .25), height=mil(length+(.10 if smd else 0)))
+        x.update(padOffsetX=0,padOffsetY=0)
+        if i <= 4:
+            cx,cy = (i-2.5)*.5, -1.15
+        elif i in (9,10,11):
+            cx,cy = (10-i)*.5,1.45-length/2
+        else:
+            cx,cy = (1.4,(i-6.5)*.5) if i<=8 else (-1.4,(13.5-i)*.5)
+        x.update(centerX=mil(cx),centerY=mil(y0+cy))
+        if i in (9,10,11):
+            x['topPasteExpansion'] = -3937
+            result = []
+            size = .72 if i==10 else .575
+            for sign in (-1,1):
+                mid = y0+cy+sign*(length-size)/2
+                a,b,c,d = map(mil,(cx-.125,mid-size/2,cx+.125,mid+size/2))
+                result.append((7,[a,b,'L',c,b,c,d,a,d,a,b]))
+            return result
     return []
 
 seen = set()

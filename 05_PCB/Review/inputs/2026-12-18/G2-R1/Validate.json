@@ -1,0 +1,86 @@
+[
+  {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "file": "01_Core.esch2",
+    "sha256": "F057CB17211C3C9FDF7F61C7116793F10644736D61D2EE706000E7D0A513F1B3"
+  },
+  {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "file": "02_USB_IO.esch2",
+    "sha256": "21DD285F66985C452E61E087B42EC57EEA8488821202D63042E9B90487D4A9B6"
+  },
+  {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "file": "03_Matrix.esch2",
+    "sha256": "40D414E6FE938AEEA4E9FE0477E994699DDA4A97535BD7C337D280F726F9C23D"
+  },
+  {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "file": "04_RGB.esch2",
+    "sha256": "5AC9B6C0E394B36E995D229EF2E558E54D592B08515E009B27534AB0F6A8834A"
+  },
+  {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "file": "05_Power.esch2",
+    "sha256": "70C0A08FC7368608E2F4AE57312F1F4C9A0C5ECE8191BF0A00CCB8192ED8AD5F"
+  },
+  {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "file": "06_Guards.esch2",
+    "sha256": "2EDBC6F6F0B8946276E6A0DF7DB3E8F5F9F5364C5A583AA1BA6839DBF1ED6180"
+  },
+  {
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "file": "07_Interlocks.esch2",
+    "sha256": "6BA66F9758F6A466255AC615102DB4864336015CE26A2A2E1573B11B6A9DD730"
+  }
+]

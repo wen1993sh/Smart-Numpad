@@ -1,0 +1,82 @@
+"""Run with Python 3.10+ in the repository. No source edits."""
+from pathlib import Path
+import csv,json,hashlib,re
+from collections import defaultdict
+
+root=Path(__file__).resolve().parent
+def read(p):
+    return (root/p).read_text('utf-8-sig')
+def obj(p):
+    return json.loads(read(p))
+def components(p):
+    return {x['props']['Designator']:x for x in obj(p)['components'].values()}
+old=components('../V1.8/Numpad-V1.enet')
+now=components('Numpad-V1.enet')
+assert old.keys()==now.keys() and len(now)==189
+changed={k for k in now if now[k]!=old[k]}
+assert changed=={'J1','MIC1','U3','ENC1'}
+for k in sorted(changed):
+    for c in (old[k],now[k]):
+        c['props']={i:v for i,v in c['props'].items() if i not in ('Footprint','FootprintName','Footprint Name')}
+    assert old[k]==now[k]
+endpoints={k+'-'+n:p['net'] for k,c in now.items() for n,p in c['pinInfoMap'].items() if p['net']}
+prot={}
+for group in re.findall(r'(?ms)^\(\n(.*?)^\)',read('Protel.net')):
+    net,*pins=group.strip().splitlines()
+    for pin in pins:
+        key=pin.split()[0]
+        assert key not in prot
+        prot[key]=net.strip()
+assert prot==endpoints and len(prot)==510 and len(set(prot.values()))==107
+print('189 references, only four footprint bindings changed. 510 endpoints / 107 nets unchanged.')
+bom={r[0]:r for r in list(csv.reader(read('BOM.csv').splitlines()))[1:]}
+native={}
+with (root/'BOM-client-UTF16.tsv').open(encoding='utf16') as f:
+    for row in csv.DictReader(f,delimiter='\t'):
+        for k in row['Designator'].split(','):
+            native[k.strip()]=row
+assert native.keys()==bom.keys()==now.keys()
+for k in changed:
+    r=native[k]
+    assert [r['Manufacturer Part'],r['Supplier Part'],r['Footprint']]==bom[k][3:6],k
+    assert bom[k][7]==components('Numpad-V1.enet')[k]['props']['Footprint']
+ids={bom[k][7]:k for k in changed}
+pads=defaultdict(dict)
+fills=defaultdict(list)
+for v in obj('Validate.json'):
+    f=root/'Numpad-V1/sch/Schematic1'/v['file']
+    assert hashlib.sha256(f.read_bytes()).hexdigest().upper()==v['sha256']
+    assert v['summary']['error']==v['summary']['warning']==0
+    k=None
+    for line in f.read_text('utf8').splitlines():
+        if not line.strip() or line.endswith('||'):continue
+        h,x=map(json.loads,line.rstrip('|').split('||'))
+        if h['type']=='DOCHEAD': k=ids.get(x['uuid'])
+        if k and h['type']=='PAD':pads[k].setdefault(x['num'],[]).append(x)
+        if k and h['type']=='FILL' and x['layerId']==7:fills[k].append(x)
+def mm(z):return round(z*.0254,3)
+for k,n in [('J1',20),('ENC1',7),('U3',15),('MIC1',6)]:
+    assert len(pads[k])==n
+for n in '1234':
+    p=pads['J1'][n][0]
+    assert p['plated'] and p['relativeAngle']==90
+    assert [mm(p[y][z]) for y in ['hole','defaultPad'] for z in ['width','height']]==([1.7,.6,1,2.1] if n in '12' else [1.4,.6,1,1.8])
+for n,x in zip('ACBDE',[-2.5,0,2.5,-2.5,2.5]):
+    p=pads['ENC1'][n][0]
+    assert mm(p['centerX'])==x and mm(p['hole']['width'])==1.05
+for n in '12456':
+    p=pads['MIC1'][n][0]
+    assert [mm(p['defaultPad'][z]+2*p['topPasteExpansion']) for z in ('width','height')]==[ .500,.422]
+assert len(pads['MIC1']['3'])==len(fills['MIC1'])==4
+assert len(fills['U3'])==6
+for n in range(1,16):
+    p=pads['U3'][str(n)][0]
+    assert mm(p['topSolderExpansion'])==(-.05 if 7<=n<=13 else .05)
+    assert (p['topPasteExpansion'] < -3000)==(9<=n<=11)
+assert len(obj('Save.json'))==len(obj('Validate.json'))==7
+assert all(ok and not s['overlaps'] and not s['uncheckedComponents'] for _,ok,s in obj('Save.json'))
+ev=[(t['rule'],t['type'],x['name'],x['primitiveId']) for t in obj('ERC.json')['items'] for x in t['primitives']]
+assert ev==[(r[1],r[2],r[3],r[5]) for r in list(csv.reader(read('ERC-disposition.csv').splitlines()))[1:]]
+assert len(ev)==166 and sum(e[1]=='warn' for e in ev)==131 and sum(e[:2]==('Ground-IN','error') for e in ev)==35
+print('Seven pages saved, no overlap. Native BOM checked. J1, ENC1, MIC1 and U3 geometry spot checks passed.')
+print('ERC gate false: Ground-IN group (35 objects), 131 warning objects. No PCB DRC or manufacturing approval.')
