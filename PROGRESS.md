@@ -1,5 +1,7 @@
 # Smart Numpad 进度 · 2026-12-18
 
+> [G2 封装复核](05_PCB/Review/G2-Geometry.md) J1 固定槽偏小、ENC1 信号孔偏大，U3 阻焊及 MIC1 钢网待核。19 颗灯串联网络已核。G1 静态通过，G2 未通过，冻结 V1.8，暂停 Layout。
+
 > [G2 电源初核](05_PCB/Review/G2-Power.md) 43 组焊盘编号已核，五颗 IC 与 TI 示例有尺寸差异，待公差及钢网复核。G1 维持通过，G2 未通过，V1.8 未改图。
 
 > 2026-12-18 [第八轮结论](05_PCB/Review/Response-08-V1.8.md) V1.8 方案 M 的 G1 静态通过，RV17-03 关闭。G2 未通过，下一步按[料号清单](05_PCB/Review/G2-V1.8.csv)核对，暂停 Layout。以下为历史记录与设计依据。
