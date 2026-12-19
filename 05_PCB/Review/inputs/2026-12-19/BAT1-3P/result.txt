@@ -1,0 +1,5 @@
+R3 TS: [('J2', '2'), ('U2', '1')]
+R3 PACK_ID and BAT_OK nets verified. Hypothetical contact only, no circuit simulation.
+NTC 10k +/-1% and bias 72..78uA when valid input: 0.7128..0.7878 V
+Extra current through R64 if tied to TS at 0.75 V, SYS 4.5V: 37.5 uA
+At 75uA, 10k, SYS 4.5V and extra 100k pullup: 1.0909 V
