@@ -1,0 +1,3 @@
+pitch 11.000, outer 12.500, inferred tab pitch 12.100 mm
+W=1.50 L=3.00 straight edge clearance/side=-0.2500, corner lateral clearance/side=-0.3656, max outer span=12.2689, centered tab radial clearance=0.1479 mm
+W=1.42 L=2.92 straight edge clearance/side=-0.2900, corner lateral clearance/side=-0.4134, max outer span=12.1732, centered tab radial clearance=0.1079 mm

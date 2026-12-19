@@ -1,5 +1,7 @@
 # Smart Numpad 进度 · 2026-12-19
 
+> 2026-12-19 [ENC1 实测补充](05_PCB/Review/inputs/2026-12-19/ENC1-measurement/README.md) · 固定脚各 0.9 × 2.3 mm，外跨 13 mm。按刚性直段推算与 R3 槽位冲突，待核测量截面，RV19-01 未关闭。
+
 > 2026-12-19 [G2-R3](05_PCB/Review/inputs/2026-12-19/G2-R3/README.md) · Q9 已改用 AOS AO3400A C20917 及原厂推荐焊盘，待复审。[旋钮及电池选型](05_PCB/Review/inputs/2026-12-19/G2-R3/Selection.md)保留 EC11E15244G1，固定脚待核，BAT1 未冻结，LP102580 仅作尺寸参考。G1 静态通过，G2 未通过，暂停 Layout。下列旧版记录按时间追溯。
 
 > [Review-11 响应](05_PCB/Review/Response-11-G2-R2.md) · G2 未通过。J2 名义孔和 ESD2–4 已关闭，待 ENC1 固定脚、Q9 低栅压选型及电池包。仍使用 R2，未换料或布局。
