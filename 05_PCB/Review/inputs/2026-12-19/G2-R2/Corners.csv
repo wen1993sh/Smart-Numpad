@@ -1,0 +1,27 @@
+﻿case,min,max,unit,scope
+BQ_EN high budget at 1.4V,160.643564,187.878788,uA,two 10uA inputs; available for Q9 and board
+BQ_EN low required at 0.4V,279.653465,310.888889,uA,"2uA allowance based on 0V input test, not specified at 0.4V"
+U7 static Q high screen,3.1245,3.458,V,100uA load condition; excludes Q9 gate transient
+R69 high load,0,34.929293,uA,excluding leakage
+Q1 pull-up at 0.4V,0,65.72104,uA,resistor only; 0.4V is a screening point
+Q3 pull-up at 0.4V,0,38.686869,uA,resistor only; 0.4V is a screening point
+Q4 pull-up at 0.4V,0,481.353535,uA,resistor only; 0.4V is a screening point
+Q7 clamp,0,42.727273,uA,upper bound; excludes stored charge
+Q8 clamp,0,25.803489,uA,upper bound; excludes stored charge
+Q2 abs VGS at BAT 3.0V,2.6,3,V,conditional Q3 achieves 0.4V
+Q2 gate drift per 1uA,0.099,0.101,V,Q3 off
+ADC node floating clamp per 1uA,0.099,0.101,V,"Q2 leakage via R56, Q7 off, no MCU current"
+BAT_OK rise,3.414493,3.728629,V,stress envelope only; see report
+BAT_OK fall,3.064305,3.497427,V,stress envelope only; see report
+Q8 leakage shift per 1uA,0.1782,0.1818,V,at BAT threshold
+K times effective C for 3-7ms,64.474533,147.461555,nF,sufficient for all R65 +/-1%
+U7 width K=0.98,4.103946,5.117266,ms,"C55 initial +/-10%, K typical scenario"
+U7 width sensitivity,2.648301,6.305203,ms,"assumed K and capacitance changes, not limits"
+EN tau nominal,0,10.0,ms,R1 C3 step; not reset guarantee
+OFF residual model,0,20.556661,s,"C34-36 only and typical BQ pull-downs, Q9 off, no other loads"
+ICHG program,262.162429,327.192188,mA,not USB100 delivered current
+IPRE program,23.025558,35.571663,mA,not USB100 delivered current
+ITERM USB100,7.078386,13.087688,mA,"ITERM open, DPPM and thermal loops inactive"
+TS hot trip,3.461538,4.583333,kohm,falling TS
+TS cold trip,25.641026,30.555556,kohm,rising TS
+USB100 plus R4 at 5V,90.049505,100.050505,mA,excluding all other VBUS branches
