@@ -1,3 +1,5 @@
-pitch 11.000, outer 12.500, inferred tab pitch 12.100 mm
-W=1.50 L=3.00 straight edge clearance/side=-0.2500, corner lateral clearance/side=-0.3656, max outer span=12.2689, centered tab radial clearance=0.1479 mm
-W=1.42 L=2.92 straight edge clearance/side=-0.2900, corner lateral clearance/side=-0.4134, max outer span=12.1732, centered tab radial clearance=0.1079 mm
+R3 slot pitch=11.000, nominal outer=12.500, measured outside=13.0 mm
+Conditional symmetric movement per side, not a measured spring travel or pitch.
+ALPS rectangular nominal, required movement=0.2500 mm
+W=1.50 L=3.00 straight edge movement=0.2500, full 2.3 mm edge movement=0.3656, extra vs nominal rectangle=0.1156, outer span limit at full edge=12.2689 mm
+W=1.42 L=2.92 straight edge movement=0.2900, full 2.3 mm edge movement=0.4134, extra vs nominal rectangle=0.1634, outer span limit at full edge=12.1732 mm
