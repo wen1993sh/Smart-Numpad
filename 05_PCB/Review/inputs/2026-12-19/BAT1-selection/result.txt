@@ -1,0 +1,4 @@
+R3 charger, ISET, TMR, ITERM and J2 verified. 3V SYS model (mA): {'rail_off': 841.176, 'black': 888.235, 'white_10': 1050.294, 'white_20': 1212.353, 'white_70': 2022.647, 'pulse_only': 2508.824}
+Fast phase equivalent mAh (4h x low, 5h x nominal, 6h x high): 1049 1480 1963
+Max path resistance at 3.70V, BAT_OK falling stress high and 3A (mOhm): 67.52
+6 screened; no approved SKU. No pack, charge time or protection guarantee.

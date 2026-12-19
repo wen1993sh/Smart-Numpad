@@ -1,5 +1,7 @@
 # 全 3D 打印外壳 · 输入收集
 
+> 2026-12-19 [BAT1 成品筛选](../05_PCB/Review/inputs/2026-12-19/BAT1-selection/README.md) · 仅接受直接购买的标准成品，取消定制路线。六款均未核实可直装，四针在位检测保留，RV13-07 未关闭。
+
 > 2026-12-19 [ENC1 实测补充](../05_PCB/Review/inputs/2026-12-19/ENC1-measurement/README.md) · 照片确认固定脚向外折弯后内收。13.0 mm 记录为外跨，撤回直脚中心距推算，保留 R3 槽位，RV19-01 待核。
 
 > 2026-12-19 [G2-R3](../05_PCB/Review/inputs/2026-12-19/G2-R3/README.md) · Q9 已改用 AOS AO3400A C20917 及原厂推荐焊盘，待复审。[旋钮及电池选型](../05_PCB/Review/inputs/2026-12-19/G2-R3/Selection.md)保留 EC11E15244G1，固定脚待核，BAT1 未冻结，LP102580 仅作尺寸参考。G1 静态通过，G2 未通过，暂停 Layout。下列旧版记录按时间追溯。

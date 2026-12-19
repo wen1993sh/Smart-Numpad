@@ -1,5 +1,7 @@
 # PCB V1 主控与电源设计基线
 
+> 2026-12-19 [BAT1 成品筛选](Review/inputs/2026-12-19/BAT1-selection/README.md) · 仅接受直接购买的标准成品，取消定制路线。六款均未核实可直装，四针在位检测保留，RV13-07 未关闭。
+
 > 2026-12-19 [G2-R3](Review/inputs/2026-12-19/G2-R3/README.md) · Q9 已改用 AOS AO3400A C20917 及原厂推荐焊盘，待复审。[旋钮及电池选型](Review/inputs/2026-12-19/G2-R3/Selection.md)保留 EC11E15244G1，固定脚待核，BAT1 未冻结，LP102580 仅作尺寸参考。G1 静态通过，G2 未通过，暂停 Layout。下列旧版记录按时间追溯。
 
 > 2026-12-19 [G2-R2 复审包](Review/inputs/2026-12-19/G2-R2/README.md) · [低压驱动、启动与电池复算](Review/inputs/2026-12-19/G2-R2/Electric.md)。更新 J2 及 ESD2–4 封装，方案 M 与 107 网不变。G1 沿用静态通过，G2 实物及工艺证据仍缺，暂停 Layout。
