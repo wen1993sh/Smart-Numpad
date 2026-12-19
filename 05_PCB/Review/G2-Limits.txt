@@ -1,0 +1,20 @@
+189 refs. PTH D1.05: [('ENC1', 'A'), ('ENC1', 'B'), ('ENC1', 'C'), ('ENC1', 'D'), ('ENC1', 'E')]
+ENC1 slot 1.50x3.00, tab length 2.60: max centered width 1.0198
+ENC1 slot 1.50x3.00, tab length 2.70: max centered width 0.9000
+ENC1 slot 1.42x2.92, tab length 2.60: max centered width 0.8980
+ENC1 slot 1.42x2.92, tab length 2.70: max centered width 0.7592
+J1 clearance radius 0.525, B1 GND: loss 0.00813 mm2 (2.36%)
+J1 clearance radius 0.525, A9 VBUS: loss 0.00043 mm2 (0.13%)
+J1 clearance radius 0.525, A4 VBUS: loss 0.00044 mm2 (0.13%)
+J1 clearance radius 0.525, B12 GND: loss 0.00813 mm2 (2.36%)
+J1 clearance radius 0.575, A12 GND: loss 0.00016 mm2 (0.04%)
+J1 clearance radius 0.575, B1 GND: loss 0.02245 mm2 (6.51%)
+J1 clearance radius 0.575, A9 VBUS: loss 0.00568 mm2 (1.65%)
+J1 clearance radius 0.575, A4 VBUS: loss 0.00572 mm2 (1.66%)
+J1 clearance radius 0.575, B12 GND: loss 0.02245 mm2 (6.51%)
+J1 clearance radius 0.575, A1 GND: loss 0.00016 mm2 (0.04%)
+U3.9 LX2: paste 0.28750 mm2, relative to designed opening 85.19%, 1:1 56.65%
+U3.10 GND: paste 0.36000 mm2, relative to designed opening 84.71%, 1:1 57.14%
+U3.11 LX1: paste 0.28750 mm2, relative to designed opening 85.19%, 1:1 56.65%
+MIC1 hole D0.600: residual radial copper 0.3001, paste inner margin to clearance 0.0500, paste-to-hole 0.2624
+MIC1 hole D0.700: residual radial copper 0.2625, paste inner margin to clearance 0.0124, paste-to-hole 0.2124
