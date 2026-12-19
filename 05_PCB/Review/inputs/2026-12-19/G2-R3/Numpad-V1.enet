@@ -1,6 +1,6 @@
 {
     "version": "2.0.0",
-    "projectId": "a45de044b08d36fd981f2d712951de54c6111f4d60d77db6adf60f3916776515",
+    "projectId": "90e8a527dcb7fe0de48cde3ab7c6656b0a1a33c3c851f43e101e8874d196aa43",
     "components": {
         "gge1": {
             "props": {
@@ -10088,14 +10088,14 @@
                 "Add into BOM": "yes",
                 "Convert to PCB": "yes",
                 "Device": "de37284044af0d23",
-                "Footprint": "bdad16194d454cb292a50525f39c3ffd",
+                "Footprint": "6167ad40a03cfbaa",
                 "PCB Layer": "Default",
                 "Symbol": "ea28b6fb60ecc653",
                 "Designator": "Q9",
                 "Unique ID": "gge172",
                 "Value": "AO3400A",
                 "Name": "AO3400A",
-                "Footprint Name": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+                "Footprint Name": "AO3400A_AOS_PO00001N_R3",
                 "Manufacturer Part": "AO3400A",
                 "Manufacturer": "Alpha & Omega Semiconductor",
                 "Supplier Part": "C20917",
@@ -10104,7 +10104,7 @@
                 "Channel ID": "$2I4",
                 "Reuse Block": "",
                 "DeviceName": "AO3400A",
-                "FootprintName": "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+                "FootprintName": "AO3400A_AOS_PO00001N_R3"
             },
             "altLibs": {
                 "devices": [],

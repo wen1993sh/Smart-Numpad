@@ -25,3 +25,6 @@ ITERM USB100,7.078386,13.087688,mA,"ITERM open, DPPM and thermal loops inactive"
 TS hot trip,3.461538,4.583333,kohm,falling TS
 TS cold trip,25.641026,30.555556,kohm,rising TS
 USB100 plus R4 at 5V,90.049505,100.050505,mA,excluding all other VBUS branches
+Q9 low estimate,0,14.922667,uV,25C 2.5V Rds rating; not a full-temperature VOL specification
+Q9 leakage headroom,155.643564,159.643564,uA,using 30V IDSS 55C and 25C at zero gate bias
+Q9 high-Z gate tau,63.0,63.0,us,630pF typical; ignores U7 active output and nonlinear capacitance

@@ -1,5 +1,7 @@
 # Numpad 项目路线图
 
+> 2026-12-19 [G2-R3](../05_PCB/Review/inputs/2026-12-19/G2-R3/README.md) · Q9 已改用 AOS AO3400A C20917 及原厂推荐焊盘，待复审。[旋钮及电池选型](../05_PCB/Review/inputs/2026-12-19/G2-R3/Selection.md)保留 EC11E15244G1，固定脚待核，BAT1 未冻结，LP102580 仅作尺寸参考。G1 静态通过，G2 未通过，暂停 Layout。下列旧版记录按时间追溯。
+
 > 2026-12-19 [G2-R2 复审包](../05_PCB/Review/inputs/2026-12-19/G2-R2/README.md) · [低压驱动、启动与电池复算](../05_PCB/Review/inputs/2026-12-19/G2-R2/Electric.md)。更新 J2 及 ESD2–4 封装，方案 M 与 107 网不变。G1 沿用静态通过，G2 实物及工艺证据仍缺，暂停 Layout。
 
 > 2026-12-19 [第十轮响应](../05_PCB/Review/Response-10-G2-JLC.md) · [封装复算图](../05_PCB/Review/G2-Limits.svg)。RV18-01 已关闭。沿用 G2-R1 工程和 R1.1 BOM，按成品孔、清铜、阻焊和钢网条件复核，原咨询单归档。G1 静态通过，G2 未通过，暂停 Layout。以下为历史记录。

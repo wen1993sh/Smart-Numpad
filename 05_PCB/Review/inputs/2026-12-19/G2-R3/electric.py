@@ -66,6 +66,14 @@ add('ITERM USB100',.027*797/b*1000,.04*975/a*1000,'mA','ITERM open, DPPM and the
 add('TS hot trip',.270/78e-6/1000,.330/72e-6/1000,'kohm','falling TS')
 add('TS cold trip',2/78e-6/1000,2.2/72e-6/1000,'kohm','rising TS')
 add('USB100 plus R4 at 5V',90+5000/limit('R4')[1],100+5000/limit('R4')[0],'mA','excluding all other VBUS branches')
+# AOS AO3400A, supplier PO-00001 N footprint. These are design screens.
+assert bom['Q9']['候选订货号']=='AO3400A'
+required=next(v[2] for v in data if v[0].startswith('BQ_EN low'))
+budget=next(v[1] for v in data if v[0].startswith('BQ_EN high'))
+add('Q9 low estimate',0,required*.048,'uV','25C 2.5V Rds rating; not a full-temperature VOL specification')
+add('Q9 leakage headroom',budget-5,budget-1,'uA','using 30V IDSS 55C and 25C at zero gate bias')
+tau=ohm('R69')*630e-6
+add('Q9 high-Z gate tau',tau,tau,'us','630pF typical; ignores U7 active output and nonlinear capacitance')
 with (root/'Corners.csv').open('w',encoding='utf-8-sig',newline='') as f:
     csv.writer(f,lineterminator='\n').writerows(data)
 print('Circuit guards OK',len(data)-1,'screens')

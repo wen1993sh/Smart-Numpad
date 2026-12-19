@@ -17,7 +17,7 @@ changed={k for k in now if now[k]!=old[k]}
 assert changed=={'Q9'}
 for k in sorted(changed):
     for c in (old[k],now[k]):
-        c['props']={i:v for i,v in c['props'].items() if i not in ('Device','Name','Value','Manufacturer Part','Manufacturer','Supplier Part','DeviceName')}
+        c['props']={i:v for i,v in c['props'].items() if i not in ('Device','Name','Value','Manufacturer Part','Manufacturer','Supplier Part','DeviceName','Footprint','Footprint Name','FootprintName')}
     assert old[k]==now[k]
 endpoints={k+'-'+n:p['net'] for k,c in now.items() for n,p in c['pinInfoMap'].items() if p['net']}
 prot={}
@@ -40,19 +40,19 @@ for k in changed:
     r=native[k]
     assert [r['Manufacturer Part'],r['Supplier Part'],r['Footprint']]==bom[k][3:6],k
     assert bom[k][7]==components('Numpad-V1.enet')[k]['props']['Footprint']
-ids={bom[k][7]:k for k in ['J1','MIC1','U3','ENC1','J2','ESD2']}
+ids={bom[k][7]:k for k in ['J1','MIC1','U3','ENC1','J2','ESD2','Q9']}
 base={r[0]:r for r in list(csv.reader(read('../G2-R2/BOM.csv').splitlines()))[1:]}
 full=components('Numpad-V1.enet')
 assert set(bom)==set(base) and len(bom)==189
 for k,row in bom.items():
     for i,v in enumerate(row):
-        if k not in changed or i not in (2,3,4,6,11):
+        if k not in changed or i not in (2,3,4,5,6,7,11,13):
             assert v==base[k][i],(k,i)
     if not k.startswith('TP'):
         assert row[7]==full[k]['props']['Footprint'],k
         assert row[3:5]==[native[k]['Manufacturer Part'],native[k]['Supplier Part']],k
 assert sum(len(v['pinInfoMap']) for v in full.values())==527
-assert sum(bool(v[13]) for v in bom.values())==8
+assert sum(bool(v[13]) for v in bom.values())==9
 assert bom['MIC1'][10]=='用户确认停产余料，标准型SMT，下单复核'
 assert obj('Numpad-V1.enet')['designRule']==obj('../G2-R2/Numpad-V1.enet')['designRule']
 
@@ -136,3 +136,15 @@ assert p['Manufacturer']==bom['Q9'][11]=='Alpha & Omega Semiconductor'
 assert p['Supplier Part']=='C20917'
 assert all(bom[k][4]=='C727149' for k in ('Q1','Q3','Q4','Q7','Q8'))
 print('Q9 AOS AO3400A C20917, 5 remaining C727149 verified.')
+
+for n,x,y in [('1',1.2,-.95),('2',1.2,.95),('3',-1.2,0)]:
+    pad=pads['Q9'][n][0]
+    assert (mm(pad['centerX']),mm(pad['centerY']))==(x,y)
+    assert all(mm(pad['defaultPad'][d])==.8 for d in ('width','height'))
+print('Q9 AOS PO-00001 N land pattern OK')
+
+assembly=list(csv.reader(read('Assembly.csv').splitlines()))[1:]
+assert len(assembly)==217
+assert [x[2:4] for x in assembly if x[0]=='Q9']==[['AO3400A','AO3400A']]
+assert all(x[1] in full for x in assembly if x[1] not in ('','-'))
+print('217 assembly rows checked against electrical references.')

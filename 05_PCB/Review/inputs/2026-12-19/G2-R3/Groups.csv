@@ -40,6 +40,6 @@ AO3401A,C5122001,SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR,bdad16194d454cb292a50525f39c3
 0603WAF2204T5E,C22938,R0603,50b4943912284dab97752312e589e9e2,1,R53,编码 2.2e+06 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C22938.html,待核
 0603WAF1001T5E,C21190,R0603,50b4943912284dab97752312e589e9e2,1,R57,编码 1000 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C21190.html,待核
 S4B-XH-A-1(LF)(SN),C163037,S4B_XH_A_1_D100_G2R2,4fcab5b4c566500b,1,J2,R2 孔 1.00，孔距 2.50，四线顺序和成品孔待验,https://www.lcsc.com/product-detail/C163037.html,待核
-AO3400A,C20917,SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR,bdad16194d454cb292a50525f39c3ffd,1,Q9,AOS AO3400A 1G 2S 3D，2.5V 档，核焊趾和关断时序,https://www.lcsc.com/product-detail/C20917.html,待核
+AO3400A,C20917,AO3400A_AOS_PO00001N_R3,6167ad40a03cfbaa,1,Q9,AOS AO3400A 1G 2S 3D，2.5V 档，核焊趾和关断时序,https://www.lcsc.com/product-detail/C20917.html,待核
 TLV3012BIDBVR,C20345924,SOT-23-6_L2.9-W1.7-P0.95-LS2.8-BL,0993ca28bb2e4897a6dc99101ea8bc1d,1,U6,TLV3012B 限 B 版，DBV 脚尖余量及 UV 门限待验证,https://www.lcsc.com/product-detail/C20345924.html,待核
 SN74LVC1G123DCUR,C352969,VSSOP-8_L2.3-W2.0-P0.50-LS3.1-BL,3feaf71d96744de38684439590d63382,1,U7,DCU 八脚，6/7 接 C55，脉宽温漂和启动待测,https://www.lcsc.com/product-detail/C352969.html,待核
