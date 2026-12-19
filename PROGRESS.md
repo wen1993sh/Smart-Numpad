@@ -1,5 +1,7 @@
 # Smart Numpad 进度 · 2026-12-19
 
+> 2026-12-19 [G2-R2 复审包](05_PCB/Review/inputs/2026-12-19/G2-R2/README.md) · [低压驱动、启动与电池复算](05_PCB/Review/inputs/2026-12-19/G2-R2/Electric.md)。更新 J2 及 ESD2–4 封装，方案 M 与 107 网不变。G1 沿用静态通过，G2 实物及工艺证据仍缺，暂停 Layout。
+
 > 2026-12-19 [第十轮响应](05_PCB/Review/Response-10-G2-JLC.md) · [封装复算图](05_PCB/Review/G2-Limits.svg)。RV18-01 已关闭。沿用 G2-R1 工程和 R1.1 BOM，按成品孔、清铜、阻焊和钢网条件复核，原咨询单归档。G1 静态通过，G2 未通过，暂停 Layout。以下为历史记录。
 
 > [嘉立创工艺预审](05_PCB/Review/G2-JLC.md) · [分工种咨询单](05_PCB/Review/G2-JLC-Questions.md)。先核 EC11 成品孔公差、U3 阻焊保留及 J1 孔周清铜。尚未向外发送，G2 未通过，工程沿用 G2-R1、BOM 用 R1.1。

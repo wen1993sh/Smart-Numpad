@@ -17,8 +17,8 @@ Q8 leakage shift per 1uA,0.1782,0.1818,V,at BAT threshold
 K times effective C for 3-7ms,64.474533,147.461555,nF,sufficient for all R65 +/-1%
 U7 width K=0.98,4.103946,5.117266,ms,"C55 initial +/-10%, K typical scenario"
 U7 width sensitivity,2.648301,6.305203,ms,"assumed K and capacitance changes, not limits"
-EN tau nominal,0,10.0,ms,R1 C3 step; not reset guarantee
-OFF residual model,0,20.556661,s,"C34-36 only and typical BQ pull-downs, Q9 off, no other loads"
+EN tau nominal,10.0,10.0,ms,R1 C3 step; not reset guarantee
+OFF residual model,20.556661,20.556661,s,"C34-36 only and typical BQ pull-downs, Q9 off, no other loads"
 ICHG program,262.162429,327.192188,mA,not USB100 delivered current
 IPRE program,23.025558,35.571663,mA,not USB100 delivered current
 ITERM USB100,7.078386,13.087688,mA,"ITERM open, DPPM and thermal loops inactive"

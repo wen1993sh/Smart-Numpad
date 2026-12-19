@@ -113,3 +113,19 @@ assert not prior-current
 assert sorted((level,rule,name.split('(')[0]) for level,rule,_,name in current-prior)==[
     ('warn','ATTRMATCHCODE',n) for n in ['ESD2','ESD3','ESD4']]
 print('All 167 procurement MPN/code pairs and all 189 statuses preserved. No previous ERC object removed.')
+
+def net(ref,pin):
+    return full[ref]['pinInfoMap'][pin]['net']
+def table(name):
+    return list(csv.reader(read('../../2026-12-18/V1.8/'+name+'-check.csv').splitlines()))[1:]
+gpio=table('GPIO')
+assert len(gpio)==len({x[1] for x in gpio})==len({x[0] for x in gpio})==30
+for number,pad,expected,actual in gpio:
+    assert net('U1',pad)==expected==actual,(number,pad)
+matrix=table('Matrix')
+assert len(matrix)==len({(x[1],x[5]) for x in matrix})==20
+for key,col,sw,kd,d,row in matrix:
+    ref,i,j=('ENC1','D','E') if sw=='ENC1.D/E' else (sw,'1','2')
+    assert net(ref,i)==col and net(ref,j)==net(d,'2')==kd and net(d,'1')==row,key
+assert [net('J2',str(i)) for i in range(1,5)]==['BAT','TS','GND','PACK_ID']
+print('30 GPIO and 20 switch/diode paths match V1.8 tables. J2 pin order OK.')

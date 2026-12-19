@@ -1,0 +1,7 @@
+189 references, only four footprint bindings changed. 510 endpoints / 107 nets unchanged.
+Seven pages saved, no overlap. Native BOM checked. J1, ENC1, MIC1, U3, J2 and ESD geometry spot checks passed.
+ERC gate false: Ground-IN group (35 objects), 134 warning objects. No PCB DRC or manufacturing approval.
+All 167 procurement MPN/code pairs and all 189 statuses preserved. No previous ERC object removed.
+30 GPIO and 20 switch/diode paths match V1.8 tables. J2 pin order OK.
+Circuit guards OK 26 screens
+43 groups / 167 purchase positions / 229 pad rows. 20 diode and 19 LED nets checked.

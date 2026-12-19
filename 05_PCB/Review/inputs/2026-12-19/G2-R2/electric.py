@@ -32,6 +32,7 @@ for k,a,b in [('R66','3V3','BQ_EN'),('R65','3V3','T_RC'),('C55','T_CAP','T_RC'),
 assert bom['C55']['规格或键名']=='100nF' and bom['C3']['规格或键名']=='1uF'
 data=[['case','min','max','unit','scope']]
 def add(key,x,y,unit,scope):
+    if key in ('EN tau nominal','OFF residual model'): x=y  # single scenario
     data.append([key,round(x,6),round(y,6),unit,scope])
 lo,hi=3.2245,3.458
 bat,sys,led=4.23,4.5,5.1654
