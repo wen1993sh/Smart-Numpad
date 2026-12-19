@@ -1,0 +1,134 @@
+{
+  "profile": {
+    "boards": {
+      "b7e2249c2de6587d": {
+        "uuid": "b7e2249c2de6587d",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "4c0de61f97332023": {
+        "uuid": "4c0de61f97332023",
+        "name": "Schematic1",
+        "board": "b7e2249c2de6587d",
+        "source": "",
+        "version": "1797519143903",
+        "updateTime": 1797519143903
+      }
+    },
+    "sheets": {
+      "f5ed2c383bf72742": {
+        "uuid": "f5ed2c383bf72742",
+        "title": "01_Core",
+        "schematic_uuid": "4c0de61f97332023",
+        "zIndex": 1,
+        "source": "",
+        "version": "1797347853654",
+        "updateTime": 1797347853654
+      },
+      "3476f4e899425d70": {
+        "uuid": "3476f4e899425d70",
+        "title": "02_USB_IO",
+        "schematic_uuid": "4c0de61f97332023",
+        "zIndex": 2,
+        "source": "",
+        "version": "1797429410573",
+        "updateTime": 1797429410573
+      },
+      "5118380abd1c3ea0": {
+        "uuid": "5118380abd1c3ea0",
+        "title": "03_Matrix",
+        "schematic_uuid": "4c0de61f97332023",
+        "zIndex": 3,
+        "source": "",
+        "version": "1797347853654",
+        "updateTime": 1797347853654
+      },
+      "224a0a155f9a89ea": {
+        "uuid": "224a0a155f9a89ea",
+        "title": "04_RGB",
+        "schematic_uuid": "4c0de61f97332023",
+        "zIndex": 4,
+        "source": "",
+        "version": "1797347853654",
+        "updateTime": 1797347853654
+      },
+      "01ff44007c436041": {
+        "uuid": "01ff44007c436041",
+        "title": "05_Power",
+        "schematic_uuid": "4c0de61f97332023",
+        "zIndex": 5,
+        "source": "",
+        "version": "1797347853654",
+        "updateTime": 1797347853654
+      },
+      "968ff6ad316ba66a": {
+        "uuid": "968ff6ad316ba66a",
+        "title": "06_Guards",
+        "schematic_uuid": "4c0de61f97332023",
+        "zIndex": 6,
+        "source": "",
+        "version": "1797519143266",
+        "updateTime": 1797519143266
+      },
+      "5115f092a78e06d1": {
+        "uuid": "5115f092a78e06d1",
+        "title": "07_Interlocks",
+        "schematic_uuid": "4c0de61f97332023",
+        "zIndex": 7,
+        "source": "",
+        "version": "1797519143903",
+        "updateTime": 1797519143903
+      },
+      "340a7e6886e9370b": {
+        "uuid": "340a7e6886e9370b",
+        "title": "08_Battery",
+        "schematic_uuid": "4c0de61f97332023",
+        "zIndex": 8,
+        "source": "",
+        "version": "1797690547356",
+        "updateTime": 1797690547356
+      }
+    },
+    "pcbs": {
+      "af32ac0d1aaffb61": {
+        "uuid": "af32ac0d1aaffb61",
+        "title": "PCB1",
+        "board": "b7e2249c2de6587d",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797347610972",
+        "updateTime": 1797347610972
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {},
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  },
+  "default_sheet": ""
+}

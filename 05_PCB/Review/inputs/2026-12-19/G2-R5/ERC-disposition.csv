@@ -1,0 +1,178 @@
+﻿编号,原始规则,原始级别,原始对象名,位号,图元ID,说明,处置
+1,Ground-IN,error,1,U1,18173b76e3e73ea6-ce4eeb5f165fff8a,地端，与同网固定低输入一起列出,保留接线，提请复审
+2,Ground-IN,error,40,U1,18173b76e3e73ea6-be79c8744ee22c9b,地端，与同网固定低输入一起列出,保留接线，提请复审
+3,Ground-IN,error,41,U1,18173b76e3e73ea6-ea8dd8ed128114e7,地端，与同网固定低输入一起列出,保留接线，提请复审
+4,Ground-IN,error,3,MIC1,be876c655d9ee07a-87c85ebe07456306,地端，与同网固定低输入一起列出,保留接线，提请复审
+5,Ground-IN,error,3,U5,ab70d0fc4db49e9f-3845f96e52d75394,地端，与同网固定低输入一起列出,保留接线，提请复审
+6,Ground-IN,error,1,LED01,4811e841900cb395-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+7,Ground-IN,error,1,LED02,cc602add3bbca514-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+8,Ground-IN,error,1,LED03,58d0d8d9714dcde4-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+9,Ground-IN,error,1,LED04,66613ecb74625358-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+10,Ground-IN,error,1,LED05,0f61d85f657e3e08-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+11,Ground-IN,error,1,LED06,09172921076f95f5-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+12,Ground-IN,error,1,LED07,678677e3536be708-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+13,Ground-IN,error,1,LED08,96b2c82d26f3bf1f-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+14,Ground-IN,error,1,LED09,ba5148c083a5f7f6-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+15,Ground-IN,error,1,LED10,43a236656659386d-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+16,Ground-IN,error,1,LED11,ac5848ea9acb052e-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+17,Ground-IN,error,1,LED12,ca0a5ce44d0933ef-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+18,Ground-IN,error,1,LED13,1df589dc6eb8a939-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+19,Ground-IN,error,1,LED14,06d9ca4d94a741ac-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+20,Ground-IN,error,1,LED15,bdb5533baac08be1-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+21,Ground-IN,error,1,LED16,f32398daabea331d-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+22,Ground-IN,error,1,LED17,59660bf299079c25-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+23,Ground-IN,error,1,LED18,60c939e14196f6f5-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+24,Ground-IN,error,1,LED19,f5b04cffc37940e0-47cfee4bd6d6da4f,地端，与同网固定低输入一起列出,保留接线，提请复审
+25,Ground-IN,error,8,U2,a7c89c785f17addd-fb92e0dd99ff71b0,地端，与同网固定低输入一起列出,保留接线，提请复审
+26,Ground-IN,error,17,U2,a7c89c785f17addd-3e8b8d2e3535a863,地端，与同网固定低输入一起列出,保留接线，提请复审
+27,Ground-IN,error,4,U3,5f28a5a167c1afdc-09803644d209d844,地端，与同网固定低输入一起列出,保留接线，提请复审
+28,Ground-IN,error,10,U3,5f28a5a167c1afdc-dc4e5a7c03f93b4b,地端，与同网固定低输入一起列出,保留接线，提请复审
+29,Ground-IN,error,4,U4,9d60af68302baead-3d63f9a75f94dbbd,地端，与同网固定低输入一起列出,保留接线，提请复审
+30,Ground-IN,error,2,U6,792b2750f4f4d983-bffa12dca95323c8,地端，与同网固定低输入一起列出,保留接线，提请复审
+31,Ground-IN,error,4,U7,de2d989c165f1dac-7bb598278da2afce,地端，与同网固定低输入一起列出,保留接线，提请复审
+32,Ground-IN,error,2,MIC1,be876c655d9ee07a-fea35749a08510a5,LR接低选择左声道,保留接线，提请复审
+33,Ground-IN,error,15,U3,5f28a5a167c1afdc-0988485dae26936e,VSEL低，FB2未使用,保留接线，提请复审
+34,Ground-IN,error,1,U7,de2d989c165f1dac-7ec2fe9484260bf1,A低使B上升沿可触发,保留接线，提请复审
+35,ATTRMATCHCODE,warn,U1($8I1),U1,18173b76e3e73ea6,ESP32-S3-WROOM-1-N16R8 / C2913202，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+36,ATTRMATCHCODE,warn,R1($8I4),R1,6abba18528fa0964,0603WAF1002T5E / C25804，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+37,ATTRMATCHCODE,warn,S1($8I6),S1,ff60c9b56d7d0670,B3U-1000P / C231329，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+38,ATTRMATCHCODE,warn,S2($8I7),S2,453a9a5ab581baa8,B3U-1000P / C231329，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+39,ATTRMATCHCODE,warn,R2($8I8),R2,ede8d59cbc631079,0603WAF1002T5E / C25804，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+40,ATTRMATCHCODE,warn,J4($8I9),J4,a82f7c83fde8b153,B-2100S04P-A110 / C124378，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+41,ATTRMATCHCODE,warn,J1($1I1),J1,006e866dd64fee1d,USB4105-GF-A / C3020560，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+42,ATTRMATCHCODE,warn,RCC1($1I2),RCC1,c42e842d0192dd12,0603WAF5101T5E / C23186，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+43,ATTRMATCHCODE,warn,RCC2($1I3),RCC2,3d69232eacdde3e9,0603WAF5101T5E / C23186，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+44,ATTRMATCHCODE,warn,RDP($1I4),RDP,60a383c6e1cb09f0,0603WAF220JT5E / C23345，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+45,ATTRMATCHCODE,warn,RDM($1I5),RDM,5c3c322ac9a9ff1f,0603WAF220JT5E / C23345，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+46,ATTRMATCHCODE,warn,ESD1($1I6),ESD1,130bc151ecff1060,TPD2EUSB30DRTR / C97502，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+47,ATTRMATCHCODE,warn,Q1($1I7),Q1,790b171824fd00f7,2N7002 / C727149，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+48,ATTRMATCHCODE,warn,R3($1I8),R3,2d274938320be293,0603WAF4702T5E / C25819，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+49,ATTRMATCHCODE,warn,R4($1I9),R4,bf3bd1339808e566,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+50,ATTRMATCHCODE,warn,MIC1($1I10),MIC1,be876c655d9ee07a,ICS-43434 / C5656610，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+51,ATTRMATCHCODE,warn,RMIC1($1I12),RMIC1,b6766cab91b3f916,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+52,ATTRMATCHCODE,warn,J3($1I13),J3,d47965546f3bcddb,2.54-1*8P母环保 / C27438，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+53,ATTRMATCHCODE,warn,ENC1($1I14),ENC1,8e2880a7160944b0,EC11E15244G1 / C370970，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+54,ATTRMATCHCODE,warn,K01($7I1),K01,aa0960c0027a5a5c,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+55,ATTRMATCHCODE,warn,D01($7I2),D01,11254d617d15f81e,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+56,ATTRMATCHCODE,warn,K02($7I3),K02,a80f585a7b558f2f,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+57,ATTRMATCHCODE,warn,D02($7I4),D02,51b7fe958a5ce7b9,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+58,ATTRMATCHCODE,warn,K03($7I5),K03,a038417921eb04d4,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+59,ATTRMATCHCODE,warn,D03($7I6),D03,08d95a30602ce5e9,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+60,ATTRMATCHCODE,warn,K04($7I7),K04,e6bedbd53344e2a2,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+61,ATTRMATCHCODE,warn,D04($7I8),D04,f7af86e90a592796,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+62,ATTRMATCHCODE,warn,K05($7I9),K05,d3efcb14d34e2310,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+63,ATTRMATCHCODE,warn,D05($7I10),D05,0ba1548c31fb2272,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+64,ATTRMATCHCODE,warn,K06($7I11),K06,a8fc235811bdb73c,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+65,ATTRMATCHCODE,warn,D06($7I12),D06,578db5b7035dd047,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+66,ATTRMATCHCODE,warn,K07($7I13),K07,b99cb26561aaf337,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+67,ATTRMATCHCODE,warn,D07($7I14),D07,b591bbfdc5785985,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+68,ATTRMATCHCODE,warn,K08($7I15),K08,19997829af381c53,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+69,ATTRMATCHCODE,warn,D08($7I16),D08,99a5242a47c27bc1,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+70,ATTRMATCHCODE,warn,K09($7I17),K09,58ce54ade5807052,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+71,ATTRMATCHCODE,warn,D09($7I18),D09,11a202813ba2fa65,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+72,ATTRMATCHCODE,warn,K10($7I19),K10,c513b0ea880158a9,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+73,ATTRMATCHCODE,warn,D10($7I20),D10,9251b5e18a4349b8,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+74,ATTRMATCHCODE,warn,K11($7I21),K11,9ccde11a6ea3d3d9,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+75,ATTRMATCHCODE,warn,D11($7I22),D11,dc7ea8a0ca1a0ba0,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+76,ATTRMATCHCODE,warn,K12($7I23),K12,4190d18059929b3a,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+77,ATTRMATCHCODE,warn,D12($7I24),D12,0bc41387125ed96b,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+78,ATTRMATCHCODE,warn,K13($7I25),K13,f2fa633381120311,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+79,ATTRMATCHCODE,warn,D13($7I26),D13,2211adefe81f2f75,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+80,ATTRMATCHCODE,warn,K14($7I27),K14,1551ebdd0abd1fbe,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+81,ATTRMATCHCODE,warn,D14($7I28),D14,9042b7ed88e7d287,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+82,ATTRMATCHCODE,warn,K15($7I29),K15,0bcb25012a75687b,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+83,ATTRMATCHCODE,warn,D15($7I30),D15,ad4adcf66e0bb992,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+84,ATTRMATCHCODE,warn,K16($7I31),K16,18ad3ba6fcff7549,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+85,ATTRMATCHCODE,warn,D16($7I32),D16,09f3e6d94a8d742c,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+86,ATTRMATCHCODE,warn,K17($7I33),K17,4b04991bb036ed9f,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+87,ATTRMATCHCODE,warn,D17($7I34),D17,d73eb621e273605a,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+88,ATTRMATCHCODE,warn,K18($7I35),K18,04d3420dd0d3ae3d,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+89,ATTRMATCHCODE,warn,D18($7I36),D18,dc48cfd0121f9e70,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+90,ATTRMATCHCODE,warn,K19($7I37),K19,4143f48d181d48bc,CPG151101S11 / C2803348，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+91,ATTRMATCHCODE,warn,D19($7I38),D19,e6a498851066ace3,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+92,ATTRMATCHCODE,warn,D20($7I39),D20,772b9361a9d0b301,1N4148W / C2892570，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+93,ATTRMATCHCODE,warn,U5($5I1),U5,ab70d0fc4db49e9f,SN74AHCT1G125DBVR / C7484，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+94,ATTRMATCHCODE,warn,R5($5I2),R5,2ab1260d9f4a932a,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+95,ATTRMATCHCODE,warn,R6($5I3),R6,e08a4df2ab3eb218,0603WAF3300T5E / C23138，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+96,ATTRMATCHCODE,warn,LED01($5I5),LED01,4811e841900cb395,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+97,ATTRMATCHCODE,warn,LED02($5I7),LED02,cc602add3bbca514,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+98,ATTRMATCHCODE,warn,LED03($5I9),LED03,58d0d8d9714dcde4,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+99,ATTRMATCHCODE,warn,LED04($5I11),LED04,66613ecb74625358,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+100,ATTRMATCHCODE,warn,LED05($5I13),LED05,0f61d85f657e3e08,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+101,ATTRMATCHCODE,warn,LED06($5I15),LED06,09172921076f95f5,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+102,ATTRMATCHCODE,warn,LED07($5I17),LED07,678677e3536be708,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+103,ATTRMATCHCODE,warn,LED08($5I19),LED08,96b2c82d26f3bf1f,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+104,ATTRMATCHCODE,warn,LED09($5I21),LED09,ba5148c083a5f7f6,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+105,ATTRMATCHCODE,warn,LED10($5I23),LED10,43a236656659386d,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+106,ATTRMATCHCODE,warn,LED11($5I25),LED11,ac5848ea9acb052e,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+107,ATTRMATCHCODE,warn,LED12($5I27),LED12,ca0a5ce44d0933ef,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+108,ATTRMATCHCODE,warn,LED13($5I29),LED13,1df589dc6eb8a939,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+109,ATTRMATCHCODE,warn,LED14($5I31),LED14,06d9ca4d94a741ac,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+110,ATTRMATCHCODE,warn,LED15($5I33),LED15,bdb5533baac08be1,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+111,ATTRMATCHCODE,warn,LED16($5I35),LED16,f32398daabea331d,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+112,ATTRMATCHCODE,warn,LED17($5I37),LED17,59660bf299079c25,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+113,ATTRMATCHCODE,warn,LED18($5I39),LED18,60c939e14196f6f5,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+114,ATTRMATCHCODE,warn,LED19($5I41),LED19,f5b04cffc37940e0,SK6812MINI-E / C5149201，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+115,ATTRMATCHCODE,warn,U2($4I1),U2,a7c89c785f17addd,BQ24074RGTR / C54313，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+116,ATTRMATCHCODE,warn,SWP($4I2),SWP,9418b7dc248116d0,SS-22D07 / C34982，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+117,ATTRMATCHCODE,warn,RSET($4I3),RSET,495cd3189f62360d,0603WAF3011T5E / C22991，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+118,ATTRMATCHCODE,warn,RILIM($4I4),RILIM,902115f2e54c67ce,0603WAF4321T5E / C23158，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+119,ATTRMATCHCODE,warn,REN1($4I6),REN1,96dc6f9df003e862,0603WAF1002T5E / C25804，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+120,ATTRMATCHCODE,warn,REN2($4I7),REN2,807e6e0b388be9cf,0603WAF1002T5E / C25804，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+121,ATTRMATCHCODE,warn,R7($4I9),R7,9f64d71265b2452e,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+122,ATTRMATCHCODE,warn,R8($4I10),R8,5c11be1cc51b7961,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+123,ATTRMATCHCODE,warn,U3($4I12),U3,5f28a5a167c1afdc,TPS63070RNMR / C109322，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+124,ATTRMATCHCODE,warn,L1($4I13),L1,6093e74088dbe00e,XFL4020-152MEC / C3033018，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+125,ATTRMATCHCODE,warn,R31($4I14),R31,56bb8359d88be000,0603WAF4703T5E / C23178，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+126,ATTRMATCHCODE,warn,R32($4I15),R32,1cac8020f7b5cac8,0603WAF1503T5E / C22807，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+127,ATTRMATCHCODE,warn,U4($4I22),U4,9d60af68302baead,TPS61023DRLR / C919459，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+128,ATTRMATCHCODE,warn,L2($4I23),L2,91e27d17213bdbc9,XEL4030-102MEC / C5441341，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+129,ATTRMATCHCODE,warn,R41($4I24),R41,24a13e2a0dddd485,0603WAF7323T5E / C23239，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+130,ATTRMATCHCODE,warn,R42($4I25),R42,4fe8dd7ca890598a,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+131,ATTRMATCHCODE,warn,R9($4I29),R9,97598d612df363a8,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+132,ATTRMATCHCODE,warn,R51($3I2),R51,fda6903714a7161e,0603WAF1963T5E / C22930，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+133,ATTRMATCHCODE,warn,R52($3I3),R52,29c299265121eb26,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+134,ATTRMATCHCODE,warn,R53($3I4),R53,a5a50f2e50d7b152,0603WAF3904T5E / C23019，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+135,ATTRMATCHCODE,warn,R54($3I9),R54,42af886a1d281923,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+136,ATTRMATCHCODE,warn,R55($3I10),R55,e19bdfd5ca84dc77,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+137,ATTRMATCHCODE,warn,R56($3I11),R56,889444a059a3e62c,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+138,ATTRMATCHCODE,warn,R57($3I12),R57,3e5604e2f59c47b6,0603WAF1001T5E / C21190，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+139,ATTRMATCHCODE,warn,R58($3I15),R58,4885f019992c6e4e,0603WAF1002T5E / C25804，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+140,ATTRMATCHCODE,warn,R59($3I16),R59,53de668f7ccce2b1,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+141,ATTRMATCHCODE,warn,R60($3I18),R60,ec74c93ce9d88270,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+142,ATTRMATCHCODE,warn,R61($3I19),R61,d8c6e0b8c10e5ec3,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+143,ATTRMATCHCODE,warn,ESD2($3I20),ESD2,b5dffee2944ba2f0,TPD1E10B06DPYR / C48260，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+144,ATTRMATCHCODE,warn,ESD3($3I21),ESD3,95c882cecd6c4f42,TPD1E10B06DPYR / C48260，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+145,ATTRMATCHCODE,warn,ESD4($3I22),ESD4,ba91796362cabfad,TPD1E10B06DPYR / C48260，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+146,ATTRMATCHCODE,warn,R63($3I27),R63,80bc2c1049c504a3,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+147,ATTRMATCHCODE,warn,R64($2I2),R64,12aa7193978468a9,0603WAF4702T5E / C25819，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+148,ATTRMATCHCODE,warn,Q9($2I4),Q9,a76c7ecd5b6112ff,AO3400A / C20917，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+149,ATTRMATCHCODE,warn,R65($2I6),R65,52a21d8d2dc059a7,0603WAF4702T5E / C25819，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+150,ATTRMATCHCODE,warn,R66($2I10),R66,0250c47c0330cc44,0603WAF1002T5E / C25804，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+151,ATTRMATCHCODE,warn,R69($2I13),R69,5f1fde229e2d3464,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+152,ATTRMATCHCODE,warn,R70($6I6),R70,4969b51f550079a4,0603WAF1002T5E / C25804，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+153,ATTRMATCHCODE,warn,R71($6I8),R71,2041bf3567e664d7,0603WAF2003T5E / C25811，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+154,ATTRMATCHCODE,warn,R72($6I9),R72,4287870dfcaf6ad5,0603WAF1243T5E / C22788，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+155,ATTRMATCHCODE,warn,R73($6I10),R73,d1716d2bcd17d0ae,0603WAF1873T5E / C22896，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+156,ATTRMATCHCODE,warn,Q10($6I11),Q10,5d720e3dfc1aeef8,AO3400A / C20917，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+157,ATTRMATCHCODE,warn,Q11($6I12),Q11,a4a487bd46a0064a,AO3400A / C20917，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+158,ATTRMATCHCODE,warn,R74($6I13),R74,b61c3ebc61c6ad17,0603WAF1002T5E / C25804，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+159,ATTRMATCHCODE,warn,R75($6I14),R75,9d5063e6eb08f552,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+160,ATTRMATCHCODE,warn,R76($6I15),R76,c4a2b00465153ba5,0603WAF1003T5E / C25803，原生 BOM 已对照，商城与自建符号匹配待复核,保留待审
+161,CHECKFLOATPIN,warn,16,U1,18173b76e3e73ea6-c340b60d2a082aca,启动绑带不接外设,保留待审
+162,CHECKFLOATPIN,warn,26,U1,18173b76e3e73ea6-20edd10eeacdb471,启动绑带不接外设,保留待审
+163,CHECKFLOATPIN,warn,28,U1,18173b76e3e73ea6-92d66072569fcd00,八线内存占用，留空,保留待审
+164,CHECKFLOATPIN,warn,29,U1,18173b76e3e73ea6-75178e4c2d6f86de,八线内存占用，留空,保留待审
+165,CHECKFLOATPIN,warn,30,U1,18173b76e3e73ea6-00fb4b4996668abc,八线内存占用，留空,保留待审
+166,CHECKFLOATPIN,warn,A8,J1,006e866dd64fee1d-713781e076ba67af,USB2.0 不用 SBU,保留待审
+167,CHECKFLOATPIN,warn,B8,J1,006e866dd64fee1d-23e983bb4fa4ce09,USB2.0 不用 SBU,保留待审
+168,CHECKFLOATPIN,warn,4,LED19,f5b04cffc37940e0-dd4955c0ef2de8d1,末灯 DOUT 不再级联,保留待审
+169,CHECKFLOATPIN,warn,7,U2,a7c89c785f17addd-a23495d99c19d06c,PGOOD 开漏状态未读,保留待审
+170,CHECKFLOATPIN,warn,9,U2,a7c89c785f17addd-2b1f572f8faa7458,CHG 开漏状态未读,保留待审
+171,CHECKFLOATPIN,warn,14,U2,a7c89c785f17addd-eafc411ce5ae33bb,TMR 开路使用默认定时，待电芯确认,保留待审
+172,CHECKFLOATPIN,warn,15,U2,a7c89c785f17addd-ef772cbc5bd5117f,ITERM 开路采用默认终止比例，待电芯确认,保留待审
+173,CHECKFLOATPIN,warn,SWP.4,SWP.4,9418b7dc248116d0-88c0d91fe5bb4fcd,未用掷端,保留待审
+174,CHECKFLOATPIN,warn,SWP.7,SWP.7,9418b7dc248116d0-725239d98e721fb4,固定脚，待核外壳导通,保留待审
+175,CHECKFLOATPIN,warn,SWP.8,SWP.8,9418b7dc248116d0-567719e7baacfc77,固定脚，待核外壳导通,保留待审
+176,CHECKFLOATPIN,warn,2,U3,5f28a5a167c1afdc-a1fb30b70ab3df1d,PG 未读,保留待审
+177,CHECKFLOATPIN,warn,6,U3,5f28a5a167c1afdc-0e68f261b5bdcc88,U3.6 FB2 未用悬空，U3.15 VSEL 接 GND，仅使用 FB 分压反馈,保留待审
