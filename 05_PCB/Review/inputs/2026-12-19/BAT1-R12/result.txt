@@ -1,0 +1,6 @@
+TS: J2.2 U2.1 PACK_ID: J2.4 Q8.1 R64.2 TP18.1
+Cold-stop R >= 30.5556 kOhm. Hot-stop R <= 3.4615 kOhm.
+5 degC: 22.05 kOhm, 1587.600..1719.900 mV
+10 degC: 17.96 kOhm, 1293.120..1400.880 mV
+45 degC: 4.911 kOhm, 353.592..383.058 mV
+FAIL: nominal 103AT does not enforce 10..45 degC on R4.
