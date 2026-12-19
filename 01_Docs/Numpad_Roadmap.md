@@ -1,5 +1,7 @@
 # Numpad 项目路线图
 
+> 2026-12-19 [第十轮响应](../05_PCB/Review/Response-10-G2-JLC.md) · [封装复算图](../05_PCB/Review/G2-Limits.svg)。RV18-01 已关闭。沿用 G2-R1 工程和 R1.1 BOM，按成品孔、清铜、阻焊和钢网条件复核，原咨询单归档。G1 静态通过，G2 未通过，暂停 Layout。以下为历史记录。
+
 > [嘉立创工艺预审](../05_PCB/Review/G2-JLC.md) · [分工种咨询单](../05_PCB/Review/G2-JLC-Questions.md)。先核 EC11 成品孔公差、U3 阻焊保留及 J1 孔周清铜。尚未向外发送，G2 未通过，工程沿用 G2-R1、BOM 用 R1.1。
 
 > [Review-09 响应](../05_PCB/Review/Response-09-G2-R1.md) 当前使用 [G2-R1.1 BOM](../05_PCB/Review/inputs/2026-12-18/G2-R1.1/BOM.csv)，工程沿用 G2-R1。MIC1 采购条件已恢复，RV18-01 待复查。G1 静态通过，G2 未通过，先核 J1 和 ENC1 成品槽孔，暂停 Layout。
