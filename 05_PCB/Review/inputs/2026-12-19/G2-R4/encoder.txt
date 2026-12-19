@@ -1,0 +1,9 @@
+edge 1386 arc 302 center 5.739714 1.320824 -10.222254 R 0.6
+edge 1394 arc 311 center 5.739714 -1.179176 -10.222254 R 0.6
+edge 1399 arc 318 center -6.160286 -1.179176 -10.222254 R 0.6
+edge 1433 arc 369 center -6.160286 1.320824 -10.222254 R 0.6
+Free arc outer span mm 13.1
+G2-R3 6 straight 1.5 x at 1.25 6.05902 spring deflection per side 0.49098 rings 0.4 0.5
+G2-R3 7 straight 1.5 x at 1.25 6.05902 spring deflection per side 0.49098 rings 0.4 0.5
+G2-R4 6 straight 2.6 x at 1.25 6.25 spring deflection per side 0.3 rings 0.4 0.5
+G2-R4 7 straight 2.6 x at 1.25 6.25 spring deflection per side 0.3 rings 0.4 0.5

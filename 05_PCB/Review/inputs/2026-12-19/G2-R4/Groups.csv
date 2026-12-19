@@ -1,0 +1,45 @@
+﻿料号,商城,封装,UUID,数量,位号,初核与剩余条件,核对入口,工艺或实物签核
+ESP32-S3-WROOM-1-N16R8,C2913202,WIRELM-SMD_ESP32-S3-WROOM-1,bacdc9b3530d4b9ca5f35adac008b474,1,U1,模组 41 脚含 EPAD；复核天线净空及焊膏,https://www.lcsc.com/product-detail/C2913202.html,待核
+CL21A106KAYNNNE,C15850,C0805,ccb32feceadc4298b406326a506ce8e7,5,C1 CSYS C31 C32 C41,10uF 容值与封装按基线核对，直流偏压、温漂及老化待核,https://www.lcsc.com/product-detail/C15850.html,待核
+CC0603KRX7R9BB104,C14663,C0603,76d6c29a47804db487f8a92b2621751b,28,C2 CMIC1 C5 CLED01 CLED02 CLED03 CLED04 CLED05 CLED06 CLED07 CLED08 CLED09 CLED10 CLED11 CLED12 CLED13 CLED14 CLED15 CLED16 CLED17 CLED18 CLED19 C33 C52 C53 C54 C55 C56,100nF 容值与封装按基线核对，直流偏压、温漂及老化待核,https://www.lcsc.com/product-detail/C14663.html,待核
+0603WAF1002T5E,C25804,R0603,50b4943912284dab97752312e589e9e2,6,R1 R2 REN1 REN2 R58 R66,编码 10000 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C25804.html,待核
+CL10A105KB8NNNC,C15849,C0603,76d6c29a47804db487f8a92b2621751b,3,C3 CIN C51,1uF 容值与封装按基线核对，直流偏压、温漂及老化待核,https://www.lcsc.com/product-detail/C15849.html,待核
+B3U-1000P,C231329,KEY-SMD_B3U-1000PM,7de6de4c8dc5470396d8d3e1a8ec5922,2,S1 S2,Omron 图 2 焊盘间距 3.4，0.8×1.7；图示 1/2 与库左右相反，常开无极性，确认外形,https://www.lcsc.com/product-detail/C231329.html,待核
+B-2100S04P-A110,C124378,HDR-TH_4P-P2.54-V-M,55a1ecf332f24bc1b8208f936e198213,1,J4,1×4、2.54；核线序，防串口适配器反供电,https://www.lcsc.com/product-detail/C124378.html,待核
+USB4105-GF-A,C3020560,USB4105_GF_A_GCT_G2,2182999896a85009,1,J1,R1 固定槽；另核 A4/A9 和 B1/B12 清铜,https://www.lcsc.com/product-detail/C3020560.html,待核
+0603WAF5101T5E,C23186,R0603,50b4943912284dab97752312e589e9e2,2,RCC1 RCC2,编码 5100 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C23186.html,待核
+0603WAF220JT5E,C23345,R0603,50b4943912284dab97752312e589e9e2,2,RDP RDM,编码 22 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C23345.html,待核
+TPD2EUSB30DRTR,C97502,SOT-9X3-3_L1.0-W0.8-P0.35-LS1.0-BR,b71f6fae70d9470182acfca0c8966026,1,ESD1,TI DRT 顶视旋转 180°，1 DP、2 DM、3 GND，1/2 中距 0.70,https://www.lcsc.com/product-detail/C97502.html,待核
+2N7002,C727149,SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR,bdad16194d454cb292a50525f39c3ffd,5,Q1 Q3 Q4 Q7 Q8,TWGMC 1G 2S 3D；低栅压导通、关断漏电未签,https://www.lcsc.com/product-detail/C727149.html,待核
+0603WAF4702T5E,C25819,R0603,50b4943912284dab97752312e589e9e2,2,R3 R65,编码 47000 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C25819.html,待核
+0603WAF1003T5E,C25803,R0603,50b4943912284dab97752312e589e9e2,17,R4 RMIC1 R5 R7 R8 R42 R9 R52 R54 R55 R56 R59 R60 R61 R63 R64 R69,编码 100000 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C25803.html,待核
+ICS-43434,C5656610,ICS43434_D060_G2,f0604890e3c50604,1,MIC1,R1 分段地和声孔，停产余料、标准型SMT、下单复核,https://www.lcsc.com/product-detail/C5656610.html,待核
+2.54-1*8P母环保,C27438,HDR-TH_8P-P2.54-V-F,b7c4b7552e0b4a3ea0ce0b3ecdec9181,1,J3,1×8、2.54；排针方向、插合高度及实物屏幕待对位,https://www.lcsc.com/product-detail/C27438.html,待核
+EC11E15244G1,C370970,EC11E15244G1_ALPS_R4,4f317ec110410abc,1,ENC1,R4 固定槽1.50×4.10，五孔精度和试插待核,https://www.lcsc.com/product-detail/C370970.html,待核
+CPG151101S11,C2803348,TH_L10.9-W5.9-CPG151101S11,0fd998a1ff4c422099d43bee52a77868,19,K01 K02 K03 K04 K05 K06 K07 K08 K09 K10 K11 K12 K13 K14 K15 K16 K17 K18 K19,CPG151101S11 仅座孔，轴心与稳定器另验,https://www.lcsc.com/product-detail/C2803348.html,待核
+1N4148W,C2892570,SOD-123_L2.7-W1.6-LS3.7-RD-1,1b8b3d7324614d54bbe2e659eb37cdec,20,D01 D02 D03 D04 D05 D06 D07 D08 D09 D10 D11 D12 D13 D14 D15 D16 D17 D18 D19 D20,SOD-123，1K 接 ROW、2A 接 KD，核来料阴极带,https://www.lcsc.com/product-detail/C2892570.html,待核
+SN74AHCT1G125DBVR,C7484,SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR,124f07aad233471aaaadd3ad027839dc,1,U5,DBV 五脚，1 OE 低有效，关灯时须避免反供,https://www.lcsc.com/product-detail/C7484.html,待核
+0603WAF3300T5E,C23138,R0603,50b4943912284dab97752312e589e9e2,1,R6,编码 330 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C23138.html,待核
+SK6812MINI-E,C5149201,LED-SMD_4P-L3.2-W2.8-LS5.9_SK6812MINI-E,f6f0858b2b7a44ab98f3203cd83c6004,19,LED01 LED02 LED03 LED04 LED05 LED06 LED07 LED08 LED09 LED10 LED11 LED12 LED13 LED14 LED15 LED16 LED17 LED18 LED19,仅 SK6812MINI-E-012 反贴，核底视、开槽及供料后缀,https://www.lcsc.com/product-detail/C5149201.html,待核
+BQ24074RGTR,C54313,QFN-16_L3.0-W3.0-P0.50-TL-EP1.7,2acf4ae43e1643c9bcfc4472e2176fc0,1,U2,RGT0016C EP17 接地，核分窗、充电和热,https://www.lcsc.com/product-detail/C54313.html,待核
+SS-22D07,C34982,SW-TH_SS-22D07,d60f60b40ebe4a6eaf559f8df0cd5dc7,1,SWP,两排跨 2.5、节距 2；2/5 公共端，ON 2-3、5-6，OFF 2-1、5-4，待实测,https://www.lcsc.com/product-detail/C34982.html,待核
+0603WAF3011T5E,C22991,R0603,50b4943912284dab97752312e589e9e2,1,RSET,编码 3010 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C22991.html,待核
+0603WAF4321T5E,C23158,R0603,50b4943912284dab97752312e589e9e2,1,RILIM,编码 4320 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C23158.html,待核
+CL21A475KAQNNNE,C1779,C0805,ccb32feceadc4298b406326a506ce8e7,1,CBAT,4.7uF 容值与封装按基线核对，直流偏压、温漂及老化待核,https://www.lcsc.com/product-detail/C1779.html,待核
+TPS63070RNMR,C109322,TPS63070_RNM0015A_G2,cfbcb44f9c1e9d7e,1,U3,R1 RNM0015A，保留局部缩窗及六个分窗，待生产稿,https://www.lcsc.com/product-detail/C109322.html,待核
+XFL4020-152MEC,C3033018,IND-SMD_L4.0-W4.0-A,f0d987ca1eba4b5690f54f996a78961f,1,L1,XFL4020 1.5uH，核偏流、温升及高度,https://www.lcsc.com/product-detail/C3033018.html,待核
+0603WAF4703T5E,C23178,R0603,50b4943912284dab97752312e589e9e2,1,R31,编码 470000 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C23178.html,待核
+0603WAF1503T5E,C22807,R0603,50b4943912284dab97752312e589e9e2,1,R32,编码 150000 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C22807.html,待核
+CL31A226KAHNNNE,C12891,C1206,f9883b5edc654f83a19cf28e812ef37d,5,C34 C35 C36 C42 C43,22uF 容值与封装按基线核对，直流偏压、温漂及老化待核,https://www.lcsc.com/product-detail/C12891.html,待核
+TPS61023DRLR,C919459,SOT-563_L1.6-W1.2-P0.50-LS1.6-BR,574c482ca5dd40bb91b8eaca2eb1f766,1,U4,DRL0006A，核内侧余量及输入输出纹波,https://www.lcsc.com/product-detail/C919459.html,待核
+XEL4030-102MEC,C5441341,IND-SMD_L4.0-W4.0_XEL4030,d6f0ae366a024d548fc3dbf46b6b43dd,1,L2,XEL4030 1uH，核偏流、温升及高度,https://www.lcsc.com/product-detail/C5441341.html,待核
+0603WAF7323T5E,C23239,R0603,50b4943912284dab97752312e589e9e2,1,R41,编码 732000 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C23239.html,待核
+TPD1E10B06DPYR,C48260,TPD1E10B06_DPY0002A_G2R2,45dbadb7ef448a5c,3,ESD2 ESD3 ESD4,R2 采用 TI DPY0002A 0.30×0.50、跨距 0.70；确认商城映射,https://www.lcsc.com/product-detail/C48260.html,待核
+AO3401A,C5122001,SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR,bdad16194d454cb292a50525f39c3ffd,1,Q2,TECH PUBLIC P管 1G 2S 3D，待核截止及体二极管,https://www.lcsc.com/product-detail/C5122001.html,待核
+0603WAF1803T5E,C22827,R0603,50b4943912284dab97752312e589e9e2,1,R51,编码 180000 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C22827.html,待核
+0603WAF2204T5E,C22938,R0603,50b4943912284dab97752312e589e9e2,1,R53,编码 2.2e+06 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C22938.html,待核
+0603WAF1001T5E,C21190,R0603,50b4943912284dab97752312e589e9e2,1,R57,编码 1000 Ω，0603，核额定、精度及温漂,https://www.lcsc.com/product-detail/C21190.html,待核
+S4B-XH-A-1(LF)(SN),C163037,S4B_XH_A_1_D100_G2R2,4fcab5b4c566500b,1,J2,R2 孔 1.00，孔距 2.50，四线顺序和成品孔待验,https://www.lcsc.com/product-detail/C163037.html,待核
+AO3400A,C20917,AO3400A_AOS_PO00001N_R3,6167ad40a03cfbaa,1,Q9,AOS AO3400A 1G 2S 3D，2.5V 档，核焊趾和关断时序,https://www.lcsc.com/product-detail/C20917.html,待核
+TLV3012BIDBVR,C20345924,SOT-23-6_L2.9-W1.7-P0.95-LS2.8-BL,0993ca28bb2e4897a6dc99101ea8bc1d,1,U6,TLV3012B 限 B 版，DBV 脚尖余量及 UV 门限待验证,https://www.lcsc.com/product-detail/C20345924.html,待核
+SN74LVC1G123DCUR,C352969,VSSOP-8_L2.3-W2.0-P0.50-LS3.1-BL,3feaf71d96744de38684439590d63382,1,U7,DCU 八脚，6/7 接 C55，脉宽温漂和启动待测,https://www.lcsc.com/product-detail/C352969.html,待核

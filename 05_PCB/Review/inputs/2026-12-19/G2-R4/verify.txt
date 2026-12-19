@@ -1,0 +1,8 @@
+189 references, only ENC1 changed. 510 endpoints / 107 nets unchanged.
+Seven pages saved, no overlap. Native BOM checked. J1, ENC1, MIC1, U3, J2 and ESD geometry spot checks passed.
+ERC gate false: Ground-IN group (35 objects), 135 warning objects. No PCB DRC or manufacturing approval.
+R4 ENC1 slot pair verified. Identical R3 ERC findings.
+30 GPIO and 20 switch/diode paths match V1.8 tables. J2 pin order OK.
+Q9 AOS AO3400A C20917, 5 remaining C727149 verified.
+Q9 AOS PO-00001 N land pattern OK
+217 assembly rows checked against electrical references.
