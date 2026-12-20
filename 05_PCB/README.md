@@ -1,5 +1,7 @@
 # PCB V1 工程验证版
 
+> [第三阶段 R1 复审包](Review/inputs/2026-12-20/Route-Power-USB-R1/README.md) · 已按 [Review-19](Review/Review-19-G3-Route-Power-USB.md) 重布六项，待复审决定能否进入第四阶段。重开后严格 DRC 未通过，317 条未连接涉及 66 网，另有 4 条 U3/J1 既有报警。穿体 20 → 1，仅余 U1 地焊盘。U2、U4 短颈热风险待核，禁止投板、接电。以下为历史。
+
 > [第三阶段电源与 USB 布线](Review/inputs/2026-12-20/Route-Power-USB/README.md) · [Review-18](Review/Review-18-G3-Layout-D.md) 有条件放行布线。已校正底面角度，保存重开后 49/115 网连通。严格 DRC 未通过，余 66 网、4 项封装间距报警。待复核回流、USB 阻抗和布线质量，再做信号、覆铜与 G3 验收。未放行投板或接电。以下为历史。
 
 > [Layout D](Review/inputs/2026-12-20/Layout-D/README.md) NP033 灯封装与顶面卫星轴禁区增量待审。LED 间距报警清零，U3/J1 仍有 4 项。未布线，未放行。以下为历史。

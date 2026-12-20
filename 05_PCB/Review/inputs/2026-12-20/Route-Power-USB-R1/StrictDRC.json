@@ -1,0 +1,4849 @@
+{
+  "transport_ok": true,
+  "verified": false,
+  "pcbUuid": "af32ac0d1aaffb61",
+  "repourOk": 0,
+  "repourErr": null,
+  "passed": false,
+  "detail": {
+    "state": "failed",
+    "totalCount": 321,
+    "failedItems": 0,
+    "violations": [
+      {
+        "ruleName": "copperThickness1oz",
+        "errorType": "Safe Spacing",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2175.19682,
+          "y": -660.098385
+        },
+        "obj1": "ff3822fb50bf1f6ce24",
+        "obj1Type": "SMD Pad",
+        "obj2": "ff3822fb50bf1f6ce23",
+        "obj2Type": "SMD Pad",
+        "explanation": "copperThickness1oz",
+        "minDistance": 0.5905510000000049,
+        "clearance": 0.59843,
+        "globalIndex": "err321"
+      },
+      {
+        "ruleName": "copperThickness1oz",
+        "errorType": "Safe Spacing",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2155.51178,
+          "y": -603.011775
+        },
+        "obj1": "ff3822fb50bf1f6ce25",
+        "obj1Type": "SMD Pad",
+        "obj2": "ff3822fb50bf1f6ce24",
+        "obj2Type": "SMD Pad",
+        "explanation": "copperThickness1oz",
+        "minDistance": 0.5905510000000049,
+        "clearance": 0.59843,
+        "globalIndex": "err322"
+      },
+      {
+        "ruleName": "copperThickness1oz",
+        "errorType": "Safe Spacing",
+        "layerIds": [
+          1,
+          12
+        ],
+        "position": {
+          "x": 1027.6186733787315,
+          "y": -337.5820462527386
+        },
+        "obj1": "f7c7e84616d12f32e11",
+        "obj1Type": "SMD Pad",
+        "obj2": "f7c7e84616d12f32e46",
+        "obj2Type": "Slot Region",
+        "explanation": "copperThickness1oz",
+        "minDistance": 0.5711205290388316,
+        "clearance": 0.6,
+        "globalIndex": "err323"
+      },
+      {
+        "ruleName": "copperThickness1oz",
+        "errorType": "Safe Spacing",
+        "layerIds": [
+          1,
+          12
+        ],
+        "position": {
+          "x": 1255.8459266212683,
+          "y": -337.5820462527386
+        },
+        "obj1": "f7c7e84616d12f32e24",
+        "obj1Type": "SMD Pad",
+        "obj2": "f7c7e84616d12f32e47",
+        "obj2Type": "Slot Region",
+        "explanation": "copperThickness1oz",
+        "minDistance": 0.5711205290388387,
+        "clearance": 0.6,
+        "globalIndex": "err324"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 773.40463,
+          "y": -276.79053
+        },
+        "obj1": "654bce332e561e7fe19",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err325"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 805.6816000000001,
+          "y": -295.2775
+        },
+        "obj1": "654bce332e561e7fe14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err326"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 739.5085700000002,
+          "y": -276.79053
+        },
+        "obj1": "654bce332e561e7fe20",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err327"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 739.5085700000002,
+          "y": -242.89446999999996
+        },
+        "obj1": "654bce332e561e7fe21",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err328"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 773.40463,
+          "y": -242.89446999999996
+        },
+        "obj1": "654bce332e561e7fe18",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err329"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1515.748,
+          "y": -665.748
+        },
+        "obj1": "096c7413de4f5212",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err330"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1537.2691,
+          "y": -629.9213
+        },
+        "obj1": "ae779897cb00e4f0e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err331"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2240.1575,
+          "y": -734.252
+        },
+        "obj1": "718cbeb4ae4d921b",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err332"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2273.4896,
+          "y": -767.7165
+        },
+        "obj1": "a3a76149735a91aee7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err333"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2009.7101,
+          "y": -807.0866
+        },
+        "obj1": "eb0a0dfc74aebce3e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err334"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2017.5840999999996,
+          "y": -862.2047
+        },
+        "obj1": "0d0c2e6db4562bc4e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err335"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2537.2690999999995,
+          "y": -787.4016
+        },
+        "obj1": "ad9cbbaac6f89bfce7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err336"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2537.2690999999995,
+          "y": -728.3465
+        },
+        "obj1": "7021cdb8ad5f1cade7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err337"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2135.8242999999998,
+          "y": -1118.2121
+        },
+        "obj1": "a9cc4ee5f0675d74e30",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err338"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2194.8842999999997,
+          "y": -1118.2121
+        },
+        "obj1": "a9cc4ee5f0675d74e33",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err339"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 711.811,
+          "y": -333.8583
+        },
+        "obj1": "f1ddb528e186a111",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err340"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1978.2140000000002,
+          "y": -1905.5117999999995
+        },
+        "obj1": "e668a79cb4cc40d5e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err341"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1978.2140000000002,
+          "y": -1842.5197000000003
+        },
+        "obj1": "30265d974128fa58e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err342"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2214.4345,
+          "y": -1181.1024
+        },
+        "obj1": "3b1aec198d866356e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err343"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2592.5197,
+          "y": -824.0157
+        },
+        "obj1": "5053638242bb2dc4",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err344"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1311.8123,
+          "y": -176.255
+        },
+        "obj1": "f7c7e84616d12f32e51",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err345"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1377.9528,
+          "y": -194.88350000000003
+        },
+        "obj1": "b4e76ba40a1ca5e1e10",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err346"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 445.6693,
+          "y": -398.4252
+        },
+        "obj1": "e87c6d72a68ac546",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err347"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 516.5354,
+          "y": -405.1181
+        },
+        "obj1": "58386f00ef2bb359",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err348"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 903.5433,
+          "y": -319.685
+        },
+        "obj1": "c2f18fb5fb8d0cda",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err349"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 971.6522999999997,
+          "y": -340.82500000000005
+        },
+        "obj1": "f7c7e84616d12f32e49",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err350"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2135.82674,
+          "y": -707.34248
+        },
+        "obj1": "ff3822fb50bf1f6ce30",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err351"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2165.3543,
+          "y": -638.4448399999999
+        },
+        "obj1": "ff3822fb50bf1f6ce24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err352"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1228.3465,
+          "y": -1206.5605
+        },
+        "obj1": "1e621334c1518d28e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err353"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1299.2127,
+          "y": -1175.1984
+        },
+        "obj1": "c5a3cd2e5c93fe8be10",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err354"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1702.6234999999997,
+          "y": -1259.8425
+        },
+        "obj1": "df1e0c86e222941ce7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err355"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1732.2834999999998,
+          "y": -1186.8123
+        },
+        "obj1": "01d49c364f85eb02e16",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err356"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 818.7652000000002,
+          "y": -374.01570000000004
+        },
+        "obj1": "405bc893ad243d0be7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err357"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1299.2125,
+          "y": -1094.4882
+        },
+        "obj1": "903117916b4148fbe26",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err358"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2019.6840999999997,
+          "y": -944.8819000000001
+        },
+        "obj1": "1409cc59d9d2e63ae14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err359"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1273.6222999999998,
+          "y": -363.07500000000005
+        },
+        "obj1": "f7c7e84616d12f32e25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err360"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1328.6077,
+          "y": -425.1969
+        },
+        "obj1": "08075d747b671747e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err361"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1771.6535,
+          "y": -549.0801999999999
+        },
+        "obj1": "ddbe5c3854586f41e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err362"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1840.5512,
+          "y": -605.5118
+        },
+        "obj1": "dc261e16acf5ee90",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err363"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1226.37797,
+          "y": -275.5906
+        },
+        "obj1": "5fd2429ac7233002e6",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err364"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1261.8122999999998,
+          "y": -363.07500000000005
+        },
+        "obj1": "f7c7e84616d12f32e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err365"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2135.6942999999997,
+          "y": -862.2047
+        },
+        "obj1": "3e85737c219f7125e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err366"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2137.7943,
+          "y": -767.7165
+        },
+        "obj1": "efe2b97e59075c91e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err367"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2678.1454000000003,
+          "y": -1186.2622000000001
+        },
+        "obj1": "2036207af61f16a6e8",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err368"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2686.8754,
+          "y": -1283.4646000000002
+        },
+        "obj1": "5c33987aa0f6f201e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err369"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1850.3937,
+          "y": -1114.1722999999997
+        },
+        "obj1": "f0797e1c64acfa82e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err370"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1948.819,
+          "y": -1104.3323
+        },
+        "obj1": "e71e6163abb471a9e10",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err371"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1929.1338999999998,
+          "y": -748.3235999999999
+        },
+        "obj1": "823df943eb3255ace7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err372"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1925.1969000000004,
+          "y": -547.5362000000001
+        },
+        "obj1": "cf330ae9ea311d39e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err373"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2107.0866,
+          "y": -767.7165
+        },
+        "obj1": "b106f574fed18887",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err374"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 923.2290000000002,
+          "y": -1097.4421000000002
+        },
+        "obj1": "385b130fd20cf00ee23",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err375"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 954.7290000000003,
+          "y": -989.1721000000001
+        },
+        "obj1": "385b130fd20cf00ee22",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err376"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1860.1038000000003,
+          "y": -1842.5197000000003
+        },
+        "obj1": "be2211bc1b494affe7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err377"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1653.5433,
+          "y": -551.1802
+        },
+        "obj1": "53414bac01369f6fe14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err378"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1586.6133,
+          "y": -905.5118000000002
+        },
+        "obj1": "ae900addc37b2469e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err379"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1663.3858,
+          "y": -811.0236
+        },
+        "obj1": "e8a0b782ba4c6b74",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err380"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2362.2046999999993,
+          "y": -692.9132999999999
+        },
+        "obj1": "be8f27550f850c58e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err381"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 2487.4016,
+          "y": -688.18895
+        },
+        "obj1": "4ba84f010b1d1877",
+        "obj1Type": "Track",
+        "explanation": "Common",
+        "globalIndex": "err382"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 980.315,
+          "y": -1279.5276
+        },
+        "obj1": "6fd6db4c51329dd8",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err383"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1114.1723,
+          "y": -1279.5276
+        },
+        "obj1": "35467dda9dbfd72ae14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err384"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2722.5734,
+          "y": -787.4016
+        },
+        "obj1": "22c4f79ee8ca4fc9e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err385"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1838.5827,
+          "y": -1653.5433
+        },
+        "obj1": "8ba033041181739a",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err386"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1850.3938000000003,
+          "y": -1517.7181
+        },
+        "obj1": "17838054aa8c5763e10",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err387"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1614.1732,
+          "y": -1114.1723
+        },
+        "obj1": "22007843c642d0cee14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err388"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2007.8739999999998,
+          "y": -1704.7235
+        },
+        "obj1": "4f03fb9355013673e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err389"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1529.9213,
+          "y": -708.6615
+        },
+        "obj1": "baa5b9e41a51a745e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err390"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1663.3784,
+          "y": -767.7164000000002
+        },
+        "obj1": "24b7f658aa22ec5ae37",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err391"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2314.9606099999996,
+          "y": -1025.59053
+        },
+        "obj1": "486bef46d438e886e10",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err392"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2529.3951,
+          "y": -1220.4724
+        },
+        "obj1": "92a593dd6552026ae7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err393"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2007.8739999999998,
+          "y": -1507.8730999999998
+        },
+        "obj1": "25ad14ec82769caae14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err394"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2844.3557,
+          "y": -1267.7165
+        },
+        "obj1": "29cfaedfb531a1bce7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err395"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1308.9227,
+          "y": -929.1339000000003
+        },
+        "obj1": "7fb9a41b96aef433e7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err396"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 555.1182000000001,
+          "y": -440.9449000000001
+        },
+        "obj1": "13ec9ac602f49d63e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err397"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 706.6919999999999,
+          "y": -374.01570000000004
+        },
+        "obj1": "eb901920c77bbcf7e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err398"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 1092.5190000000002,
+          "y": -1097.4421000000002
+        },
+        "obj1": "385b130fd20cf00ee24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err399"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1653.5433,
+          "y": -515.748
+        },
+        "obj1": "7df8f47ec8a07673",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err400"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1703.5433,
+          "y": -334.6456999999999
+        },
+        "obj1": "71d03825f3356fafe12",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err401"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1833.0709,
+          "y": -1315.748
+        },
+        "obj1": "5a57149718bfbd94",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err402"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 792.3295999999999,
+          "y": -858.2646999999998
+        },
+        "obj1": "e0a400a1b7700b2ee94",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err403"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1456.6929,
+          "y": -1314.5669000000003
+        },
+        "obj1": "df4cc3ca744e9125e20",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err404"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2487.4016,
+          "y": -438.9764
+        },
+        "obj1": "70376034e7113376",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err405"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2559.0551,
+          "y": -236.2205
+        },
+        "obj1": "111200c177603c95e5",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err406"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1299.2127,
+          "y": -710.6315
+        },
+        "obj1": "81addaf10dc0adfbe10",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err407"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2870.0787,
+          "y": -996.062
+        },
+        "obj1": "497a11d494b6ec63e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err408"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2004.9213,
+          "y": -2552.9528
+        },
+        "obj1": "4933217cd6b14426",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err409"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2277.1653699999997,
+          "y": -2532.6789
+        },
+        "obj1": "28309262ea3f1012e13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err410"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2004.9213,
+          "y": -4052.9528
+        },
+        "obj1": "45573de0f6148ca1",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err411"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2277.1653699999997,
+          "y": -4032.6789
+        },
+        "obj1": "39317da95adfac6ce13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err412"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2004.9213,
+          "y": -3302.9528
+        },
+        "obj1": "f58dcd55694f3dc5",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err413"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2277.1653699999997,
+          "y": -3282.6789
+        },
+        "obj1": "052baf3d4849a6e4e13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err414"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2004.9213,
+          "y": -4802.9528
+        },
+        "obj1": "0987419c6817d8bb",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err415"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2277.1653699999997,
+          "y": -4782.6789
+        },
+        "obj1": "b4b9a3e39c2ff332e13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err416"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2754.9213,
+          "y": -2552.9528
+        },
+        "obj1": "841ea6ef23c7aef4",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err417"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3027.16537,
+          "y": -2532.6789
+        },
+        "obj1": "bcba3a8f486b9729e13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err418"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3504.9213,
+          "y": -2552.9528
+        },
+        "obj1": "756d7006bc885709",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err419"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3777.16537,
+          "y": -2532.6789
+        },
+        "obj1": "b3c2f6e465df64a7e13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err420"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3504.9213,
+          "y": -4052.9528
+        },
+        "obj1": "a23c7356910d37b4",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err421"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3777.16537,
+          "y": -4032.6789
+        },
+        "obj1": "a8d47af106998d16e13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err422"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3504.9213,
+          "y": -4802.9528
+        },
+        "obj1": "78828658b4c4ac18",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err423"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3777.16537,
+          "y": -4782.6789
+        },
+        "obj1": "24f874bab1737470e13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err424"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3504.9213,
+          "y": -3302.9528
+        },
+        "obj1": "9762042575e5f054",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err425"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3777.16537,
+          "y": -3282.6789
+        },
+        "obj1": "8e57a157521ec160e13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err426"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2754.9213,
+          "y": -4802.9528
+        },
+        "obj1": "67b30bc30889f16b",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err427"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3027.16537,
+          "y": -4782.6789
+        },
+        "obj1": "8677a3a87701a259e13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err428"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2754.9213,
+          "y": -3302.9528
+        },
+        "obj1": "3852d0eee8e5e9e5",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err429"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3027.16537,
+          "y": -3282.6789
+        },
+        "obj1": "4b6322402e400b33e13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err430"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2754.9213,
+          "y": -4052.9528
+        },
+        "obj1": "7e2ef5b3b712322a",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err431"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3027.16537,
+          "y": -4032.6789
+        },
+        "obj1": "41c2617ff22c6e3ce13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err432"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3504.9213,
+          "y": -5552.952800000001
+        },
+        "obj1": "44fcf63dde3ed47e",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err433"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3777.16537,
+          "y": -5532.6789
+        },
+        "obj1": "41099ebf8f1836fae13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err434"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 4254.9213,
+          "y": -2552.9528
+        },
+        "obj1": "3b27a3cb968c81e1",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err435"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4527.165370000001,
+          "y": -2532.6789
+        },
+        "obj1": "8cb58244556c8013e13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err436"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 4254.9213,
+          "y": -4052.9528
+        },
+        "obj1": "b5f9caa2f341e35d",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err437"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4527.165370000001,
+          "y": -4032.6789
+        },
+        "obj1": "32ab77d5534ecc59e13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err438"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 4254.9213,
+          "y": -3302.9528
+        },
+        "obj1": "6a9f564729985f69",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err439"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4527.165370000001,
+          "y": -3282.6789
+        },
+        "obj1": "e7865e31de6448d3e13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err440"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 4254.9213,
+          "y": -5177.952800000001
+        },
+        "obj1": "e70bc3f55fdbeebb",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err441"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4527.165370000001,
+          "y": -5157.6789
+        },
+        "obj1": "6189df6e151348d7e13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err442"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 4712.5983,
+          "y": -708.6614
+        },
+        "obj1": "e998de1f7e9a4c67e9",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err443"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 4712.5983,
+          "y": -393.7008
+        },
+        "obj1": "3bed5e4b9f0f0e0ce9",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err444"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2286.4173,
+          "y": -2578.937
+        },
+        "obj1": "176e2cf26e946f6c",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err445"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2719.4882,
+          "y": -2531.6938999999998
+        },
+        "obj1": "ea221dad048e2b1ee14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err446"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2286.4173,
+          "y": -3328.937
+        },
+        "obj1": "9d22ea54a58da705",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err447"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2719.4882000000002,
+          "y": -3281.6938999999998
+        },
+        "obj1": "47f32fd9add74ec8e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err448"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3786.4173,
+          "y": -3328.937
+        },
+        "obj1": "d00c705e0b63b47e",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err449"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4219.4882,
+          "y": -3281.6938999999998
+        },
+        "obj1": "b87cb5aa814e7ff6e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err450"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3036.4173,
+          "y": -2578.937
+        },
+        "obj1": "468a01293eea1edb",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err451"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3469.4882,
+          "y": -2531.6938999999998
+        },
+        "obj1": "b8c0b5d2fa40562ee14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err452"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3786.4173,
+          "y": -4078.937
+        },
+        "obj1": "449917cd134c0331",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err453"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4219.4882,
+          "y": -4031.6938999999998
+        },
+        "obj1": "c91cb2a5c639645fe14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err454"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3786.4173,
+          "y": -2578.937
+        },
+        "obj1": "54e4c9d0aa8069ed",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err455"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4219.4882,
+          "y": -2531.6938999999998
+        },
+        "obj1": "c03e89988b8548ece14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err456"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3036.4173,
+          "y": -3328.937
+        },
+        "obj1": "4b8974960583d91c",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err457"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3469.4882000000002,
+          "y": -3281.6938999999998
+        },
+        "obj1": "a18bd172ddf311e5e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err458"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2286.4173,
+          "y": -4078.937
+        },
+        "obj1": "b068c2d1292bffc0",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err459"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2719.4882000000002,
+          "y": -4031.6938999999998
+        },
+        "obj1": "ea6f26c5038b3d69e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err460"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3036.4173,
+          "y": -4078.937
+        },
+        "obj1": "dc1fd388d3821b20",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err461"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3469.4882000000002,
+          "y": -4031.6938999999998
+        },
+        "obj1": "0e230c25556292dce14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err462"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2286.4173,
+          "y": -4828.937
+        },
+        "obj1": "0c88607ad2daf092",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err463"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2719.4882000000002,
+          "y": -4781.693899999999
+        },
+        "obj1": "eada8c084d062727e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err464"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3036.4173,
+          "y": -4828.937
+        },
+        "obj1": "f4d183e062f8bc33",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err465"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3469.4882000000002,
+          "y": -4781.693899999999
+        },
+        "obj1": "af011af91c2a371ee14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err466"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3385.8268,
+          "y": -1055.5117999999998
+        },
+        "obj1": "7621500f7767d4dce11",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err467"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3786.4173,
+          "y": -4828.937
+        },
+        "obj1": "61c038998b7b8d3b",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err468"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4219.4882,
+          "y": -5156.693899999999
+        },
+        "obj1": "f09adcd000cfc7afe14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err469"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1969.4882000000002,
+          "y": -2531.6938999999998
+        },
+        "obj1": "9e689e8bdf1ff7e7e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err470"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 4055.1181,
+          "y": -836.6161
+        },
+        "obj1": "f16b1571d1bacb82e30",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err471"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 2712.5984,
+          "y": -5480.5118
+        },
+        "obj1": "068c6be6e60c9316",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err472"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 4536.4173,
+          "y": -3328.937
+        },
+        "obj1": "a31ba5ef55a2b795",
+        "obj1Type": "Via",
+        "explanation": "Common",
+        "globalIndex": "err473"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3844.4882000000002,
+          "y": -1704.9222
+        },
+        "obj1": "52ee9a52a0e7f22de14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err474"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 698.6865,
+          "y": -440.9449000000001
+        },
+        "obj1": "5a73e9911448152fe7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err475"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 761.8119999999999,
+          "y": -374.01570000000004
+        },
+        "obj1": "eb901920c77bbcf7e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err476"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 533.2696000000001,
+          "y": -517.7147000000001
+        },
+        "obj1": "e0a400a1b7700b2ee56",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err477"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 4578.7402999999995,
+          "y": -393.7008
+        },
+        "obj1": "3bed5e4b9f0f0e0ce10",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err478"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1876.5785999999998,
+          "y": -2204.1339
+        },
+        "obj1": "a3766aee5ba97ae3e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err479"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2422.2441,
+          "y": -2327.7549999999997
+        },
+        "obj1": "dbe0eeabb1c85a1fe24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err480"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3922.2441,
+          "y": -2461.615
+        },
+        "obj1": "6c98fd7b9a3d069ee25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err481"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4672.2441,
+          "y": -2461.615
+        },
+        "obj1": "d8ca5a93d4f144dce25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err482"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3172.2441,
+          "y": -2461.615
+        },
+        "obj1": "92584687980a4f07e25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err483"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2422.2441,
+          "y": -2461.6150000000002
+        },
+        "obj1": "dbe0eeabb1c85a1fe25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err484"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 733.2696000000001,
+          "y": -517.7147000000001
+        },
+        "obj1": "e0a400a1b7700b2ee60",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err485"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2626.5786000000003,
+          "y": -2204.1339
+        },
+        "obj1": "c0791f4929788cbae14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err486"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3172.2441,
+          "y": -2327.755
+        },
+        "obj1": "92584687980a4f07e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err487"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3376.5786000000003,
+          "y": -2204.1339
+        },
+        "obj1": "c034d4b8c75177a0e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err488"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3922.2441,
+          "y": -2327.755
+        },
+        "obj1": "6c98fd7b9a3d069ee24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err489"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4126.578600000001,
+          "y": -2204.1339
+        },
+        "obj1": "15299603d112429be14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err490"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4672.2441,
+          "y": -2327.755
+        },
+        "obj1": "d8ca5a93d4f144dce24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err491"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1876.5785999999998,
+          "y": -2954.1339
+        },
+        "obj1": "078df48260f21fbfe14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err492"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2422.2441,
+          "y": -3077.755000000001
+        },
+        "obj1": "83d20f59294062f8e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err493"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3922.2441,
+          "y": -3211.615
+        },
+        "obj1": "d9a3f70122ea7965e25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err494"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4672.2441,
+          "y": -3211.615
+        },
+        "obj1": "6963e9a6f85a6893e25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err495"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3172.2441,
+          "y": -3211.615
+        },
+        "obj1": "b8499a9af9a65ea2e25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err496"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2422.2441,
+          "y": -3211.6150000000007
+        },
+        "obj1": "83d20f59294062f8e25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err497"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 983.2696000000001,
+          "y": -517.7147000000001
+        },
+        "obj1": "e0a400a1b7700b2ee65",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err498"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2626.5786000000007,
+          "y": -2954.1339000000007
+        },
+        "obj1": "3576e59ba797cc2be14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err499"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3172.2441,
+          "y": -3077.755
+        },
+        "obj1": "b8499a9af9a65ea2e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err500"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3376.5786000000007,
+          "y": -2954.1339000000007
+        },
+        "obj1": "4df2a814fe0f16c4e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err501"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3922.2441,
+          "y": -3077.755
+        },
+        "obj1": "d9a3f70122ea7965e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err502"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4126.578600000001,
+          "y": -2954.1339000000007
+        },
+        "obj1": "0290cce3c08643c2e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err503"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4672.2441,
+          "y": -3077.755
+        },
+        "obj1": "6963e9a6f85a6893e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err504"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1876.5786,
+          "y": -3704.1339
+        },
+        "obj1": "1ed2a74ed3f70040e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err505"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2422.2441,
+          "y": -3827.755000000001
+        },
+        "obj1": "205b52f0e2581179e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err506"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3922.2441,
+          "y": -3961.615
+        },
+        "obj1": "06dcc215159d439de25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err507"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4672.2441,
+          "y": -3961.615
+        },
+        "obj1": "01195d9c9e0404fee25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err508"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3172.2441,
+          "y": -3961.615
+        },
+        "obj1": "b143350a1eed9044e25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err509"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2422.2441,
+          "y": -3961.6150000000007
+        },
+        "obj1": "205b52f0e2581179e25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err510"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1133.6596000000002,
+          "y": -687.2046999999999
+        },
+        "obj1": "e0a400a1b7700b2ee70",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err511"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2626.5786000000007,
+          "y": -3704.1339000000007
+        },
+        "obj1": "223fb25c4e8b5282e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err512"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3172.2441,
+          "y": -3827.755
+        },
+        "obj1": "b143350a1eed9044e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err513"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3376.5786000000007,
+          "y": -3704.1339000000007
+        },
+        "obj1": "4cb87d06fa215600e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err514"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3922.2441,
+          "y": -3827.755
+        },
+        "obj1": "06dcc215159d439de24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err515"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4126.578600000001,
+          "y": -3704.1339000000007
+        },
+        "obj1": "7cd27ceada16fa6be14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err516"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4672.2441,
+          "y": -3827.755
+        },
+        "obj1": "01195d9c9e0404fee24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err517"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1876.5786,
+          "y": -4454.1339
+        },
+        "obj1": "eee167635fe8e2f9e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err518"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2422.2441,
+          "y": -4577.755000000001
+        },
+        "obj1": "1c5989e153d31062e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err519"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2422.2441,
+          "y": -4711.615000000001
+        },
+        "obj1": "1c5989e153d31062e25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err520"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3172.2441,
+          "y": -4711.615000000001
+        },
+        "obj1": "affbe20f9a9b83c8e25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err521"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3922.2441,
+          "y": -4711.615000000001
+        },
+        "obj1": "eee9d8adbdf5fb20e25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err522"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4672.2441,
+          "y": -5086.615000000001
+        },
+        "obj1": "a5746f367367660fe25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err523"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 883.2696000000001,
+          "y": -517.7147000000001
+        },
+        "obj1": "e0a400a1b7700b2ee63",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err524"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2626.5786000000007,
+          "y": -4454.133900000001
+        },
+        "obj1": "e5dc2cbb25a0d8a7e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err525"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3172.2441,
+          "y": -4577.755
+        },
+        "obj1": "affbe20f9a9b83c8e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err526"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3376.5786000000007,
+          "y": -4454.133900000001
+        },
+        "obj1": "3e4ba99a790903dee14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err527"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3922.2441,
+          "y": -4577.755
+        },
+        "obj1": "eee9d8adbdf5fb20e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err528"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4126.578600000001,
+          "y": -4829.133900000001
+        },
+        "obj1": "15e6f07a4cd3abfae14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err529"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4672.2441,
+          "y": -4952.755000000001
+        },
+        "obj1": "a5746f367367660fe24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err530"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2251.5786,
+          "y": -5204.133899999999
+        },
+        "obj1": "b0007a2d0e99af85e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err531"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2797.2441,
+          "y": -5327.755000000001
+        },
+        "obj1": "43ba5d87bfe46493e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err532"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4122.0481,
+          "y": -905.5118
+        },
+        "obj1": "df1cd23278bb8dcee25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err533"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4297.2441,
+          "y": -1634.8434000000002
+        },
+        "obj1": "6d3910da55b56fa6e25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err534"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2797.2441,
+          "y": -5461.615000000001
+        },
+        "obj1": "43ba5d87bfe46493e25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err535"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3922.2441,
+          "y": -5461.615000000001
+        },
+        "obj1": "f89851c194366296e25",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err536"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 933.2696000000001,
+          "y": -517.7147000000001
+        },
+        "obj1": "e0a400a1b7700b2ee64",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err537"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3751.5786000000003,
+          "y": -1377.3622
+        },
+        "obj1": "9a5254d5afc32768e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err538"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4297.2441,
+          "y": -1500.9833999999996
+        },
+        "obj1": "6d3910da55b56fa6e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err539"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3376.5786000000007,
+          "y": -5204.133899999999
+        },
+        "obj1": "ad3ac9c1d51a8bf6e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err540"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3922.2441,
+          "y": -5327.755000000001
+        },
+        "obj1": "f89851c194366296e24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err541"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3988.1881000000003,
+          "y": -905.5117999999999
+        },
+        "obj1": "df1cd23278bb8dcee24",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err542"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 4153.5433,
+          "y": -265.7461
+        },
+        "obj1": "f16b1571d1bacb82e33",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err543"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1133.6596000000002,
+          "y": -887.2046999999999
+        },
+        "obj1": "e0a400a1b7700b2ee74",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err544"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3956.6929000000005,
+          "y": -836.6161
+        },
+        "obj1": "f16b1571d1bacb82e29",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err545"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1133.6596000000002,
+          "y": -937.2046999999999
+        },
+        "obj1": "e0a400a1b7700b2ee75",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err546"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 4153.5433,
+          "y": -836.6161
+        },
+        "obj1": "f16b1571d1bacb82e31",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err547"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4656.098600000001,
+          "y": -2854.1339000000007
+        },
+        "obj1": "0290cce3c08643c2e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err548"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4656.0986,
+          "y": -2104.1339
+        },
+        "obj1": "15299603d112429be15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err549"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4656.098600000001,
+          "y": -3604.1339000000007
+        },
+        "obj1": "7cd27ceada16fa6be15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err550"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4656.098600000001,
+          "y": -4729.133900000001
+        },
+        "obj1": "15e6f07a4cd3abfae15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err551"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3956.6929000000005,
+          "y": -265.7461
+        },
+        "obj1": "f16b1571d1bacb82e32",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err552"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 783.2696,
+          "y": -1206.6947
+        },
+        "obj1": "e0a400a1b7700b2ee86",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err553"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1133.6596000000002,
+          "y": -1087.2047
+        },
+        "obj1": "e0a400a1b7700b2ee78",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err554"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1456.6929,
+          "y": -614.5669
+        },
+        "obj1": "df4cc3ca744e9125e13",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err555"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1133.6596000000002,
+          "y": -737.2046999999999
+        },
+        "obj1": "e0a400a1b7700b2ee71",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err556"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1456.6929,
+          "y": -714.5669
+        },
+        "obj1": "df4cc3ca744e9125e14",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err557"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 833.2696000000003,
+          "y": -517.7147000000001
+        },
+        "obj1": "e0a400a1b7700b2ee62",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err558"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1456.6929,
+          "y": -814.5669
+        },
+        "obj1": "df4cc3ca744e9125e15",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err559"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 783.2696000000003,
+          "y": -517.7147000000001
+        },
+        "obj1": "e0a400a1b7700b2ee61",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err560"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1456.6929,
+          "y": -914.5669
+        },
+        "obj1": "df4cc3ca744e9125e16",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err561"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1133.6596000000002,
+          "y": -787.2046999999999
+        },
+        "obj1": "e0a400a1b7700b2ee72",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err562"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1456.6929,
+          "y": -1014.5669
+        },
+        "obj1": "df4cc3ca744e9125e17",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err563"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1133.6596000000002,
+          "y": -837.2046999999999
+        },
+        "obj1": "e0a400a1b7700b2ee73",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err564"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 1456.6929,
+          "y": -1114.5669
+        },
+        "obj1": "df4cc3ca744e9125e18",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err565"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 583.2696,
+          "y": -1206.6947000000002
+        },
+        "obj1": "e0a400a1b7700b2ee90",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err566"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3385.8268,
+          "y": -955.5118
+        },
+        "obj1": "7621500f7767d4dce12",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err567"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 633.2696000000001,
+          "y": -1206.6947
+        },
+        "obj1": "e0a400a1b7700b2ee89",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err568"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          12
+        ],
+        "position": {
+          "x": 3385.8268,
+          "y": -855.5118
+        },
+        "obj1": "7621500f7767d4dce13",
+        "obj1Type": "TH Pad",
+        "explanation": "Common",
+        "globalIndex": "err569"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2406.0986,
+          "y": -4354.133900000001
+        },
+        "obj1": "eee167635fe8e2f9e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err570"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2406.0986,
+          "y": -3604.1339000000007
+        },
+        "obj1": "1ed2a74ed3f70040e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err571"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2406.0986,
+          "y": -2854.1339000000007
+        },
+        "obj1": "078df48260f21fbfe15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err572"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2406.0986,
+          "y": -2104.1339
+        },
+        "obj1": "a3766aee5ba97ae3e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err573"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2781.0986000000007,
+          "y": -5104.133899999999
+        },
+        "obj1": "b0007a2d0e99af85e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err574"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1133.6596000000002,
+          "y": -987.2046999999999
+        },
+        "obj1": "e0a400a1b7700b2ee76",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err575"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3156.0986000000007,
+          "y": -2854.1339000000007
+        },
+        "obj1": "3576e59ba797cc2be15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err576"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3156.0986000000003,
+          "y": -2104.1339
+        },
+        "obj1": "c0791f4929788cbae15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err577"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3156.0986000000007,
+          "y": -3604.1339000000007
+        },
+        "obj1": "223fb25c4e8b5282e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err578"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3156.0986000000007,
+          "y": -4354.133900000001
+        },
+        "obj1": "e5dc2cbb25a0d8a7e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err579"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4281.0986,
+          "y": -1277.3622
+        },
+        "obj1": "9a5254d5afc32768e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err580"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 883.2696000000001,
+          "y": -1206.6947
+        },
+        "obj1": "e0a400a1b7700b2ee84",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err581"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3906.0986000000007,
+          "y": -5104.133899999999
+        },
+        "obj1": "ad3ac9c1d51a8bf6e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err582"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3906.0986000000007,
+          "y": -4354.133900000001
+        },
+        "obj1": "3e4ba99a790903dee15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err583"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3906.0986000000007,
+          "y": -2854.1339000000007
+        },
+        "obj1": "4df2a814fe0f16c4e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err584"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3906.0986000000003,
+          "y": -2104.1339
+        },
+        "obj1": "c034d4b8c75177a0e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err585"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3906.0986000000007,
+          "y": -3604.1339000000007
+        },
+        "obj1": "4cb87d06fa215600e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err586"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 833.2696,
+          "y": -1206.6947
+        },
+        "obj1": "e0a400a1b7700b2ee85",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err587"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2055.51183,
+          "y": -2532.6789
+        },
+        "obj1": "28309262ea3f1012e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err588"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3027.16537,
+          "y": -2475.5888999999997
+        },
+        "obj1": "bcba3a8f486b9729e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err589"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1860.1038000000003,
+          "y": -1905.5117999999995
+        },
+        "obj1": "90a4242eb0c784ece7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err590"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2037.5340000000003,
+          "y": -1905.5117999999995
+        },
+        "obj1": "e668a79cb4cc40d5e8",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err591"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2277.1653699999997,
+          "y": -2475.5888999999997
+        },
+        "obj1": "28309262ea3f1012e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err592"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2805.5118300000004,
+          "y": -2532.6789
+        },
+        "obj1": "bcba3a8f486b9729e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err593"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3777.16537,
+          "y": -2475.5888999999997
+        },
+        "obj1": "b3c2f6e465df64a7e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err594"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3555.5118300000004,
+          "y": -2532.6789
+        },
+        "obj1": "b3c2f6e465df64a7e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err595"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4527.165370000001,
+          "y": -2475.5888999999997
+        },
+        "obj1": "8cb58244556c8013e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err596"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2277.1653699999997,
+          "y": -3225.5889
+        },
+        "obj1": "052baf3d4849a6e4e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err597"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4305.51183,
+          "y": -2532.6789
+        },
+        "obj1": "8cb58244556c8013e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err598"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2055.51183,
+          "y": -3282.6789
+        },
+        "obj1": "052baf3d4849a6e4e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err599"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3027.16537,
+          "y": -3225.5889
+        },
+        "obj1": "4b6322402e400b33e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err600"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2805.5118300000004,
+          "y": -3282.6789
+        },
+        "obj1": "4b6322402e400b33e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err601"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3777.16537,
+          "y": -3225.5889
+        },
+        "obj1": "8e57a157521ec160e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err602"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3555.5118300000004,
+          "y": -3282.6789
+        },
+        "obj1": "8e57a157521ec160e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err603"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4527.165370000001,
+          "y": -3225.5889
+        },
+        "obj1": "e7865e31de6448d3e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err604"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2277.1653699999997,
+          "y": -3975.5889
+        },
+        "obj1": "39317da95adfac6ce14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err605"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4305.51183,
+          "y": -3282.6789
+        },
+        "obj1": "e7865e31de6448d3e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err606"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2055.51183,
+          "y": -4032.6789
+        },
+        "obj1": "39317da95adfac6ce12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err607"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3027.16537,
+          "y": -3975.5889
+        },
+        "obj1": "41c2617ff22c6e3ce14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err608"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2805.5118300000004,
+          "y": -4032.6789
+        },
+        "obj1": "41c2617ff22c6e3ce12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err609"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3777.16537,
+          "y": -3975.5889
+        },
+        "obj1": "a8d47af106998d16e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err610"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3555.5118300000004,
+          "y": -4032.6789
+        },
+        "obj1": "a8d47af106998d16e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err611"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4527.165370000001,
+          "y": -3975.5889
+        },
+        "obj1": "32ab77d5534ecc59e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err612"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2277.1653699999997,
+          "y": -4725.588900000001
+        },
+        "obj1": "b4b9a3e39c2ff332e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err613"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4305.51183,
+          "y": -4032.6789
+        },
+        "obj1": "32ab77d5534ecc59e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err614"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2055.51183,
+          "y": -4782.6789
+        },
+        "obj1": "b4b9a3e39c2ff332e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err615"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3027.16537,
+          "y": -4725.588900000001
+        },
+        "obj1": "8677a3a87701a259e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err616"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2805.5118300000004,
+          "y": -4782.6789
+        },
+        "obj1": "8677a3a87701a259e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err617"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3777.16537,
+          "y": -4725.588900000001
+        },
+        "obj1": "24f874bab1737470e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err618"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3555.5118300000004,
+          "y": -4782.6789
+        },
+        "obj1": "24f874bab1737470e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err619"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4527.165370000001,
+          "y": -5100.5889
+        },
+        "obj1": "6189df6e151348d7e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err620"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2652.16537,
+          "y": -5475.588899999999
+        },
+        "obj1": "eb3abb2f8b9f38cbe14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err621"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4305.51183,
+          "y": -5157.6789
+        },
+        "obj1": "6189df6e151348d7e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err622"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 2430.51183,
+          "y": -5532.6789
+        },
+        "obj1": "eb3abb2f8b9f38cbe12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err623"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 4152.165370000001,
+          "y": -1648.8172
+        },
+        "obj1": "b64cc1fe22274f49e14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err624"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3777.16537,
+          "y": -5475.588899999999
+        },
+        "obj1": "41099ebf8f1836fae14",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err625"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 3930.5118300000004,
+          "y": -1705.9072
+        },
+        "obj1": "b64cc1fe22274f49e12",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err626"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 633.2696,
+          "y": -517.7147000000001
+        },
+        "obj1": "e0a400a1b7700b2ee58",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err627"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 838.0416,
+          "y": -295.2775
+        },
+        "obj1": "654bce332e561e7fe13",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err628"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 583.2696000000001,
+          "y": -517.7147000000001
+        },
+        "obj1": "e0a400a1b7700b2ee57",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err629"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 805.6816000000001,
+          "y": -224.40749999999994
+        },
+        "obj1": "654bce332e561e7fe15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err630"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 838.0416,
+          "y": -259.8474999999999
+        },
+        "obj1": "654bce332e561e7fe17",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err631"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 878.0852,
+          "y": -374.01570000000004
+        },
+        "obj1": "405bc893ad243d0be8",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err632"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 683.2696000000001,
+          "y": -517.7147000000001
+        },
+        "obj1": "e0a400a1b7700b2ee59",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err633"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1083.2696,
+          "y": -1206.6947
+        },
+        "obj1": "e0a400a1b7700b2ee80",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err634"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1228.3465,
+          "y": -812.8597000000002
+        },
+        "obj1": "cee33d2e9cf4d7aee7",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err635"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          1
+        ],
+        "position": {
+          "x": 4578.7402999999995,
+          "y": -708.6614
+        },
+        "obj1": "e998de1f7e9a4c67e10",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err636"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1838.5787999999998,
+          "y": -1732.2835000000005
+        },
+        "obj1": "99c117c109041156e17",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err637"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1919.4238000000005,
+          "y": -1842.5197000000003
+        },
+        "obj1": "be2211bc1b494affe8",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err638"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 683.2696000000001,
+          "y": -1206.6947
+        },
+        "obj1": "e0a400a1b7700b2ee88",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err639"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1919.4238000000005,
+          "y": -1905.5117999999995
+        },
+        "obj1": "90a4242eb0c784ece8",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err640"
+      },
+      {
+        "ruleName": "Common",
+        "errorType": "No Connection",
+        "layerIds": [
+          2
+        ],
+        "position": {
+          "x": 1940.9488,
+          "y": -1694.8835000000004
+        },
+        "obj1": "99c117c109041156e15",
+        "obj1Type": "SMD Pad",
+        "explanation": "Common",
+        "globalIndex": "err641"
+      }
+    ],
+    "checkedAt": 1797777350595
+  }
+}
