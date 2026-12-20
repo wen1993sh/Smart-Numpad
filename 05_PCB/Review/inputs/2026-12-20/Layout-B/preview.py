@@ -104,14 +104,22 @@ for side in (1,2):
    for i in range(8):dot(37,15.61+i*2.54,.66,'#263d42')
   if k in ('U2','U3','U4','U5','U6','U7','U8','L1','L2'):txt(*pt(x,y),k,12,white)
  if side==1:
-  dot(19.214,6.6,.6,gold);dot(19.214,6.6,.3,bg)
+  txt(*pt(20,4.2),'MIC1',19,white)
+  for k,pair in g['stabilizers'].items():
+   for x,y in pair:
+    dot(x,y,2.55,'#ff9461');dot(x,y,2.15,'#15333d')
+    for dx,dy in [(1.4,0),(0,1.4)]:d.line([pt(x-dx,y-dy),pt(x+dx,y+dy)],'#ffb687',4)
+  dot(9,87,1.6,'#ff9461')
+  txt(*pt(24,87),'卫星轴中心',29)
+  txt(*pt(22,92),'3 组  /  2U',26)
   rect(35,9,83,40,None,'#a0ded4',8)
   txt(*pt(61,20),'IPS   48 × 31',28,white);txt(*pt(61,25),'左侧排针   J3',23,white)
   txt(*pt(29,13),'USB-C',18,white);txt(*pt(28,21),'SW8  /  J2',17,white)
   txt(*pt(103,24),'EC11',20,white)
   for x,y,label in [(22,65,'左侧电池仓'),(22,70,'板外预留')]:txt(*pt(x,y),label,25)
  else:
-  for x,y,s1 in [(57,4.7,'POWER'),(77,25,'U8'),(20,4.3,'MIC'),(48,36,'RGB')]:txt(*pt(x,y),s1,15,white)
+  dot(19.214,6.6,.65,gold);dot(19.214,6.6,.3,bg)
+  for x,y,s1 in [(57,4.7,'POWER'),(77,25,'U8'),(19.2,4.3,'PORT'),(48,36,'RGB')]:txt(*pt(x,y),s1,15,white)
 d.line((80,1675,2560,1675),'#b8c9cb',2)
-txt(80,1730,'板框 113 × 142 mm    /    正面 33 位（含 22 个测试点）   ·   背面 172 位    /    器件轮廓与孔槽简化示意，非生产图',31,anchor='lm')
+txt(80,1730,'板框 113 × 142 mm    /    正面 36 位（含 22 个测试点）   ·   背面 169 位    /    器件轮廓与孔槽简化示意，非生产图',31,anchor='lm')
 im.save(b/'Preview.png')

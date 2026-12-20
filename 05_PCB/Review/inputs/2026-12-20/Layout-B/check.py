@@ -7,9 +7,10 @@ g=json.loads((q/'Geometry.json').read_text())
 out,pos,keys=g['out'],g['pos'],g['keys']
 s=pcb.read_text('utf8').splitlines()
 s=s[max(i for i,l in enumerate(s) if '"docType":"PCB"' in l):]
-c={};refs={};nets={};holes=[];paths=[]
+c={};refs={};nets={};holes=[];paths=[];marks=[]
 for l in s:
  h,v=l.split('||',1);h=json.loads(h);v=json.loads(v.rstrip('|') or '{}');t=h['type'];i=h.get('id')
+ if t=='POLY' and v['layerId']==13:marks.append([n*.0254 for n in v['path'] if type(n)!=str])
  if t=='COMPONENT':c[i]=v
  if t=='ATTR' and v.get('key')=='Designator':refs[v['parentId']]=v['value']
  if t=='PAD_NET':
@@ -18,6 +19,14 @@ for l in s:
  if t=='PAD' and not v['plated']:holes.append([v['centerX']*.0254,-v['centerY']*.0254,v['hole']['width']*.0254])
  if t=='POLY' and v['layerId']==11:paths.append(v['path'])
 actual={refs[k]:[v['x']*.0254,-v['y']*.0254,v['layerId'],v['angle']] for k,v in c.items()}
+assert len(marks)==12
+for k,pair in g['stabilizers'].items():
+ x,y=keys[int(k[1:])-1]
+ for (u,v),sign in zip(pair,(-1,1)):
+  assert math.dist([u,v],[x,y+sign*11.9] if k=='K16' else [x+sign*11.9,y])<.001
+  for dx,dy in [(2,0),(0,2)]:
+   assert min(math.dist(m,[u-dx,-v+dy,u+dx,-v-dy]) for m in marks)<.002
+assert actual['MIC1'][2:]==[1,180] and actual['CMIC1'][2]==actual['RMIC1'][2]==1
 print(len(actual),len(holes),len(paths),len(nets))
 for k,v in g['pos'].items():
  if any(abs(i-j)>.002 for i,j in zip(v,actual[k])):print(k,actual[k])
