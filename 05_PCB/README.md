@@ -1,5 +1,7 @@
 # PCB V1 工程验证版
 
+> [第三阶段电源与 USB 布线](Review/inputs/2026-12-20/Route-Power-USB/README.md) · [Review-18](Review/Review-18-G3-Layout-D.md) 有条件放行布线。已校正底面角度，保存重开后 49/115 网连通。严格 DRC 未通过，余 66 网、4 项封装间距报警。待复核回流、USB 阻抗和布线质量，再做信号、覆铜与 G3 验收。未放行投板或接电。以下为历史。
+
 > [Layout D](Review/inputs/2026-12-20/Layout-D/README.md) NP033 灯封装与顶面卫星轴禁区增量待审。LED 间距报警清零，U3/J1 仍有 4 项。未布线，未放行。以下为历史。
 
 > [Layout C](Review/inputs/2026-12-20/Layout-C/README.md) 回应 Review-17，调整 36 位并加入 32 个禁区。待核反贴灯内槽、卫星轴背面引出和紧固件。G3 未通过，未布线。以下为历史。
