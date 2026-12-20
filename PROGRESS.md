@@ -1,5 +1,7 @@
 # Smart Numpad 进度 · 2026-12-19
 
+> [Review-16 最新裁定](05_PCB/Review/Review-16-G2-R6-Layout-Release-Amendment.md) · R6（3808829）工程板正式 Layout 已获审查方放行，G3 适用，待负责人确认开工。G2 最终电池系统及量产签核未完成，补证与布局并行。先做核心区，J2、SW8、RT1/RT2 保持可调。工程板须复核后另行决定下单，真实电池接入受第 3 节约束。以下历史限制如有冲突以本裁定为准。
+
 > [Review-15 · R6-CR-01](05_PCB/Review/Review-15-G2-R6-Conditional-Ruling.md) 已认可包内硬保护与 BAT_OK 辅助卸载分工。G2 未通过，仅限 R6 非通电结构草案、运动干涉分析及绝缘假件试装。602096P 仅作候选，102 × 21 × 6.5 mm 仅供试摆。不得冻结坐标、采购、接电、布局或投板。RV13-07、RV20-02/03/04 仍待补证，变更须按裁定第 7 节回审。
 > [R6 有条件通过 G2 申请](05_PCB/Review/G2-R6-Conditional-Request.md)已获 Review-15 答复。
 

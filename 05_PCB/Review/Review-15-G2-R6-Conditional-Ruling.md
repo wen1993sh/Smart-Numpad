@@ -2,6 +2,8 @@
 
 **独立审查裁定　Review-15　·　2026-12-20**
 
+> **部分修订**：项目负责人明确要求不要把未完成的电池证据继续作为Layout前置条件，并接受工程样机的迭代风险。[Review-16](Review-16-G2-R6-Layout-Release-Amendment.md)据此放行R6工程验证板的正式Layout；本记录中“Layout仍禁止／须先关闭1–5项方可Layout”的表述由Review-16取代。本记录对采购、量产、可靠性签核及不接未知极性电池的边界仍有效。
+
 审阅对象：[有条件通过G2申请](G2-R6-Conditional-Request.md)、[保护分工响应](Response-14-G2-R6.md)、[Review-14](Review-14-V1.8-G2-R6.md)及[审图协议](PCB_Review_Protocol.md)。
 
 基准：工程 `3808829`（G2-R6，205位/550已连端点/115网），保护分工 `310d83b`，申请 `7d4a1a8`。后两次提交只增加说明/裁定资料，无原理图、网表、BOM、封装或固件变化；本裁定不构成新版本 G2 通过。
