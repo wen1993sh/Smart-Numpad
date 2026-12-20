@@ -1,5 +1,7 @@
 # PCB V1 工程验证版
 
+> [Layout D](Review/inputs/2026-12-20/Layout-D/README.md) NP033 灯封装与顶面卫星轴禁区增量待审。LED 间距报警清零，U3/J1 仍有 4 项。未布线，未放行。以下为历史。
+
 > [Layout C](Review/inputs/2026-12-20/Layout-C/README.md) 回应 Review-17，调整 36 位并加入 32 个禁区。待核反贴灯内槽、卫星轴背面引出和紧固件。G3 未通过，未布线。以下为历史。
 
 > 2026-12-20 [Layout B 修订](Review/inputs/2026-12-20/Layout-B/README.md) 全部 205 位已试摆。三组定位板式卫星轴已标六个中心，MIC1 背面安装、正面进声。S1/S2 移到旋钮右侧，需核 K18 与安装柱间隙、钢丝行程和上壳导音。G3 待审，未布线，禁投板、接电。以下为历史。
