@@ -256,64 +256,6 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(5V_LED): LED01_3"
-      },
-      "obj2": {
-       "typeName": "Slot Region",
-       "suffix": ": e95e25"
-      },
-      "layer": "Bottom Layer",
-      "explanation": {
-       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
-       "param": {
-        "minDistance": "3.9mil",
-        "shouldBe": ">= 6mil",
-        "obj1": "Object 1",
-        "obj2": "object 2",
-        "type": "ClearanceError"
-       },
-       "errData": {
-        "globalIndex": "err4",
-        "position": {
-         "x": 223.71983500000002,
-         "y": -254.84268999999998
-        },
-        "name": "copperThickness1oz",
-        "obj1": "28309262ea3f1012e11",
-        "obj1Type": "SMD Pad",
-        "obj2": "28309262ea3f1012e25",
-        "obj2Type": "Slot Region",
-        "minDistance": 0.39415000000002465,
-        "clearance": 0.6,
-        "errorType": "Safe Spacing",
-        "isInSameComponent": true,
-        "layerIds": [
-         2,
-         12
-        ],
-        "obj1Suffix": "(5V_LED): LED01_3",
-        "obj2Suffix": ": e95e25"
-       }
-      },
-      "objs": [
-       "28309262ea3f1012e11",
-       "28309262ea3f1012e25"
-      ],
-      "globalIndex": "err4",
-      "pos": {
-       "x": 223.71983500000002,
-       "y": -254.84268999999998
-      },
-      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
-     },
-     {
-      "visible": true,
-      "errorType": "Clearance Error in the same footprint",
-      "errorObjType": "SMD Pad to Slot Region",
-      "ruleName": "copperThickness1oz",
-      "ruleTypeName": "Safe Spacing",
-      "obj1": {
-       "typeName": "SMD Pad",
        "suffix": "(PIX02): LED01_4"
       },
       "obj2": {
@@ -331,7 +273,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err5",
+        "globalIndex": "err4",
         "position": {
          "x": 223.71983500000002,
          "y": -249.13368999999997
@@ -357,7 +299,7 @@
        "28309262ea3f1012e12",
        "28309262ea3f1012e25"
       ],
-      "globalIndex": "err5",
+      "globalIndex": "err4",
       "pos": {
        "x": 223.71983500000002,
        "y": -249.13368999999997
@@ -372,11 +314,11 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(PIX02): LED02_2"
+       "suffix": "(5V_LED): LED01_3"
       },
       "obj2": {
        "typeName": "Slot Region",
-       "suffix": ": e96e25"
+       "suffix": ": e95e25"
       },
       "layer": "Bottom Layer",
       "explanation": {
@@ -389,75 +331,17 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err6",
+        "globalIndex": "err5",
         "position": {
-         "x": 284.5470609798657,
-         "y": -251.69302064876914
-        },
-        "name": "copperThickness1oz",
-        "obj1": "bcba3a8f486b9729e14",
-        "obj1Type": "SMD Pad",
-        "obj2": "bcba3a8f486b9729e25",
-        "obj2Type": "Slot Region",
-        "minDistance": 0.39250198423883403,
-        "clearance": 0.6,
-        "errorType": "Safe Spacing",
-        "isInSameComponent": true,
-        "layerIds": [
-         2,
-         12
-        ],
-        "obj1Suffix": "(PIX02): LED02_2",
-        "obj2Suffix": ": e96e25"
-       }
-      },
-      "objs": [
-       "bcba3a8f486b9729e14",
-       "bcba3a8f486b9729e25"
-      ],
-      "globalIndex": "err6",
-      "pos": {
-       "x": 284.5470609798657,
-       "y": -251.69302064876914
-      },
-      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
-     },
-     {
-      "visible": true,
-      "errorType": "Clearance Error in the same footprint",
-      "errorObjType": "SMD Pad to Slot Region",
-      "ruleName": "copperThickness1oz",
-      "ruleTypeName": "Safe Spacing",
-      "obj1": {
-       "typeName": "SMD Pad",
-       "suffix": "(5V_LED): LED02_3"
-      },
-      "obj2": {
-       "typeName": "Slot Region",
-       "suffix": ": e96e25"
-      },
-      "layer": "Bottom Layer",
-      "explanation": {
-       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
-       "param": {
-        "minDistance": "3.9mil",
-        "shouldBe": ">= 6mil",
-        "obj1": "Object 1",
-        "obj2": "object 2",
-        "type": "ClearanceError"
-       },
-       "errData": {
-        "globalIndex": "err7",
-        "position": {
-         "x": 298.719835,
+         "x": 223.71983500000002,
          "y": -254.84268999999998
         },
         "name": "copperThickness1oz",
-        "obj1": "bcba3a8f486b9729e11",
+        "obj1": "28309262ea3f1012e11",
         "obj1Type": "SMD Pad",
-        "obj2": "bcba3a8f486b9729e25",
+        "obj2": "28309262ea3f1012e25",
         "obj2Type": "Slot Region",
-        "minDistance": 0.3941499999999678,
+        "minDistance": 0.39415000000002465,
         "clearance": 0.6,
         "errorType": "Safe Spacing",
         "isInSameComponent": true,
@@ -465,17 +349,17 @@
          2,
          12
         ],
-        "obj1Suffix": "(5V_LED): LED02_3",
-        "obj2Suffix": ": e96e25"
+        "obj1Suffix": "(5V_LED): LED01_3",
+        "obj2Suffix": ": e95e25"
        }
       },
       "objs": [
-       "bcba3a8f486b9729e11",
-       "bcba3a8f486b9729e25"
+       "28309262ea3f1012e11",
+       "28309262ea3f1012e25"
       ],
-      "globalIndex": "err7",
+      "globalIndex": "err5",
       "pos": {
-       "x": 298.719835,
+       "x": 223.71983500000002,
        "y": -254.84268999999998
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
@@ -505,7 +389,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err8",
+        "globalIndex": "err6",
         "position": {
          "x": 284.54605225591547,
          "y": -245.9840210052323
@@ -531,7 +415,7 @@
        "bcba3a8f486b9729e13",
        "bcba3a8f486b9729e25"
       ],
-      "globalIndex": "err8",
+      "globalIndex": "err6",
       "pos": {
        "x": 284.54605225591547,
        "y": -245.9840210052323
@@ -563,7 +447,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err9",
+        "globalIndex": "err7",
         "position": {
          "x": 298.719835,
          "y": -249.13368999999997
@@ -589,7 +473,7 @@
        "bcba3a8f486b9729e12",
        "bcba3a8f486b9729e25"
       ],
-      "globalIndex": "err9",
+      "globalIndex": "err7",
       "pos": {
        "x": 298.719835,
        "y": -249.13368999999997
@@ -604,7 +488,123 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(5V_LED): LED03_3"
+       "suffix": "(PIX02): LED02_2"
+      },
+      "obj2": {
+       "typeName": "Slot Region",
+       "suffix": ": e96e25"
+      },
+      "layer": "Bottom Layer",
+      "explanation": {
+       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+       "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+       },
+       "errData": {
+        "globalIndex": "err8",
+        "position": {
+         "x": 284.5470609798657,
+         "y": -251.69302064876914
+        },
+        "name": "copperThickness1oz",
+        "obj1": "bcba3a8f486b9729e14",
+        "obj1Type": "SMD Pad",
+        "obj2": "bcba3a8f486b9729e25",
+        "obj2Type": "Slot Region",
+        "minDistance": 0.39250198423883403,
+        "clearance": 0.6,
+        "errorType": "Safe Spacing",
+        "isInSameComponent": true,
+        "layerIds": [
+         2,
+         12
+        ],
+        "obj1Suffix": "(PIX02): LED02_2",
+        "obj2Suffix": ": e96e25"
+       }
+      },
+      "objs": [
+       "bcba3a8f486b9729e14",
+       "bcba3a8f486b9729e25"
+      ],
+      "globalIndex": "err8",
+      "pos": {
+       "x": 284.5470609798657,
+       "y": -251.69302064876914
+      },
+      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
+     },
+     {
+      "visible": true,
+      "errorType": "Clearance Error in the same footprint",
+      "errorObjType": "SMD Pad to Slot Region",
+      "ruleName": "copperThickness1oz",
+      "ruleTypeName": "Safe Spacing",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(5V_LED): LED02_3"
+      },
+      "obj2": {
+       "typeName": "Slot Region",
+       "suffix": ": e96e25"
+      },
+      "layer": "Bottom Layer",
+      "explanation": {
+       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+       "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+       },
+       "errData": {
+        "globalIndex": "err9",
+        "position": {
+         "x": 298.719835,
+         "y": -254.84268999999998
+        },
+        "name": "copperThickness1oz",
+        "obj1": "bcba3a8f486b9729e11",
+        "obj1Type": "SMD Pad",
+        "obj2": "bcba3a8f486b9729e25",
+        "obj2Type": "Slot Region",
+        "minDistance": 0.3941499999999678,
+        "clearance": 0.6,
+        "errorType": "Safe Spacing",
+        "isInSameComponent": true,
+        "layerIds": [
+         2,
+         12
+        ],
+        "obj1Suffix": "(5V_LED): LED02_3",
+        "obj2Suffix": ": e96e25"
+       }
+      },
+      "objs": [
+       "bcba3a8f486b9729e11",
+       "bcba3a8f486b9729e25"
+      ],
+      "globalIndex": "err9",
+      "pos": {
+       "x": 298.719835,
+       "y": -254.84268999999998
+      },
+      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
+     },
+     {
+      "visible": true,
+      "errorType": "Clearance Error in the same footprint",
+      "errorObjType": "SMD Pad to Slot Region",
+      "ruleName": "copperThickness1oz",
+      "ruleTypeName": "Safe Spacing",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(PIX04): LED03_4"
       },
       "obj2": {
        "typeName": "Slot Region",
@@ -624,10 +624,10 @@
         "globalIndex": "err10",
         "position": {
          "x": 373.719835,
-         "y": -254.84269
+         "y": -249.13369
         },
         "name": "copperThickness1oz",
-        "obj1": "b3c2f6e465df64a7e11",
+        "obj1": "b3c2f6e465df64a7e12",
         "obj1Type": "SMD Pad",
         "obj2": "b3c2f6e465df64a7e25",
         "obj2Type": "Slot Region",
@@ -639,18 +639,18 @@
          2,
          12
         ],
-        "obj1Suffix": "(5V_LED): LED03_3",
+        "obj1Suffix": "(PIX04): LED03_4",
         "obj2Suffix": ": e97e25"
        }
       },
       "objs": [
-       "b3c2f6e465df64a7e11",
+       "b3c2f6e465df64a7e12",
        "b3c2f6e465df64a7e25"
       ],
       "globalIndex": "err10",
       "pos": {
        "x": 373.719835,
-       "y": -254.84269
+       "y": -249.13369
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -720,7 +720,7 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(PIX04): LED03_4"
+       "suffix": "(5V_LED): LED03_3"
       },
       "obj2": {
        "typeName": "Slot Region",
@@ -740,10 +740,10 @@
         "globalIndex": "err12",
         "position": {
          "x": 373.719835,
-         "y": -249.13369
+         "y": -254.84269
         },
         "name": "copperThickness1oz",
-        "obj1": "b3c2f6e465df64a7e12",
+        "obj1": "b3c2f6e465df64a7e11",
         "obj1Type": "SMD Pad",
         "obj2": "b3c2f6e465df64a7e25",
         "obj2Type": "Slot Region",
@@ -755,18 +755,18 @@
          2,
          12
         ],
-        "obj1Suffix": "(PIX04): LED03_4",
+        "obj1Suffix": "(5V_LED): LED03_3",
         "obj2Suffix": ": e97e25"
        }
       },
       "objs": [
-       "b3c2f6e465df64a7e12",
+       "b3c2f6e465df64a7e11",
        "b3c2f6e465df64a7e25"
       ],
       "globalIndex": "err12",
       "pos": {
        "x": 373.719835,
-       "y": -249.13369
+       "y": -254.84269
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -836,64 +836,6 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(PIX04): LED04_2"
-      },
-      "obj2": {
-       "typeName": "Slot Region",
-       "suffix": ": e98e25"
-      },
-      "layer": "Bottom Layer",
-      "explanation": {
-       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
-       "param": {
-        "minDistance": "3.9mil",
-        "shouldBe": ">= 6mil",
-        "obj1": "Object 1",
-        "obj2": "object 2",
-        "type": "ClearanceError"
-       },
-       "errData": {
-        "globalIndex": "err14",
-        "position": {
-         "x": 434.5470609798657,
-         "y": -251.69302064876916
-        },
-        "name": "copperThickness1oz",
-        "obj1": "8cb58244556c8013e14",
-        "obj1Type": "SMD Pad",
-        "obj2": "8cb58244556c8013e25",
-        "obj2Type": "Slot Region",
-        "minDistance": 0.39250198423883403,
-        "clearance": 0.6,
-        "errorType": "Safe Spacing",
-        "isInSameComponent": true,
-        "layerIds": [
-         2,
-         12
-        ],
-        "obj1Suffix": "(PIX04): LED04_2",
-        "obj2Suffix": ": e98e25"
-       }
-      },
-      "objs": [
-       "8cb58244556c8013e14",
-       "8cb58244556c8013e25"
-      ],
-      "globalIndex": "err14",
-      "pos": {
-       "x": 434.5470609798657,
-       "y": -251.69302064876916
-      },
-      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
-     },
-     {
-      "visible": true,
-      "errorType": "Clearance Error in the same footprint",
-      "errorObjType": "SMD Pad to Slot Region",
-      "ruleName": "copperThickness1oz",
-      "ruleTypeName": "Safe Spacing",
-      "obj1": {
-       "typeName": "SMD Pad",
        "suffix": "(GND): LED04_1"
       },
       "obj2": {
@@ -911,7 +853,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err15",
+        "globalIndex": "err14",
         "position": {
          "x": 434.54605225591547,
          "y": -245.98402100523234
@@ -937,7 +879,7 @@
        "8cb58244556c8013e13",
        "8cb58244556c8013e25"
       ],
-      "globalIndex": "err15",
+      "globalIndex": "err14",
       "pos": {
        "x": 434.54605225591547,
        "y": -245.98402100523234
@@ -952,7 +894,7 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(PIX05): LED04_4"
+       "suffix": "(PIX04): LED04_2"
       },
       "obj2": {
        "typeName": "Slot Region",
@@ -969,17 +911,17 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err16",
+        "globalIndex": "err15",
         "position": {
-         "x": 448.719835,
-         "y": -249.13369
+         "x": 434.5470609798657,
+         "y": -251.69302064876916
         },
         "name": "copperThickness1oz",
-        "obj1": "8cb58244556c8013e12",
+        "obj1": "8cb58244556c8013e14",
         "obj1Type": "SMD Pad",
         "obj2": "8cb58244556c8013e25",
         "obj2Type": "Slot Region",
-        "minDistance": 0.3941499999999678,
+        "minDistance": 0.39250198423883403,
         "clearance": 0.6,
         "errorType": "Safe Spacing",
         "isInSameComponent": true,
@@ -987,18 +929,18 @@
          2,
          12
         ],
-        "obj1Suffix": "(PIX05): LED04_4",
+        "obj1Suffix": "(PIX04): LED04_2",
         "obj2Suffix": ": e98e25"
        }
       },
       "objs": [
-       "8cb58244556c8013e12",
+       "8cb58244556c8013e14",
        "8cb58244556c8013e25"
       ],
-      "globalIndex": "err16",
+      "globalIndex": "err15",
       "pos": {
-       "x": 448.719835,
-       "y": -249.13369
+       "x": 434.5470609798657,
+       "y": -251.69302064876916
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -1027,7 +969,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err17",
+        "globalIndex": "err16",
         "position": {
          "x": 448.719835,
          "y": -254.84269
@@ -1053,10 +995,68 @@
        "8cb58244556c8013e11",
        "8cb58244556c8013e25"
       ],
-      "globalIndex": "err17",
+      "globalIndex": "err16",
       "pos": {
        "x": 448.719835,
        "y": -254.84269
+      },
+      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
+     },
+     {
+      "visible": true,
+      "errorType": "Clearance Error in the same footprint",
+      "errorObjType": "SMD Pad to Slot Region",
+      "ruleName": "copperThickness1oz",
+      "ruleTypeName": "Safe Spacing",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(PIX05): LED04_4"
+      },
+      "obj2": {
+       "typeName": "Slot Region",
+       "suffix": ": e98e25"
+      },
+      "layer": "Bottom Layer",
+      "explanation": {
+       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+       "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+       },
+       "errData": {
+        "globalIndex": "err17",
+        "position": {
+         "x": 448.719835,
+         "y": -249.13369
+        },
+        "name": "copperThickness1oz",
+        "obj1": "8cb58244556c8013e12",
+        "obj1Type": "SMD Pad",
+        "obj2": "8cb58244556c8013e25",
+        "obj2Type": "Slot Region",
+        "minDistance": 0.3941499999999678,
+        "clearance": 0.6,
+        "errorType": "Safe Spacing",
+        "isInSameComponent": true,
+        "layerIds": [
+         2,
+         12
+        ],
+        "obj1Suffix": "(PIX05): LED04_4",
+        "obj2Suffix": ": e98e25"
+       }
+      },
+      "objs": [
+       "8cb58244556c8013e12",
+       "8cb58244556c8013e25"
+      ],
+      "globalIndex": "err17",
+      "pos": {
+       "x": 448.719835,
+       "y": -249.13369
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -1184,64 +1184,6 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(5V_LED): LED05_3"
-      },
-      "obj2": {
-       "typeName": "Slot Region",
-       "suffix": ": e99e25"
-      },
-      "layer": "Bottom Layer",
-      "explanation": {
-       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
-       "param": {
-        "minDistance": "3.9mil",
-        "shouldBe": ">= 6mil",
-        "obj1": "Object 1",
-        "obj2": "object 2",
-        "type": "ClearanceError"
-       },
-       "errData": {
-        "globalIndex": "err20",
-        "position": {
-         "x": 223.71983500000002,
-         "y": -329.84268999999995
-        },
-        "name": "copperThickness1oz",
-        "obj1": "052baf3d4849a6e4e11",
-        "obj1Type": "SMD Pad",
-        "obj2": "052baf3d4849a6e4e25",
-        "obj2Type": "Slot Region",
-        "minDistance": 0.39415000000002465,
-        "clearance": 0.6,
-        "errorType": "Safe Spacing",
-        "isInSameComponent": true,
-        "layerIds": [
-         2,
-         12
-        ],
-        "obj1Suffix": "(5V_LED): LED05_3",
-        "obj2Suffix": ": e99e25"
-       }
-      },
-      "objs": [
-       "052baf3d4849a6e4e11",
-       "052baf3d4849a6e4e25"
-      ],
-      "globalIndex": "err20",
-      "pos": {
-       "x": 223.71983500000002,
-       "y": -329.84268999999995
-      },
-      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
-     },
-     {
-      "visible": true,
-      "errorType": "Clearance Error in the same footprint",
-      "errorObjType": "SMD Pad to Slot Region",
-      "ruleName": "copperThickness1oz",
-      "ruleTypeName": "Safe Spacing",
-      "obj1": {
-       "typeName": "SMD Pad",
        "suffix": "(PIX06): LED05_4"
       },
       "obj2": {
@@ -1259,7 +1201,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err21",
+        "globalIndex": "err20",
         "position": {
          "x": 223.71983500000002,
          "y": -324.13369
@@ -1285,7 +1227,7 @@
        "052baf3d4849a6e4e12",
        "052baf3d4849a6e4e25"
       ],
-      "globalIndex": "err21",
+      "globalIndex": "err20",
       "pos": {
        "x": 223.71983500000002,
        "y": -324.13369
@@ -1300,11 +1242,11 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(PIX06): LED06_2"
+       "suffix": "(5V_LED): LED05_3"
       },
       "obj2": {
        "typeName": "Slot Region",
-       "suffix": ": e100e25"
+       "suffix": ": e99e25"
       },
       "layer": "Bottom Layer",
       "explanation": {
@@ -1317,17 +1259,17 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err22",
+        "globalIndex": "err21",
         "position": {
-         "x": 284.5470609798657,
-         "y": -326.6930206487692
+         "x": 223.71983500000002,
+         "y": -329.84268999999995
         },
         "name": "copperThickness1oz",
-        "obj1": "4b6322402e400b33e14",
+        "obj1": "052baf3d4849a6e4e11",
         "obj1Type": "SMD Pad",
-        "obj2": "4b6322402e400b33e25",
+        "obj2": "052baf3d4849a6e4e25",
         "obj2Type": "Slot Region",
-        "minDistance": 0.39250198423883403,
+        "minDistance": 0.39415000000002465,
         "clearance": 0.6,
         "errorType": "Safe Spacing",
         "isInSameComponent": true,
@@ -1335,76 +1277,18 @@
          2,
          12
         ],
-        "obj1Suffix": "(PIX06): LED06_2",
-        "obj2Suffix": ": e100e25"
+        "obj1Suffix": "(5V_LED): LED05_3",
+        "obj2Suffix": ": e99e25"
        }
       },
       "objs": [
-       "4b6322402e400b33e14",
-       "4b6322402e400b33e25"
+       "052baf3d4849a6e4e11",
+       "052baf3d4849a6e4e25"
       ],
-      "globalIndex": "err22",
+      "globalIndex": "err21",
       "pos": {
-       "x": 284.5470609798657,
-       "y": -326.6930206487692
-      },
-      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
-     },
-     {
-      "visible": true,
-      "errorType": "Clearance Error in the same footprint",
-      "errorObjType": "SMD Pad to Slot Region",
-      "ruleName": "copperThickness1oz",
-      "ruleTypeName": "Safe Spacing",
-      "obj1": {
-       "typeName": "SMD Pad",
-       "suffix": "(5V_LED): LED06_3"
-      },
-      "obj2": {
-       "typeName": "Slot Region",
-       "suffix": ": e100e25"
-      },
-      "layer": "Bottom Layer",
-      "explanation": {
-       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
-       "param": {
-        "minDistance": "3.9mil",
-        "shouldBe": ">= 6mil",
-        "obj1": "Object 1",
-        "obj2": "object 2",
-        "type": "ClearanceError"
-       },
-       "errData": {
-        "globalIndex": "err23",
-        "position": {
-         "x": 298.719835,
-         "y": -329.84269
-        },
-        "name": "copperThickness1oz",
-        "obj1": "4b6322402e400b33e11",
-        "obj1Type": "SMD Pad",
-        "obj2": "4b6322402e400b33e25",
-        "obj2Type": "Slot Region",
-        "minDistance": 0.3941499999999678,
-        "clearance": 0.6,
-        "errorType": "Safe Spacing",
-        "isInSameComponent": true,
-        "layerIds": [
-         2,
-         12
-        ],
-        "obj1Suffix": "(5V_LED): LED06_3",
-        "obj2Suffix": ": e100e25"
-       }
-      },
-      "objs": [
-       "4b6322402e400b33e11",
-       "4b6322402e400b33e25"
-      ],
-      "globalIndex": "err23",
-      "pos": {
-       "x": 298.719835,
-       "y": -329.84269
+       "x": 223.71983500000002,
+       "y": -329.84268999999995
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -1433,7 +1317,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err24",
+        "globalIndex": "err22",
         "position": {
          "x": 284.54605225591547,
          "y": -320.9840210052324
@@ -1459,7 +1343,7 @@
        "4b6322402e400b33e13",
        "4b6322402e400b33e25"
       ],
-      "globalIndex": "err24",
+      "globalIndex": "err22",
       "pos": {
        "x": 284.54605225591547,
        "y": -320.9840210052324
@@ -1491,7 +1375,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err25",
+        "globalIndex": "err23",
         "position": {
          "x": 298.719835,
          "y": -324.13369000000006
@@ -1517,7 +1401,7 @@
        "4b6322402e400b33e12",
        "4b6322402e400b33e25"
       ],
-      "globalIndex": "err25",
+      "globalIndex": "err23",
       "pos": {
        "x": 298.719835,
        "y": -324.13369000000006
@@ -1532,11 +1416,11 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(PIX07): LED07_2"
+       "suffix": "(PIX06): LED06_2"
       },
       "obj2": {
        "typeName": "Slot Region",
-       "suffix": ": e101e25"
+       "suffix": ": e100e25"
       },
       "layer": "Bottom Layer",
       "explanation": {
@@ -1549,15 +1433,15 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err26",
+        "globalIndex": "err24",
         "position": {
-         "x": 359.5470609798657,
+         "x": 284.5470609798657,
          "y": -326.6930206487692
         },
         "name": "copperThickness1oz",
-        "obj1": "8e57a157521ec160e14",
+        "obj1": "4b6322402e400b33e14",
         "obj1Type": "SMD Pad",
-        "obj2": "8e57a157521ec160e25",
+        "obj2": "4b6322402e400b33e25",
         "obj2Type": "Slot Region",
         "minDistance": 0.39250198423883403,
         "clearance": 0.6,
@@ -1567,17 +1451,17 @@
          2,
          12
         ],
-        "obj1Suffix": "(PIX07): LED07_2",
-        "obj2Suffix": ": e101e25"
+        "obj1Suffix": "(PIX06): LED06_2",
+        "obj2Suffix": ": e100e25"
        }
       },
       "objs": [
-       "8e57a157521ec160e14",
-       "8e57a157521ec160e25"
+       "4b6322402e400b33e14",
+       "4b6322402e400b33e25"
       ],
-      "globalIndex": "err26",
+      "globalIndex": "err24",
       "pos": {
-       "x": 359.5470609798657,
+       "x": 284.5470609798657,
        "y": -326.6930206487692
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
@@ -1590,11 +1474,11 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(5V_LED): LED07_3"
+       "suffix": "(5V_LED): LED06_3"
       },
       "obj2": {
        "typeName": "Slot Region",
-       "suffix": ": e101e25"
+       "suffix": ": e100e25"
       },
       "layer": "Bottom Layer",
       "explanation": {
@@ -1607,15 +1491,15 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err27",
+        "globalIndex": "err25",
         "position": {
-         "x": 373.719835,
+         "x": 298.719835,
          "y": -329.84269
         },
         "name": "copperThickness1oz",
-        "obj1": "8e57a157521ec160e11",
+        "obj1": "4b6322402e400b33e11",
         "obj1Type": "SMD Pad",
-        "obj2": "8e57a157521ec160e25",
+        "obj2": "4b6322402e400b33e25",
         "obj2Type": "Slot Region",
         "minDistance": 0.3941499999999678,
         "clearance": 0.6,
@@ -1625,17 +1509,17 @@
          2,
          12
         ],
-        "obj1Suffix": "(5V_LED): LED07_3",
-        "obj2Suffix": ": e101e25"
+        "obj1Suffix": "(5V_LED): LED06_3",
+        "obj2Suffix": ": e100e25"
        }
       },
       "objs": [
-       "8e57a157521ec160e11",
-       "8e57a157521ec160e25"
+       "4b6322402e400b33e11",
+       "4b6322402e400b33e25"
       ],
-      "globalIndex": "err27",
+      "globalIndex": "err25",
       "pos": {
-       "x": 373.719835,
+       "x": 298.719835,
        "y": -329.84269
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
@@ -1665,7 +1549,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err28",
+        "globalIndex": "err26",
         "position": {
          "x": 359.54605225591547,
          "y": -320.9840210052324
@@ -1691,7 +1575,7 @@
        "8e57a157521ec160e13",
        "8e57a157521ec160e25"
       ],
-      "globalIndex": "err28",
+      "globalIndex": "err26",
       "pos": {
        "x": 359.54605225591547,
        "y": -320.9840210052324
@@ -1723,7 +1607,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err29",
+        "globalIndex": "err27",
         "position": {
          "x": 373.719835,
          "y": -324.13369000000006
@@ -1749,7 +1633,7 @@
        "8e57a157521ec160e12",
        "8e57a157521ec160e25"
       ],
-      "globalIndex": "err29",
+      "globalIndex": "err27",
       "pos": {
        "x": 373.719835,
        "y": -324.13369000000006
@@ -1764,11 +1648,11 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(PIX08): LED08_2"
+       "suffix": "(PIX07): LED07_2"
       },
       "obj2": {
        "typeName": "Slot Region",
-       "suffix": ": e102e25"
+       "suffix": ": e101e25"
       },
       "layer": "Bottom Layer",
       "explanation": {
@@ -1781,15 +1665,15 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err30",
+        "globalIndex": "err28",
         "position": {
-         "x": 434.5470609798657,
+         "x": 359.5470609798657,
          "y": -326.6930206487692
         },
         "name": "copperThickness1oz",
-        "obj1": "e7865e31de6448d3e14",
+        "obj1": "8e57a157521ec160e14",
         "obj1Type": "SMD Pad",
-        "obj2": "e7865e31de6448d3e25",
+        "obj2": "8e57a157521ec160e25",
         "obj2Type": "Slot Region",
         "minDistance": 0.39250198423883403,
         "clearance": 0.6,
@@ -1799,18 +1683,76 @@
          2,
          12
         ],
-        "obj1Suffix": "(PIX08): LED08_2",
-        "obj2Suffix": ": e102e25"
+        "obj1Suffix": "(PIX07): LED07_2",
+        "obj2Suffix": ": e101e25"
        }
       },
       "objs": [
-       "e7865e31de6448d3e14",
-       "e7865e31de6448d3e25"
+       "8e57a157521ec160e14",
+       "8e57a157521ec160e25"
       ],
-      "globalIndex": "err30",
+      "globalIndex": "err28",
       "pos": {
-       "x": 434.5470609798657,
+       "x": 359.5470609798657,
        "y": -326.6930206487692
+      },
+      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
+     },
+     {
+      "visible": true,
+      "errorType": "Clearance Error in the same footprint",
+      "errorObjType": "SMD Pad to Slot Region",
+      "ruleName": "copperThickness1oz",
+      "ruleTypeName": "Safe Spacing",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(5V_LED): LED07_3"
+      },
+      "obj2": {
+       "typeName": "Slot Region",
+       "suffix": ": e101e25"
+      },
+      "layer": "Bottom Layer",
+      "explanation": {
+       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+       "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+       },
+       "errData": {
+        "globalIndex": "err29",
+        "position": {
+         "x": 373.719835,
+         "y": -329.84269
+        },
+        "name": "copperThickness1oz",
+        "obj1": "8e57a157521ec160e11",
+        "obj1Type": "SMD Pad",
+        "obj2": "8e57a157521ec160e25",
+        "obj2Type": "Slot Region",
+        "minDistance": 0.3941499999999678,
+        "clearance": 0.6,
+        "errorType": "Safe Spacing",
+        "isInSameComponent": true,
+        "layerIds": [
+         2,
+         12
+        ],
+        "obj1Suffix": "(5V_LED): LED07_3",
+        "obj2Suffix": ": e101e25"
+       }
+      },
+      "objs": [
+       "8e57a157521ec160e11",
+       "8e57a157521ec160e25"
+      ],
+      "globalIndex": "err29",
+      "pos": {
+       "x": 373.719835,
+       "y": -329.84269
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -1839,7 +1781,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err31",
+        "globalIndex": "err30",
         "position": {
          "x": 434.54605225591547,
          "y": -320.9840210052324
@@ -1865,7 +1807,7 @@
        "e7865e31de6448d3e13",
        "e7865e31de6448d3e25"
       ],
-      "globalIndex": "err31",
+      "globalIndex": "err30",
       "pos": {
        "x": 434.54605225591547,
        "y": -320.9840210052324
@@ -1880,7 +1822,7 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(5V_LED): LED08_3"
+       "suffix": "(PIX08): LED08_2"
       },
       "obj2": {
        "typeName": "Slot Region",
@@ -1897,17 +1839,17 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err32",
+        "globalIndex": "err31",
         "position": {
-         "x": 448.719835,
-         "y": -329.84269
+         "x": 434.5470609798657,
+         "y": -326.6930206487692
         },
         "name": "copperThickness1oz",
-        "obj1": "e7865e31de6448d3e11",
+        "obj1": "e7865e31de6448d3e14",
         "obj1Type": "SMD Pad",
         "obj2": "e7865e31de6448d3e25",
         "obj2Type": "Slot Region",
-        "minDistance": 0.3941499999999678,
+        "minDistance": 0.39250198423883403,
         "clearance": 0.6,
         "errorType": "Safe Spacing",
         "isInSameComponent": true,
@@ -1915,18 +1857,18 @@
          2,
          12
         ],
-        "obj1Suffix": "(5V_LED): LED08_3",
+        "obj1Suffix": "(PIX08): LED08_2",
         "obj2Suffix": ": e102e25"
        }
       },
       "objs": [
-       "e7865e31de6448d3e11",
+       "e7865e31de6448d3e14",
        "e7865e31de6448d3e25"
       ],
-      "globalIndex": "err32",
+      "globalIndex": "err31",
       "pos": {
-       "x": 448.719835,
-       "y": -329.84269
+       "x": 434.5470609798657,
+       "y": -326.6930206487692
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -1955,7 +1897,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err33",
+        "globalIndex": "err32",
         "position": {
          "x": 448.719835,
          "y": -324.13369000000006
@@ -1981,10 +1923,68 @@
        "e7865e31de6448d3e12",
        "e7865e31de6448d3e25"
       ],
-      "globalIndex": "err33",
+      "globalIndex": "err32",
       "pos": {
        "x": 448.719835,
        "y": -324.13369000000006
+      },
+      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
+     },
+     {
+      "visible": true,
+      "errorType": "Clearance Error in the same footprint",
+      "errorObjType": "SMD Pad to Slot Region",
+      "ruleName": "copperThickness1oz",
+      "ruleTypeName": "Safe Spacing",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(5V_LED): LED08_3"
+      },
+      "obj2": {
+       "typeName": "Slot Region",
+       "suffix": ": e102e25"
+      },
+      "layer": "Bottom Layer",
+      "explanation": {
+       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+       "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+       },
+       "errData": {
+        "globalIndex": "err33",
+        "position": {
+         "x": 448.719835,
+         "y": -329.84269
+        },
+        "name": "copperThickness1oz",
+        "obj1": "e7865e31de6448d3e11",
+        "obj1Type": "SMD Pad",
+        "obj2": "e7865e31de6448d3e25",
+        "obj2Type": "Slot Region",
+        "minDistance": 0.3941499999999678,
+        "clearance": 0.6,
+        "errorType": "Safe Spacing",
+        "isInSameComponent": true,
+        "layerIds": [
+         2,
+         12
+        ],
+        "obj1Suffix": "(5V_LED): LED08_3",
+        "obj2Suffix": ": e102e25"
+       }
+      },
+      "objs": [
+       "e7865e31de6448d3e11",
+       "e7865e31de6448d3e25"
+      ],
+      "globalIndex": "err33",
+      "pos": {
+       "x": 448.719835,
+       "y": -329.84269
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -2112,64 +2112,6 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(PIX10): LED09_4"
-      },
-      "obj2": {
-       "typeName": "Slot Region",
-       "suffix": ": e103e25"
-      },
-      "layer": "Bottom Layer",
-      "explanation": {
-       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
-       "param": {
-        "minDistance": "3.9mil",
-        "shouldBe": ">= 6mil",
-        "obj1": "Object 1",
-        "obj2": "object 2",
-        "type": "ClearanceError"
-       },
-       "errData": {
-        "globalIndex": "err36",
-        "position": {
-         "x": 223.719835,
-         "y": -399.13369
-        },
-        "name": "copperThickness1oz",
-        "obj1": "39317da95adfac6ce12",
-        "obj1Type": "SMD Pad",
-        "obj2": "39317da95adfac6ce25",
-        "obj2Type": "Slot Region",
-        "minDistance": 0.3941499999999962,
-        "clearance": 0.6,
-        "errorType": "Safe Spacing",
-        "isInSameComponent": true,
-        "layerIds": [
-         2,
-         12
-        ],
-        "obj1Suffix": "(PIX10): LED09_4",
-        "obj2Suffix": ": e103e25"
-       }
-      },
-      "objs": [
-       "39317da95adfac6ce12",
-       "39317da95adfac6ce25"
-      ],
-      "globalIndex": "err36",
-      "pos": {
-       "x": 223.719835,
-       "y": -399.13369
-      },
-      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
-     },
-     {
-      "visible": true,
-      "errorType": "Clearance Error in the same footprint",
-      "errorObjType": "SMD Pad to Slot Region",
-      "ruleName": "copperThickness1oz",
-      "ruleTypeName": "Safe Spacing",
-      "obj1": {
-       "typeName": "SMD Pad",
        "suffix": "(5V_LED): LED09_3"
       },
       "obj2": {
@@ -2187,7 +2129,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err37",
+        "globalIndex": "err36",
         "position": {
          "x": 223.719835,
          "y": -404.84268999999995
@@ -2213,10 +2155,68 @@
        "39317da95adfac6ce11",
        "39317da95adfac6ce25"
       ],
-      "globalIndex": "err37",
+      "globalIndex": "err36",
       "pos": {
        "x": 223.719835,
        "y": -404.84268999999995
+      },
+      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
+     },
+     {
+      "visible": true,
+      "errorType": "Clearance Error in the same footprint",
+      "errorObjType": "SMD Pad to Slot Region",
+      "ruleName": "copperThickness1oz",
+      "ruleTypeName": "Safe Spacing",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(PIX10): LED09_4"
+      },
+      "obj2": {
+       "typeName": "Slot Region",
+       "suffix": ": e103e25"
+      },
+      "layer": "Bottom Layer",
+      "explanation": {
+       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+       "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+       },
+       "errData": {
+        "globalIndex": "err37",
+        "position": {
+         "x": 223.719835,
+         "y": -399.13369
+        },
+        "name": "copperThickness1oz",
+        "obj1": "39317da95adfac6ce12",
+        "obj1Type": "SMD Pad",
+        "obj2": "39317da95adfac6ce25",
+        "obj2Type": "Slot Region",
+        "minDistance": 0.3941499999999962,
+        "clearance": 0.6,
+        "errorType": "Safe Spacing",
+        "isInSameComponent": true,
+        "layerIds": [
+         2,
+         12
+        ],
+        "obj1Suffix": "(PIX10): LED09_4",
+        "obj2Suffix": ": e103e25"
+       }
+      },
+      "objs": [
+       "39317da95adfac6ce12",
+       "39317da95adfac6ce25"
+      ],
+      "globalIndex": "err37",
+      "pos": {
+       "x": 223.719835,
+       "y": -399.13369
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -2344,64 +2344,6 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(PIX11): LED10_4"
-      },
-      "obj2": {
-       "typeName": "Slot Region",
-       "suffix": ": e104e25"
-      },
-      "layer": "Bottom Layer",
-      "explanation": {
-       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
-       "param": {
-        "minDistance": "3.9mil",
-        "shouldBe": ">= 6mil",
-        "obj1": "Object 1",
-        "obj2": "object 2",
-        "type": "ClearanceError"
-       },
-       "errData": {
-        "globalIndex": "err40",
-        "position": {
-         "x": 298.719835,
-         "y": -399.13369000000006
-        },
-        "name": "copperThickness1oz",
-        "obj1": "41c2617ff22c6e3ce12",
-        "obj1Type": "SMD Pad",
-        "obj2": "41c2617ff22c6e3ce25",
-        "obj2Type": "Slot Region",
-        "minDistance": 0.3941499999999678,
-        "clearance": 0.6,
-        "errorType": "Safe Spacing",
-        "isInSameComponent": true,
-        "layerIds": [
-         2,
-         12
-        ],
-        "obj1Suffix": "(PIX11): LED10_4",
-        "obj2Suffix": ": e104e25"
-       }
-      },
-      "objs": [
-       "41c2617ff22c6e3ce12",
-       "41c2617ff22c6e3ce25"
-      ],
-      "globalIndex": "err40",
-      "pos": {
-       "x": 298.719835,
-       "y": -399.13369000000006
-      },
-      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
-     },
-     {
-      "visible": true,
-      "errorType": "Clearance Error in the same footprint",
-      "errorObjType": "SMD Pad to Slot Region",
-      "ruleName": "copperThickness1oz",
-      "ruleTypeName": "Safe Spacing",
-      "obj1": {
-       "typeName": "SMD Pad",
        "suffix": "(GND): LED10_1"
       },
       "obj2": {
@@ -2419,7 +2361,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err41",
+        "globalIndex": "err40",
         "position": {
          "x": 284.54605225591547,
          "y": -395.9840210052324
@@ -2445,7 +2387,7 @@
        "41c2617ff22c6e3ce13",
        "41c2617ff22c6e3ce25"
       ],
-      "globalIndex": "err41",
+      "globalIndex": "err40",
       "pos": {
        "x": 284.54605225591547,
        "y": -395.9840210052324
@@ -2460,11 +2402,11 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(PIX12): LED11_4"
+       "suffix": "(PIX11): LED10_4"
       },
       "obj2": {
        "typeName": "Slot Region",
-       "suffix": ": e105e25"
+       "suffix": ": e104e25"
       },
       "layer": "Bottom Layer",
       "explanation": {
@@ -2477,15 +2419,15 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err42",
+        "globalIndex": "err41",
         "position": {
-         "x": 373.719835,
+         "x": 298.719835,
          "y": -399.13369000000006
         },
         "name": "copperThickness1oz",
-        "obj1": "a8d47af106998d16e12",
+        "obj1": "41c2617ff22c6e3ce12",
         "obj1Type": "SMD Pad",
-        "obj2": "a8d47af106998d16e25",
+        "obj2": "41c2617ff22c6e3ce25",
         "obj2Type": "Slot Region",
         "minDistance": 0.3941499999999678,
         "clearance": 0.6,
@@ -2495,17 +2437,17 @@
          2,
          12
         ],
-        "obj1Suffix": "(PIX12): LED11_4",
-        "obj2Suffix": ": e105e25"
+        "obj1Suffix": "(PIX11): LED10_4",
+        "obj2Suffix": ": e104e25"
        }
       },
       "objs": [
-       "a8d47af106998d16e12",
-       "a8d47af106998d16e25"
+       "41c2617ff22c6e3ce12",
+       "41c2617ff22c6e3ce25"
       ],
-      "globalIndex": "err42",
+      "globalIndex": "err41",
       "pos": {
-       "x": 373.719835,
+       "x": 298.719835,
        "y": -399.13369000000006
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
@@ -2535,7 +2477,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err43",
+        "globalIndex": "err42",
         "position": {
          "x": 359.5470609798657,
          "y": -401.6930206487692
@@ -2561,7 +2503,7 @@
        "a8d47af106998d16e14",
        "a8d47af106998d16e25"
       ],
-      "globalIndex": "err43",
+      "globalIndex": "err42",
       "pos": {
        "x": 359.5470609798657,
        "y": -401.6930206487692
@@ -2593,7 +2535,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err44",
+        "globalIndex": "err43",
         "position": {
          "x": 373.719835,
          "y": -404.84269
@@ -2619,7 +2561,7 @@
        "a8d47af106998d16e11",
        "a8d47af106998d16e25"
       ],
-      "globalIndex": "err44",
+      "globalIndex": "err43",
       "pos": {
        "x": 373.719835,
        "y": -404.84269
@@ -2651,7 +2593,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err45",
+        "globalIndex": "err44",
         "position": {
          "x": 359.54605225591547,
          "y": -395.9840210052324
@@ -2677,9 +2619,125 @@
        "a8d47af106998d16e13",
        "a8d47af106998d16e25"
       ],
-      "globalIndex": "err45",
+      "globalIndex": "err44",
       "pos": {
        "x": 359.54605225591547,
+       "y": -395.9840210052324
+      },
+      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
+     },
+     {
+      "visible": true,
+      "errorType": "Clearance Error in the same footprint",
+      "errorObjType": "SMD Pad to Slot Region",
+      "ruleName": "copperThickness1oz",
+      "ruleTypeName": "Safe Spacing",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(PIX12): LED11_4"
+      },
+      "obj2": {
+       "typeName": "Slot Region",
+       "suffix": ": e105e25"
+      },
+      "layer": "Bottom Layer",
+      "explanation": {
+       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+       "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+       },
+       "errData": {
+        "globalIndex": "err45",
+        "position": {
+         "x": 373.719835,
+         "y": -399.13369000000006
+        },
+        "name": "copperThickness1oz",
+        "obj1": "a8d47af106998d16e12",
+        "obj1Type": "SMD Pad",
+        "obj2": "a8d47af106998d16e25",
+        "obj2Type": "Slot Region",
+        "minDistance": 0.3941499999999678,
+        "clearance": 0.6,
+        "errorType": "Safe Spacing",
+        "isInSameComponent": true,
+        "layerIds": [
+         2,
+         12
+        ],
+        "obj1Suffix": "(PIX12): LED11_4",
+        "obj2Suffix": ": e105e25"
+       }
+      },
+      "objs": [
+       "a8d47af106998d16e12",
+       "a8d47af106998d16e25"
+      ],
+      "globalIndex": "err45",
+      "pos": {
+       "x": 373.719835,
+       "y": -399.13369000000006
+      },
+      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
+     },
+     {
+      "visible": true,
+      "errorType": "Clearance Error in the same footprint",
+      "errorObjType": "SMD Pad to Slot Region",
+      "ruleName": "copperThickness1oz",
+      "ruleTypeName": "Safe Spacing",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(GND): LED12_1"
+      },
+      "obj2": {
+       "typeName": "Slot Region",
+       "suffix": ": e106e25"
+      },
+      "layer": "Bottom Layer",
+      "explanation": {
+       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+       "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+       },
+       "errData": {
+        "globalIndex": "err46",
+        "position": {
+         "x": 434.54605225591547,
+         "y": -395.9840210052324
+        },
+        "name": "copperThickness1oz",
+        "obj1": "32ab77d5534ecc59e13",
+        "obj1Type": "SMD Pad",
+        "obj2": "32ab77d5534ecc59e25",
+        "obj2Type": "Slot Region",
+        "minDistance": 0.39048453621233925,
+        "clearance": 0.6,
+        "errorType": "Safe Spacing",
+        "isInSameComponent": true,
+        "layerIds": [
+         2,
+         12
+        ],
+        "obj1Suffix": "(GND): LED12_1",
+        "obj2Suffix": ": e106e25"
+       }
+      },
+      "objs": [
+       "32ab77d5534ecc59e13",
+       "32ab77d5534ecc59e25"
+      ],
+      "globalIndex": "err46",
+      "pos": {
+       "x": 434.54605225591547,
        "y": -395.9840210052324
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
@@ -2709,7 +2767,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err46",
+        "globalIndex": "err47",
         "position": {
          "x": 434.5470609798657,
          "y": -401.6930206487692
@@ -2735,68 +2793,10 @@
        "32ab77d5534ecc59e14",
        "32ab77d5534ecc59e25"
       ],
-      "globalIndex": "err46",
+      "globalIndex": "err47",
       "pos": {
        "x": 434.5470609798657,
        "y": -401.6930206487692
-      },
-      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
-     },
-     {
-      "visible": true,
-      "errorType": "Clearance Error in the same footprint",
-      "errorObjType": "SMD Pad to Slot Region",
-      "ruleName": "copperThickness1oz",
-      "ruleTypeName": "Safe Spacing",
-      "obj1": {
-       "typeName": "SMD Pad",
-       "suffix": "(GND): LED12_1"
-      },
-      "obj2": {
-       "typeName": "Slot Region",
-       "suffix": ": e106e25"
-      },
-      "layer": "Bottom Layer",
-      "explanation": {
-       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
-       "param": {
-        "minDistance": "3.9mil",
-        "shouldBe": ">= 6mil",
-        "obj1": "Object 1",
-        "obj2": "object 2",
-        "type": "ClearanceError"
-       },
-       "errData": {
-        "globalIndex": "err47",
-        "position": {
-         "x": 434.54605225591547,
-         "y": -395.9840210052324
-        },
-        "name": "copperThickness1oz",
-        "obj1": "32ab77d5534ecc59e13",
-        "obj1Type": "SMD Pad",
-        "obj2": "32ab77d5534ecc59e25",
-        "obj2Type": "Slot Region",
-        "minDistance": 0.39048453621233925,
-        "clearance": 0.6,
-        "errorType": "Safe Spacing",
-        "isInSameComponent": true,
-        "layerIds": [
-         2,
-         12
-        ],
-        "obj1Suffix": "(GND): LED12_1",
-        "obj2Suffix": ": e106e25"
-       }
-      },
-      "objs": [
-       "32ab77d5534ecc59e13",
-       "32ab77d5534ecc59e25"
-      ],
-      "globalIndex": "err47",
-      "pos": {
-       "x": 434.54605225591547,
-       "y": -395.9840210052324
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -3040,64 +3040,6 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(PIX14): LED13_4"
-      },
-      "obj2": {
-       "typeName": "Slot Region",
-       "suffix": ": e107e25"
-      },
-      "layer": "Bottom Layer",
-      "explanation": {
-       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
-       "param": {
-        "minDistance": "3.9mil",
-        "shouldBe": ">= 6mil",
-        "obj1": "Object 1",
-        "obj2": "object 2",
-        "type": "ClearanceError"
-       },
-       "errData": {
-        "globalIndex": "err52",
-        "position": {
-         "x": 223.719835,
-         "y": -474.13369
-        },
-        "name": "copperThickness1oz",
-        "obj1": "b4b9a3e39c2ff332e12",
-        "obj1Type": "SMD Pad",
-        "obj2": "b4b9a3e39c2ff332e25",
-        "obj2Type": "Slot Region",
-        "minDistance": 0.3941499999999962,
-        "clearance": 0.6,
-        "errorType": "Safe Spacing",
-        "isInSameComponent": true,
-        "layerIds": [
-         2,
-         12
-        ],
-        "obj1Suffix": "(PIX14): LED13_4",
-        "obj2Suffix": ": e107e25"
-       }
-      },
-      "objs": [
-       "b4b9a3e39c2ff332e12",
-       "b4b9a3e39c2ff332e25"
-      ],
-      "globalIndex": "err52",
-      "pos": {
-       "x": 223.719835,
-       "y": -474.13369
-      },
-      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
-     },
-     {
-      "visible": true,
-      "errorType": "Clearance Error in the same footprint",
-      "errorObjType": "SMD Pad to Slot Region",
-      "ruleName": "copperThickness1oz",
-      "ruleTypeName": "Safe Spacing",
-      "obj1": {
-       "typeName": "SMD Pad",
        "suffix": "(5V_LED): LED13_3"
       },
       "obj2": {
@@ -3115,7 +3057,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err53",
+        "globalIndex": "err52",
         "position": {
          "x": 223.719835,
          "y": -479.84268999999995
@@ -3141,7 +3083,7 @@
        "b4b9a3e39c2ff332e11",
        "b4b9a3e39c2ff332e25"
       ],
-      "globalIndex": "err53",
+      "globalIndex": "err52",
       "pos": {
        "x": 223.719835,
        "y": -479.84268999999995
@@ -3156,11 +3098,11 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(GND): LED14_1"
+       "suffix": "(PIX14): LED13_4"
       },
       "obj2": {
        "typeName": "Slot Region",
-       "suffix": ": e108e25"
+       "suffix": ": e107e25"
       },
       "layer": "Bottom Layer",
       "explanation": {
@@ -3173,17 +3115,17 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err54",
+        "globalIndex": "err53",
         "position": {
-         "x": 284.54605225591547,
-         "y": -470.9840210052324
+         "x": 223.719835,
+         "y": -474.13369
         },
         "name": "copperThickness1oz",
-        "obj1": "8677a3a87701a259e13",
+        "obj1": "b4b9a3e39c2ff332e12",
         "obj1Type": "SMD Pad",
-        "obj2": "8677a3a87701a259e25",
+        "obj2": "b4b9a3e39c2ff332e25",
         "obj2Type": "Slot Region",
-        "minDistance": 0.39048453621233925,
+        "minDistance": 0.3941499999999962,
         "clearance": 0.6,
         "errorType": "Safe Spacing",
         "isInSameComponent": true,
@@ -3191,76 +3133,18 @@
          2,
          12
         ],
-        "obj1Suffix": "(GND): LED14_1",
-        "obj2Suffix": ": e108e25"
+        "obj1Suffix": "(PIX14): LED13_4",
+        "obj2Suffix": ": e107e25"
        }
       },
       "objs": [
-       "8677a3a87701a259e13",
-       "8677a3a87701a259e25"
+       "b4b9a3e39c2ff332e12",
+       "b4b9a3e39c2ff332e25"
       ],
-      "globalIndex": "err54",
+      "globalIndex": "err53",
       "pos": {
-       "x": 284.54605225591547,
-       "y": -470.9840210052324
-      },
-      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
-     },
-     {
-      "visible": true,
-      "errorType": "Clearance Error in the same footprint",
-      "errorObjType": "SMD Pad to Slot Region",
-      "ruleName": "copperThickness1oz",
-      "ruleTypeName": "Safe Spacing",
-      "obj1": {
-       "typeName": "SMD Pad",
-       "suffix": "(PIX15): LED14_4"
-      },
-      "obj2": {
-       "typeName": "Slot Region",
-       "suffix": ": e108e25"
-      },
-      "layer": "Bottom Layer",
-      "explanation": {
-       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
-       "param": {
-        "minDistance": "3.9mil",
-        "shouldBe": ">= 6mil",
-        "obj1": "Object 1",
-        "obj2": "object 2",
-        "type": "ClearanceError"
-       },
-       "errData": {
-        "globalIndex": "err55",
-        "position": {
-         "x": 298.719835,
-         "y": -474.13369000000006
-        },
-        "name": "copperThickness1oz",
-        "obj1": "8677a3a87701a259e12",
-        "obj1Type": "SMD Pad",
-        "obj2": "8677a3a87701a259e25",
-        "obj2Type": "Slot Region",
-        "minDistance": 0.3941499999999678,
-        "clearance": 0.6,
-        "errorType": "Safe Spacing",
-        "isInSameComponent": true,
-        "layerIds": [
-         2,
-         12
-        ],
-        "obj1Suffix": "(PIX15): LED14_4",
-        "obj2Suffix": ": e108e25"
-       }
-      },
-      "objs": [
-       "8677a3a87701a259e12",
-       "8677a3a87701a259e25"
-      ],
-      "globalIndex": "err55",
-      "pos": {
-       "x": 298.719835,
-       "y": -474.13369000000006
+       "x": 223.719835,
+       "y": -474.13369
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -3289,7 +3173,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err56",
+        "globalIndex": "err54",
         "position": {
          "x": 284.5470609798657,
          "y": -476.6930206487692
@@ -3315,7 +3199,7 @@
        "8677a3a87701a259e14",
        "8677a3a87701a259e25"
       ],
-      "globalIndex": "err56",
+      "globalIndex": "err54",
       "pos": {
        "x": 284.5470609798657,
        "y": -476.6930206487692
@@ -3347,7 +3231,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err57",
+        "globalIndex": "err55",
         "position": {
          "x": 298.719835,
          "y": -479.84269
@@ -3373,9 +3257,241 @@
        "8677a3a87701a259e11",
        "8677a3a87701a259e25"
       ],
+      "globalIndex": "err55",
+      "pos": {
+       "x": 298.719835,
+       "y": -479.84269
+      },
+      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
+     },
+     {
+      "visible": true,
+      "errorType": "Clearance Error in the same footprint",
+      "errorObjType": "SMD Pad to Slot Region",
+      "ruleName": "copperThickness1oz",
+      "ruleTypeName": "Safe Spacing",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(GND): LED14_1"
+      },
+      "obj2": {
+       "typeName": "Slot Region",
+       "suffix": ": e108e25"
+      },
+      "layer": "Bottom Layer",
+      "explanation": {
+       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+       "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+       },
+       "errData": {
+        "globalIndex": "err56",
+        "position": {
+         "x": 284.54605225591547,
+         "y": -470.9840210052324
+        },
+        "name": "copperThickness1oz",
+        "obj1": "8677a3a87701a259e13",
+        "obj1Type": "SMD Pad",
+        "obj2": "8677a3a87701a259e25",
+        "obj2Type": "Slot Region",
+        "minDistance": 0.39048453621233925,
+        "clearance": 0.6,
+        "errorType": "Safe Spacing",
+        "isInSameComponent": true,
+        "layerIds": [
+         2,
+         12
+        ],
+        "obj1Suffix": "(GND): LED14_1",
+        "obj2Suffix": ": e108e25"
+       }
+      },
+      "objs": [
+       "8677a3a87701a259e13",
+       "8677a3a87701a259e25"
+      ],
+      "globalIndex": "err56",
+      "pos": {
+       "x": 284.54605225591547,
+       "y": -470.9840210052324
+      },
+      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
+     },
+     {
+      "visible": true,
+      "errorType": "Clearance Error in the same footprint",
+      "errorObjType": "SMD Pad to Slot Region",
+      "ruleName": "copperThickness1oz",
+      "ruleTypeName": "Safe Spacing",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(PIX15): LED14_4"
+      },
+      "obj2": {
+       "typeName": "Slot Region",
+       "suffix": ": e108e25"
+      },
+      "layer": "Bottom Layer",
+      "explanation": {
+       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+       "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+       },
+       "errData": {
+        "globalIndex": "err57",
+        "position": {
+         "x": 298.719835,
+         "y": -474.13369000000006
+        },
+        "name": "copperThickness1oz",
+        "obj1": "8677a3a87701a259e12",
+        "obj1Type": "SMD Pad",
+        "obj2": "8677a3a87701a259e25",
+        "obj2Type": "Slot Region",
+        "minDistance": 0.3941499999999678,
+        "clearance": 0.6,
+        "errorType": "Safe Spacing",
+        "isInSameComponent": true,
+        "layerIds": [
+         2,
+         12
+        ],
+        "obj1Suffix": "(PIX15): LED14_4",
+        "obj2Suffix": ": e108e25"
+       }
+      },
+      "objs": [
+       "8677a3a87701a259e12",
+       "8677a3a87701a259e25"
+      ],
       "globalIndex": "err57",
       "pos": {
        "x": 298.719835,
+       "y": -474.13369000000006
+      },
+      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
+     },
+     {
+      "visible": true,
+      "errorType": "Clearance Error in the same footprint",
+      "errorObjType": "SMD Pad to Slot Region",
+      "ruleName": "copperThickness1oz",
+      "ruleTypeName": "Safe Spacing",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(PIX15): LED15_2"
+      },
+      "obj2": {
+       "typeName": "Slot Region",
+       "suffix": ": e109e25"
+      },
+      "layer": "Bottom Layer",
+      "explanation": {
+       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+       "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+       },
+       "errData": {
+        "globalIndex": "err58",
+        "position": {
+         "x": 359.5470609798657,
+         "y": -476.6930206487692
+        },
+        "name": "copperThickness1oz",
+        "obj1": "24f874bab1737470e14",
+        "obj1Type": "SMD Pad",
+        "obj2": "24f874bab1737470e25",
+        "obj2Type": "Slot Region",
+        "minDistance": 0.39250198423883403,
+        "clearance": 0.6,
+        "errorType": "Safe Spacing",
+        "isInSameComponent": true,
+        "layerIds": [
+         2,
+         12
+        ],
+        "obj1Suffix": "(PIX15): LED15_2",
+        "obj2Suffix": ": e109e25"
+       }
+      },
+      "objs": [
+       "24f874bab1737470e14",
+       "24f874bab1737470e25"
+      ],
+      "globalIndex": "err58",
+      "pos": {
+       "x": 359.5470609798657,
+       "y": -476.6930206487692
+      },
+      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
+     },
+     {
+      "visible": true,
+      "errorType": "Clearance Error in the same footprint",
+      "errorObjType": "SMD Pad to Slot Region",
+      "ruleName": "copperThickness1oz",
+      "ruleTypeName": "Safe Spacing",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(5V_LED): LED15_3"
+      },
+      "obj2": {
+       "typeName": "Slot Region",
+       "suffix": ": e109e25"
+      },
+      "layer": "Bottom Layer",
+      "explanation": {
+       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+       "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+       },
+       "errData": {
+        "globalIndex": "err59",
+        "position": {
+         "x": 373.719835,
+         "y": -479.84269
+        },
+        "name": "copperThickness1oz",
+        "obj1": "24f874bab1737470e11",
+        "obj1Type": "SMD Pad",
+        "obj2": "24f874bab1737470e25",
+        "obj2Type": "Slot Region",
+        "minDistance": 0.3941499999999678,
+        "clearance": 0.6,
+        "errorType": "Safe Spacing",
+        "isInSameComponent": true,
+        "layerIds": [
+         2,
+         12
+        ],
+        "obj1Suffix": "(5V_LED): LED15_3",
+        "obj2Suffix": ": e109e25"
+       }
+      },
+      "objs": [
+       "24f874bab1737470e11",
+       "24f874bab1737470e25"
+      ],
+      "globalIndex": "err59",
+      "pos": {
+       "x": 373.719835,
        "y": -479.84269
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
@@ -3405,7 +3521,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err58",
+        "globalIndex": "err60",
         "position": {
          "x": 359.54605225591547,
          "y": -470.9840210052324
@@ -3431,7 +3547,7 @@
        "24f874bab1737470e13",
        "24f874bab1737470e25"
       ],
-      "globalIndex": "err58",
+      "globalIndex": "err60",
       "pos": {
        "x": 359.54605225591547,
        "y": -470.9840210052324
@@ -3463,7 +3579,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err59",
+        "globalIndex": "err61",
         "position": {
          "x": 373.719835,
          "y": -474.13369000000006
@@ -3489,126 +3605,10 @@
        "24f874bab1737470e12",
        "24f874bab1737470e25"
       ],
-      "globalIndex": "err59",
+      "globalIndex": "err61",
       "pos": {
        "x": 373.719835,
        "y": -474.13369000000006
-      },
-      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
-     },
-     {
-      "visible": true,
-      "errorType": "Clearance Error in the same footprint",
-      "errorObjType": "SMD Pad to Slot Region",
-      "ruleName": "copperThickness1oz",
-      "ruleTypeName": "Safe Spacing",
-      "obj1": {
-       "typeName": "SMD Pad",
-       "suffix": "(5V_LED): LED15_3"
-      },
-      "obj2": {
-       "typeName": "Slot Region",
-       "suffix": ": e109e25"
-      },
-      "layer": "Bottom Layer",
-      "explanation": {
-       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
-       "param": {
-        "minDistance": "3.9mil",
-        "shouldBe": ">= 6mil",
-        "obj1": "Object 1",
-        "obj2": "object 2",
-        "type": "ClearanceError"
-       },
-       "errData": {
-        "globalIndex": "err60",
-        "position": {
-         "x": 373.719835,
-         "y": -479.84269
-        },
-        "name": "copperThickness1oz",
-        "obj1": "24f874bab1737470e11",
-        "obj1Type": "SMD Pad",
-        "obj2": "24f874bab1737470e25",
-        "obj2Type": "Slot Region",
-        "minDistance": 0.3941499999999678,
-        "clearance": 0.6,
-        "errorType": "Safe Spacing",
-        "isInSameComponent": true,
-        "layerIds": [
-         2,
-         12
-        ],
-        "obj1Suffix": "(5V_LED): LED15_3",
-        "obj2Suffix": ": e109e25"
-       }
-      },
-      "objs": [
-       "24f874bab1737470e11",
-       "24f874bab1737470e25"
-      ],
-      "globalIndex": "err60",
-      "pos": {
-       "x": 373.719835,
-       "y": -479.84269
-      },
-      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
-     },
-     {
-      "visible": true,
-      "errorType": "Clearance Error in the same footprint",
-      "errorObjType": "SMD Pad to Slot Region",
-      "ruleName": "copperThickness1oz",
-      "ruleTypeName": "Safe Spacing",
-      "obj1": {
-       "typeName": "SMD Pad",
-       "suffix": "(PIX15): LED15_2"
-      },
-      "obj2": {
-       "typeName": "Slot Region",
-       "suffix": ": e109e25"
-      },
-      "layer": "Bottom Layer",
-      "explanation": {
-       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
-       "param": {
-        "minDistance": "3.9mil",
-        "shouldBe": ">= 6mil",
-        "obj1": "Object 1",
-        "obj2": "object 2",
-        "type": "ClearanceError"
-       },
-       "errData": {
-        "globalIndex": "err61",
-        "position": {
-         "x": 359.5470609798657,
-         "y": -476.6930206487692
-        },
-        "name": "copperThickness1oz",
-        "obj1": "24f874bab1737470e14",
-        "obj1Type": "SMD Pad",
-        "obj2": "24f874bab1737470e25",
-        "obj2Type": "Slot Region",
-        "minDistance": 0.39250198423883403,
-        "clearance": 0.6,
-        "errorType": "Safe Spacing",
-        "isInSameComponent": true,
-        "layerIds": [
-         2,
-         12
-        ],
-        "obj1Suffix": "(PIX15): LED15_2",
-        "obj2Suffix": ": e109e25"
-       }
-      },
-      "objs": [
-       "24f874bab1737470e14",
-       "24f874bab1737470e25"
-      ],
-      "globalIndex": "err61",
-      "pos": {
-       "x": 359.5470609798657,
-       "y": -476.6930206487692
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -3736,64 +3736,6 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(5V_LED): LED16_3"
-      },
-      "obj2": {
-       "typeName": "Slot Region",
-       "suffix": ": e110e25"
-      },
-      "layer": "Bottom Layer",
-      "explanation": {
-       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
-       "param": {
-        "minDistance": "3.9mil",
-        "shouldBe": ">= 6mil",
-        "obj1": "Object 1",
-        "obj2": "object 2",
-        "type": "ClearanceError"
-       },
-       "errData": {
-        "globalIndex": "err64",
-        "position": {
-         "x": 448.719835,
-         "y": -517.34269
-        },
-        "name": "copperThickness1oz",
-        "obj1": "6189df6e151348d7e11",
-        "obj1Type": "SMD Pad",
-        "obj2": "6189df6e151348d7e25",
-        "obj2Type": "Slot Region",
-        "minDistance": 0.3941499999999678,
-        "clearance": 0.6,
-        "errorType": "Safe Spacing",
-        "isInSameComponent": true,
-        "layerIds": [
-         2,
-         12
-        ],
-        "obj1Suffix": "(5V_LED): LED16_3",
-        "obj2Suffix": ": e110e25"
-       }
-      },
-      "objs": [
-       "6189df6e151348d7e11",
-       "6189df6e151348d7e25"
-      ],
-      "globalIndex": "err64",
-      "pos": {
-       "x": 448.719835,
-       "y": -517.34269
-      },
-      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
-     },
-     {
-      "visible": true,
-      "errorType": "Clearance Error in the same footprint",
-      "errorObjType": "SMD Pad to Slot Region",
-      "ruleName": "copperThickness1oz",
-      "ruleTypeName": "Safe Spacing",
-      "obj1": {
-       "typeName": "SMD Pad",
        "suffix": "(PIX17): LED16_4"
       },
       "obj2": {
@@ -3811,7 +3753,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err65",
+        "globalIndex": "err64",
         "position": {
          "x": 448.719835,
          "y": -511.63368999999994
@@ -3837,7 +3779,7 @@
        "6189df6e151348d7e12",
        "6189df6e151348d7e25"
       ],
-      "globalIndex": "err65",
+      "globalIndex": "err64",
       "pos": {
        "x": 448.719835,
        "y": -511.63368999999994
@@ -3852,11 +3794,11 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(5V_LED): LED17_3"
+       "suffix": "(5V_LED): LED16_3"
       },
       "obj2": {
        "typeName": "Slot Region",
-       "suffix": ": e111e25"
+       "suffix": ": e110e25"
       },
       "layer": "Bottom Layer",
       "explanation": {
@@ -3869,17 +3811,17 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err66",
+        "globalIndex": "err65",
         "position": {
-         "x": 261.219835,
-         "y": -554.84269
+         "x": 448.719835,
+         "y": -517.34269
         },
         "name": "copperThickness1oz",
-        "obj1": "eb3abb2f8b9f38cbe11",
+        "obj1": "6189df6e151348d7e11",
         "obj1Type": "SMD Pad",
-        "obj2": "eb3abb2f8b9f38cbe25",
+        "obj2": "6189df6e151348d7e25",
         "obj2Type": "Slot Region",
-        "minDistance": 0.39415000000002465,
+        "minDistance": 0.3941499999999678,
         "clearance": 0.6,
         "errorType": "Safe Spacing",
         "isInSameComponent": true,
@@ -3887,18 +3829,18 @@
          2,
          12
         ],
-        "obj1Suffix": "(5V_LED): LED17_3",
-        "obj2Suffix": ": e111e25"
+        "obj1Suffix": "(5V_LED): LED16_3",
+        "obj2Suffix": ": e110e25"
        }
       },
       "objs": [
-       "eb3abb2f8b9f38cbe11",
-       "eb3abb2f8b9f38cbe25"
+       "6189df6e151348d7e11",
+       "6189df6e151348d7e25"
       ],
-      "globalIndex": "err66",
+      "globalIndex": "err65",
       "pos": {
-       "x": 261.219835,
-       "y": -554.84269
+       "x": 448.719835,
+       "y": -517.34269
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -3927,7 +3869,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err67",
+        "globalIndex": "err66",
         "position": {
          "x": 247.0470609798657,
          "y": -551.6930206487691
@@ -3953,7 +3895,7 @@
        "eb3abb2f8b9f38cbe14",
        "eb3abb2f8b9f38cbe25"
       ],
-      "globalIndex": "err67",
+      "globalIndex": "err66",
       "pos": {
        "x": 247.0470609798657,
        "y": -551.6930206487691
@@ -3968,7 +3910,7 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(PIX18): LED17_4"
+       "suffix": "(5V_LED): LED17_3"
       },
       "obj2": {
        "typeName": "Slot Region",
@@ -3985,13 +3927,13 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err68",
+        "globalIndex": "err67",
         "position": {
          "x": 261.219835,
-         "y": -549.1336899999999
+         "y": -554.84269
         },
         "name": "copperThickness1oz",
-        "obj1": "eb3abb2f8b9f38cbe12",
+        "obj1": "eb3abb2f8b9f38cbe11",
         "obj1Type": "SMD Pad",
         "obj2": "eb3abb2f8b9f38cbe25",
         "obj2Type": "Slot Region",
@@ -4003,18 +3945,18 @@
          2,
          12
         ],
-        "obj1Suffix": "(PIX18): LED17_4",
+        "obj1Suffix": "(5V_LED): LED17_3",
         "obj2Suffix": ": e111e25"
        }
       },
       "objs": [
-       "eb3abb2f8b9f38cbe12",
+       "eb3abb2f8b9f38cbe11",
        "eb3abb2f8b9f38cbe25"
       ],
-      "globalIndex": "err68",
+      "globalIndex": "err67",
       "pos": {
        "x": 261.219835,
-       "y": -549.1336899999999
+       "y": -554.84269
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -4043,7 +3985,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err69",
+        "globalIndex": "err68",
         "position": {
          "x": 247.04605225591547,
          "y": -545.9840210052323
@@ -4069,7 +4011,7 @@
        "eb3abb2f8b9f38cbe13",
        "eb3abb2f8b9f38cbe25"
       ],
-      "globalIndex": "err69",
+      "globalIndex": "err68",
       "pos": {
        "x": 247.04605225591547,
        "y": -545.9840210052323
@@ -4084,11 +4026,11 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(5V_LED): LED18_3"
+       "suffix": "(PIX18): LED17_4"
       },
       "obj2": {
        "typeName": "Slot Region",
-       "suffix": ": e112e25"
+       "suffix": ": e111e25"
       },
       "layer": "Bottom Layer",
       "explanation": {
@@ -4101,15 +4043,15 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err70",
+        "globalIndex": "err69",
         "position": {
-         "x": 411.219835,
-         "y": -172.16552000000001
+         "x": 261.219835,
+         "y": -549.1336899999999
         },
         "name": "copperThickness1oz",
-        "obj1": "b64cc1fe22274f49e11",
+        "obj1": "eb3abb2f8b9f38cbe12",
         "obj1Type": "SMD Pad",
-        "obj2": "b64cc1fe22274f49e25",
+        "obj2": "eb3abb2f8b9f38cbe25",
         "obj2Type": "Slot Region",
         "minDistance": 0.39415000000002465,
         "clearance": 0.6,
@@ -4119,18 +4061,18 @@
          2,
          12
         ],
-        "obj1Suffix": "(5V_LED): LED18_3",
-        "obj2Suffix": ": e112e25"
+        "obj1Suffix": "(PIX18): LED17_4",
+        "obj2Suffix": ": e111e25"
        }
       },
       "objs": [
-       "b64cc1fe22274f49e11",
-       "b64cc1fe22274f49e25"
+       "eb3abb2f8b9f38cbe12",
+       "eb3abb2f8b9f38cbe25"
       ],
-      "globalIndex": "err70",
+      "globalIndex": "err69",
       "pos": {
-       "x": 411.219835,
-       "y": -172.16552000000001
+       "x": 261.219835,
+       "y": -549.1336899999999
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -4159,7 +4101,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err71",
+        "globalIndex": "err70",
         "position": {
          "x": 397.0470609798657,
          "y": -169.01585064876917
@@ -4185,10 +4127,68 @@
        "b64cc1fe22274f49e14",
        "b64cc1fe22274f49e25"
       ],
-      "globalIndex": "err71",
+      "globalIndex": "err70",
       "pos": {
        "x": 397.0470609798657,
        "y": -169.01585064876917
+      },
+      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
+     },
+     {
+      "visible": true,
+      "errorType": "Clearance Error in the same footprint",
+      "errorObjType": "SMD Pad to Slot Region",
+      "ruleName": "copperThickness1oz",
+      "ruleTypeName": "Safe Spacing",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(GND): LED18_1"
+      },
+      "obj2": {
+       "typeName": "Slot Region",
+       "suffix": ": e112e25"
+      },
+      "layer": "Bottom Layer",
+      "explanation": {
+       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+       "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+       },
+       "errData": {
+        "globalIndex": "err71",
+        "position": {
+         "x": 397.04605225591547,
+         "y": -163.30685100523235
+        },
+        "name": "copperThickness1oz",
+        "obj1": "b64cc1fe22274f49e13",
+        "obj1Type": "SMD Pad",
+        "obj2": "b64cc1fe22274f49e25",
+        "obj2Type": "Slot Region",
+        "minDistance": 0.3904845362122824,
+        "clearance": 0.6,
+        "errorType": "Safe Spacing",
+        "isInSameComponent": true,
+        "layerIds": [
+         2,
+         12
+        ],
+        "obj1Suffix": "(GND): LED18_1",
+        "obj2Suffix": ": e112e25"
+       }
+      },
+      "objs": [
+       "b64cc1fe22274f49e13",
+       "b64cc1fe22274f49e25"
+      ],
+      "globalIndex": "err71",
+      "pos": {
+       "x": 397.04605225591547,
+       "y": -163.30685100523235
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -4258,7 +4258,7 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(GND): LED18_1"
+       "suffix": "(5V_LED): LED18_3"
       },
       "obj2": {
        "typeName": "Slot Region",
@@ -4277,15 +4277,15 @@
        "errData": {
         "globalIndex": "err73",
         "position": {
-         "x": 397.04605225591547,
-         "y": -163.30685100523235
+         "x": 411.219835,
+         "y": -172.16552000000001
         },
         "name": "copperThickness1oz",
-        "obj1": "b64cc1fe22274f49e13",
+        "obj1": "b64cc1fe22274f49e11",
         "obj1Type": "SMD Pad",
         "obj2": "b64cc1fe22274f49e25",
         "obj2Type": "Slot Region",
-        "minDistance": 0.3904845362122824,
+        "minDistance": 0.39415000000002465,
         "clearance": 0.6,
         "errorType": "Safe Spacing",
         "isInSameComponent": true,
@@ -4293,76 +4293,18 @@
          2,
          12
         ],
-        "obj1Suffix": "(GND): LED18_1",
+        "obj1Suffix": "(5V_LED): LED18_3",
         "obj2Suffix": ": e112e25"
        }
       },
       "objs": [
-       "b64cc1fe22274f49e13",
+       "b64cc1fe22274f49e11",
        "b64cc1fe22274f49e25"
       ],
       "globalIndex": "err73",
       "pos": {
-       "x": 397.04605225591547,
-       "y": -163.30685100523235
-      },
-      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
-     },
-     {
-      "visible": true,
-      "errorType": "Clearance Error in the same footprint",
-      "errorObjType": "SMD Pad to Slot Region",
-      "ruleName": "copperThickness1oz",
-      "ruleTypeName": "Safe Spacing",
-      "obj1": {
-       "typeName": "SMD Pad",
-       "suffix": "(5V_LED): LED19_3"
-      },
-      "obj2": {
-       "typeName": "Slot Region",
-       "suffix": ": e113e25"
-      },
-      "layer": "Bottom Layer",
-      "explanation": {
-       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
-       "param": {
-        "minDistance": "3.9mil",
-        "shouldBe": ">= 6mil",
-        "obj1": "Object 1",
-        "obj2": "object 2",
-        "type": "ClearanceError"
-       },
-       "errData": {
-        "globalIndex": "err74",
-        "position": {
-         "x": 373.719835,
-         "y": -554.84269
-        },
-        "name": "copperThickness1oz",
-        "obj1": "41099ebf8f1836fae11",
-        "obj1Type": "SMD Pad",
-        "obj2": "41099ebf8f1836fae25",
-        "obj2Type": "Slot Region",
-        "minDistance": 0.3941499999999678,
-        "clearance": 0.6,
-        "errorType": "Safe Spacing",
-        "isInSameComponent": true,
-        "layerIds": [
-         2,
-         12
-        ],
-        "obj1Suffix": "(5V_LED): LED19_3",
-        "obj2Suffix": ": e113e25"
-       }
-      },
-      "objs": [
-       "41099ebf8f1836fae11",
-       "41099ebf8f1836fae25"
-      ],
-      "globalIndex": "err74",
-      "pos": {
-       "x": 373.719835,
-       "y": -554.84269
+       "x": 411.219835,
+       "y": -172.16552000000001
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -4391,7 +4333,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err75",
+        "globalIndex": "err74",
         "position": {
          "x": 359.5470609798657,
          "y": -551.6930206487691
@@ -4417,7 +4359,7 @@
        "41099ebf8f1836fae14",
        "41099ebf8f1836fae25"
       ],
-      "globalIndex": "err75",
+      "globalIndex": "err74",
       "pos": {
        "x": 359.5470609798657,
        "y": -551.6930206487691
@@ -4432,7 +4374,7 @@
       "ruleTypeName": "Safe Spacing",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": ": LED19_4"
+       "suffix": "(5V_LED): LED19_3"
       },
       "obj2": {
        "typeName": "Slot Region",
@@ -4449,13 +4391,13 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err76",
+        "globalIndex": "err75",
         "position": {
          "x": 373.719835,
-         "y": -549.1336899999999
+         "y": -554.84269
         },
         "name": "copperThickness1oz",
-        "obj1": "41099ebf8f1836fae12",
+        "obj1": "41099ebf8f1836fae11",
         "obj1Type": "SMD Pad",
         "obj2": "41099ebf8f1836fae25",
         "obj2Type": "Slot Region",
@@ -4467,18 +4409,18 @@
          2,
          12
         ],
-        "obj1Suffix": ": LED19_4",
+        "obj1Suffix": "(5V_LED): LED19_3",
         "obj2Suffix": ": e113e25"
        }
       },
       "objs": [
-       "41099ebf8f1836fae12",
+       "41099ebf8f1836fae11",
        "41099ebf8f1836fae25"
       ],
-      "globalIndex": "err76",
+      "globalIndex": "err75",
       "pos": {
        "x": 373.719835,
-       "y": -549.1336899999999
+       "y": -554.84269
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -4507,7 +4449,7 @@
         "type": "ClearanceError"
        },
        "errData": {
-        "globalIndex": "err77",
+        "globalIndex": "err76",
         "position": {
          "x": 359.54605225591547,
          "y": -545.9840210052323
@@ -4533,10 +4475,68 @@
        "41099ebf8f1836fae13",
        "41099ebf8f1836fae25"
       ],
-      "globalIndex": "err77",
+      "globalIndex": "err76",
       "pos": {
        "x": 359.54605225591547,
        "y": -545.9840210052323
+      },
+      "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
+     },
+     {
+      "visible": true,
+      "errorType": "Clearance Error in the same footprint",
+      "errorObjType": "SMD Pad to Slot Region",
+      "ruleName": "copperThickness1oz",
+      "ruleTypeName": "Safe Spacing",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": ": LED19_4"
+      },
+      "obj2": {
+       "typeName": "Slot Region",
+       "suffix": ": e113e25"
+      },
+      "layer": "Bottom Layer",
+      "explanation": {
+       "str": "{obj1} to {obj2} in the same footprint distance is {minDistance}, should be {shouldBe}",
+       "param": {
+        "minDistance": "3.9mil",
+        "shouldBe": ">= 6mil",
+        "obj1": "Object 1",
+        "obj2": "object 2",
+        "type": "ClearanceError"
+       },
+       "errData": {
+        "globalIndex": "err77",
+        "position": {
+         "x": 373.719835,
+         "y": -549.1336899999999
+        },
+        "name": "copperThickness1oz",
+        "obj1": "41099ebf8f1836fae12",
+        "obj1Type": "SMD Pad",
+        "obj2": "41099ebf8f1836fae25",
+        "obj2Type": "Slot Region",
+        "minDistance": 0.3941499999999678,
+        "clearance": 0.6,
+        "errorType": "Safe Spacing",
+        "isInSameComponent": true,
+        "layerIds": [
+         2,
+         12
+        ],
+        "obj1Suffix": ": LED19_4",
+        "obj2Suffix": ": e113e25"
+       }
+      },
+      "objs": [
+       "41099ebf8f1836fae12",
+       "41099ebf8f1836fae25"
+      ],
+      "globalIndex": "err77",
+      "pos": {
+       "x": 373.719835,
+       "y": -549.1336899999999
       },
       "parentId": "DRCTab|_|Errors|_|Clearance Error in the same footprint|_|SMD Pad to Slot Region"
      },
@@ -4687,7 +4687,7 @@
       "ruleName": "Common",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(GND): e114e6"
+       "suffix": "(GND): MIC1_2"
       },
       "isFree": false,
       "net": "GND",
@@ -4700,28 +4700,28 @@
        "errData": {
         "globalIndex": "err80",
         "position": {
-         "x": 77.340463,
-         "y": -24.289446999999996
+         "x": 76.91216,
+         "y": -22.440749999999994
         },
         "name": "Common",
-        "obj1": "654bce332e561e7fe19",
+        "obj1": "654bce332e561e7fe14",
         "obj1Type": "SMD Pad",
         "net": "GND",
         "isFree": false,
         "layerIds": [
-         1
+         2
         ],
         "errorType": "No Connection",
-        "obj1Suffix": "(GND): e114e6"
+        "obj1Suffix": "(GND): MIC1_2"
        }
       },
       "objs": [
-       "654bce332e561e7fe19"
+       "654bce332e561e7fe14"
       ],
       "globalIndex": "err80",
       "pos": {
-       "x": 77.340463,
-       "y": -24.289446999999996
+       "x": 76.91216,
+       "y": -22.440749999999994
       },
       "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
      },
@@ -4732,7 +4732,7 @@
       "ruleName": "Common",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(GND): MIC1_2"
+       "suffix": "(GND): e114e6"
       },
       "isFree": false,
       "net": "GND",
@@ -4745,73 +4745,28 @@
        "errData": {
         "globalIndex": "err81",
         "position": {
-         "x": 80.56816,
-         "y": -22.440749999999994
+         "x": 80.139857,
+         "y": -24.289446999999996
         },
         "name": "Common",
-        "obj1": "654bce332e561e7fe14",
+        "obj1": "654bce332e561e7fe19",
         "obj1Type": "SMD Pad",
         "net": "GND",
         "isFree": false,
         "layerIds": [
-         1
+         2
         ],
         "errorType": "No Connection",
-        "obj1Suffix": "(GND): MIC1_2"
+        "obj1Suffix": "(GND): e114e6"
        }
       },
       "objs": [
-       "654bce332e561e7fe14"
+       "654bce332e561e7fe19"
       ],
       "globalIndex": "err81",
       "pos": {
-       "x": 80.56816,
-       "y": -22.440749999999994
-      },
-      "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
-     },
-     {
-      "visible": true,
-      "errorType": "Connection Error",
-      "errorObjType": "SMD Pad",
-      "ruleName": "Common",
-      "obj1": {
-       "typeName": "SMD Pad",
-       "suffix": "(GND): e114e8"
-      },
-      "isFree": false,
-      "net": "GND",
-      "explanation": {
-       "str": "{obj1} is disconnected from other objects of the same network",
-       "param": {
-        "obj1": "Object 1",
-        "type": "ConnectError"
-       },
-       "errData": {
-        "globalIndex": "err82",
-        "position": {
-         "x": 73.95085700000001,
-         "y": -27.679052999999996
-        },
-        "name": "Common",
-        "obj1": "654bce332e561e7fe21",
-        "obj1Type": "SMD Pad",
-        "net": "GND",
-        "isFree": false,
-        "layerIds": [
-         1
-        ],
-        "errorType": "No Connection",
-        "obj1Suffix": "(GND): e114e8"
-       }
-      },
-      "objs": [
-       "654bce332e561e7fe21"
-      ],
-      "globalIndex": "err82",
-      "pos": {
-       "x": 73.95085700000001,
-       "y": -27.679052999999996
+       "x": 80.139857,
+       "y": -24.289446999999996
       },
       "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
      },
@@ -4833,9 +4788,9 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err83",
+        "globalIndex": "err82",
         "position": {
-         "x": 77.340463,
+         "x": 80.139857,
          "y": -27.679052999999996
         },
         "name": "Common",
@@ -4844,7 +4799,7 @@
         "net": "GND",
         "isFree": false,
         "layerIds": [
-         1
+         2
         ],
         "errorType": "No Connection",
         "obj1Suffix": "(GND): e114e5"
@@ -4853,9 +4808,54 @@
       "objs": [
        "654bce332e561e7fe18"
       ],
+      "globalIndex": "err82",
+      "pos": {
+       "x": 80.139857,
+       "y": -27.679052999999996
+      },
+      "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
+     },
+     {
+      "visible": true,
+      "errorType": "Connection Error",
+      "errorObjType": "SMD Pad",
+      "ruleName": "Common",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(GND): e114e8"
+      },
+      "isFree": false,
+      "net": "GND",
+      "explanation": {
+       "str": "{obj1} is disconnected from other objects of the same network",
+       "param": {
+        "obj1": "Object 1",
+        "type": "ConnectError"
+       },
+       "errData": {
+        "globalIndex": "err83",
+        "position": {
+         "x": 83.52946299999999,
+         "y": -27.679052999999996
+        },
+        "name": "Common",
+        "obj1": "654bce332e561e7fe21",
+        "obj1Type": "SMD Pad",
+        "net": "GND",
+        "isFree": false,
+        "layerIds": [
+         2
+        ],
+        "errorType": "No Connection",
+        "obj1Suffix": "(GND): e114e8"
+       }
+      },
+      "objs": [
+       "654bce332e561e7fe21"
+      ],
       "globalIndex": "err83",
       "pos": {
-       "x": 77.340463,
+       "x": 83.52946299999999,
        "y": -27.679052999999996
       },
       "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
@@ -4880,7 +4880,7 @@
        "errData": {
         "globalIndex": "err84",
         "position": {
-         "x": 73.95085700000001,
+         "x": 83.52946299999999,
          "y": -24.289446999999996
         },
         "name": "Common",
@@ -4889,7 +4889,7 @@
         "net": "GND",
         "isFree": false,
         "layerIds": [
-         1
+         2
         ],
         "errorType": "No Connection",
         "obj1Suffix": "(GND): e114e7"
@@ -4900,7 +4900,7 @@
       ],
       "globalIndex": "err84",
       "pos": {
-       "x": 73.95085700000001,
+       "x": 83.52946299999999,
        "y": -24.289446999999996
       },
       "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
@@ -5857,7 +5857,7 @@
       "ruleName": "Common",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(GND): R60_2"
+       "suffix": "(GND): CMIC1_2"
       },
       "isFree": false,
       "net": "GND",
@@ -5869,6 +5869,51 @@
        },
        "errData": {
         "globalIndex": "err106",
+        "position": {
+         "x": 89.76378,
+         "y": -23.228250000000003
+        },
+        "name": "Common",
+        "obj1": "efce070fafd32672e14",
+        "obj1Type": "SMD Pad",
+        "net": "GND",
+        "isFree": false,
+        "layerIds": [
+         2
+        ],
+        "errorType": "No Connection",
+        "obj1Suffix": "(GND): CMIC1_2"
+       }
+      },
+      "objs": [
+       "efce070fafd32672e14"
+      ],
+      "globalIndex": "err106",
+      "pos": {
+       "x": 89.76378,
+       "y": -23.228250000000003
+      },
+      "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
+     },
+     {
+      "visible": true,
+      "errorType": "Connection Error",
+      "errorObjType": "SMD Pad",
+      "ruleName": "Common",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(GND): R60_2"
+      },
+      "isFree": false,
+      "net": "GND",
+      "explanation": {
+       "str": "{obj1} is disconnected from other objects of the same network",
+       "param": {
+        "obj1": "Object 1",
+        "type": "ConnectError"
+       },
+       "errData": {
+        "globalIndex": "err107",
         "position": {
          "x": 203.7534,
          "y": -190.55118
@@ -5888,7 +5933,7 @@
       "objs": [
        "e668a79cb4cc40d5e7"
       ],
-      "globalIndex": "err106",
+      "globalIndex": "err107",
       "pos": {
        "x": 203.7534,
        "y": -190.55118
@@ -5913,7 +5958,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err107",
+        "globalIndex": "err108",
         "position": {
          "x": 203.7534,
          "y": -184.25197
@@ -5933,7 +5978,7 @@
       "objs": [
        "30265d974128fa58e7"
       ],
-      "globalIndex": "err107",
+      "globalIndex": "err108",
       "pos": {
        "x": 203.7534,
        "y": -184.25197
@@ -5958,7 +6003,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err108",
+        "globalIndex": "err109",
         "position": {
          "x": 169.29179,
          "y": -70.86663999999999
@@ -5978,7 +6023,7 @@
       "objs": [
        "24b7f658aa22ec5ae46"
       ],
-      "globalIndex": "err108",
+      "globalIndex": "err109",
       "pos": {
        "x": 169.29179,
        "y": -70.86663999999999
@@ -6003,7 +6048,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err109",
+        "globalIndex": "err110",
         "position": {
          "x": 172.24483999999998,
          "y": -64.96064
@@ -6023,7 +6068,7 @@
       "objs": [
        "24b7f658aa22ec5ae37"
       ],
-      "globalIndex": "err109",
+      "globalIndex": "err110",
       "pos": {
        "x": 172.24483999999998,
        "y": -64.96064
@@ -6048,7 +6093,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err110",
+        "globalIndex": "err111",
         "position": {
          "x": 50.3938,
          "y": -43.70079
@@ -6068,7 +6113,7 @@
       "objs": [
        "2572fae18fb938d7e14"
       ],
-      "globalIndex": "err110",
+      "globalIndex": "err111",
       "pos": {
        "x": 50.3938,
        "y": -43.70079
@@ -6093,7 +6138,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err111",
+        "globalIndex": "err112",
         "position": {
          "x": 51.574799999999996,
          "y": -36.61417
@@ -6113,7 +6158,7 @@
       "objs": [
        "13ec9ac602f49d63e15"
       ],
-      "globalIndex": "err111",
+      "globalIndex": "err112",
       "pos": {
        "x": 51.574799999999996,
        "y": -36.61417
@@ -6138,7 +6183,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err112",
+        "globalIndex": "err113",
         "position": {
          "x": 216.53543,
          "y": -70.01377600000001
@@ -6158,7 +6203,7 @@
       "objs": [
        "ff3822fb50bf1f6ce24"
       ],
-      "globalIndex": "err112",
+      "globalIndex": "err113",
       "pos": {
        "x": 216.53543,
        "y": -70.01377600000001
@@ -6183,7 +6228,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err113",
+        "globalIndex": "err114",
         "position": {
          "x": 219.29143,
          "y": -76.77165
@@ -6203,7 +6248,7 @@
       "objs": [
        "efe2b97e59075c91e14"
       ],
-      "globalIndex": "err113",
+      "globalIndex": "err114",
       "pos": {
        "x": 219.29143,
        "y": -76.77165
@@ -6228,7 +6273,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err114",
+        "globalIndex": "err115",
         "position": {
          "x": 219.48818599999998,
          "y": -63.124012
@@ -6248,7 +6293,7 @@
       "objs": [
        "ff3822fb50bf1f6ce30"
       ],
-      "globalIndex": "err114",
+      "globalIndex": "err115",
       "pos": {
        "x": 219.48818599999998,
        "y": -63.124012
@@ -6273,7 +6318,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err115",
+        "globalIndex": "err116",
         "position": {
          "x": 191.94238,
          "y": -184.25197
@@ -6293,7 +6338,7 @@
       "objs": [
        "be2211bc1b494affe7"
       ],
-      "globalIndex": "err115",
+      "globalIndex": "err116",
       "pos": {
        "x": 191.94238,
        "y": -184.25197
@@ -6318,7 +6363,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err116",
+        "globalIndex": "err117",
         "position": {
          "x": 194.09488000000002,
          "y": -176.96835000000002
@@ -6338,10 +6383,55 @@
       "objs": [
        "99c117c109041156e16"
       ],
-      "globalIndex": "err116",
+      "globalIndex": "err117",
       "pos": {
        "x": 194.09488000000002,
        "y": -176.96835000000002
+      },
+      "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
+     },
+     {
+      "visible": true,
+      "errorType": "Connection Error",
+      "errorObjType": "SMD Pad",
+      "ruleName": "Common",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(GND): RMIC1_2"
+      },
+      "isFree": false,
+      "net": "GND",
+      "explanation": {
+       "str": "{obj1} is disconnected from other objects of the same network",
+       "param": {
+        "obj1": "Object 1",
+        "type": "ConnectError"
+       },
+       "errData": {
+        "globalIndex": "err118",
+        "position": {
+         "x": 81.70616,
+         "y": -35.43307000000001
+        },
+        "name": "Common",
+        "obj1": "405bc893ad243d0be7",
+        "obj1Type": "SMD Pad",
+        "net": "GND",
+        "isFree": false,
+        "layerIds": [
+         2
+        ],
+        "errorType": "No Connection",
+        "obj1Suffix": "(GND): RMIC1_2"
+       }
+      },
+      "objs": [
+       "405bc893ad243d0be7"
+      ],
+      "globalIndex": "err118",
+      "pos": {
+       "x": 81.70616,
+       "y": -35.43307000000001
       },
       "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
      },
@@ -6363,7 +6453,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err117",
+        "globalIndex": "err119",
         "position": {
          "x": 211.023619,
          "y": -64.698815
@@ -6383,7 +6473,7 @@
       "objs": [
        "ff3822fb50bf1f6ce19"
       ],
-      "globalIndex": "err117",
+      "globalIndex": "err119",
       "pos": {
        "x": 211.023619,
        "y": -64.698815
@@ -6408,7 +6498,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err118",
+        "globalIndex": "err120",
         "position": {
          "x": 228.34645999999998,
          "y": -61.41732999999999
@@ -6428,7 +6518,7 @@
       "objs": [
        "39d99100118a50fee15"
       ],
-      "globalIndex": "err118",
+      "globalIndex": "err120",
       "pos": {
        "x": 228.34645999999998,
        "y": -61.41732999999999
@@ -6453,7 +6543,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err119",
+        "globalIndex": "err121",
         "position": {
          "x": 236.22046999999998,
          "y": -61.41732999999999
@@ -6473,7 +6563,7 @@
       "objs": [
        "be8f27550f850c58e15"
       ],
-      "globalIndex": "err119",
+      "globalIndex": "err121",
       "pos": {
        "x": 236.22046999999998,
        "y": -61.41732999999999
@@ -6498,7 +6588,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err120",
+        "globalIndex": "err122",
         "position": {
          "x": 207.48040999999998,
          "y": -94.48819
@@ -6518,7 +6608,7 @@
       "objs": [
        "1409cc59d9d2e63ae14"
       ],
-      "globalIndex": "err120",
+      "globalIndex": "err122",
       "pos": {
        "x": 207.48040999999998,
        "y": -94.48819
@@ -6543,7 +6633,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err121",
+        "globalIndex": "err123",
         "position": {
          "x": 156.69291,
          "y": -70.86615
@@ -6563,7 +6653,7 @@
       "objs": [
        "baa5b9e41a51a745e15"
       ],
-      "globalIndex": "err121",
+      "globalIndex": "err123",
       "pos": {
        "x": 156.69291,
        "y": -70.86615
@@ -6588,7 +6678,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err122",
+        "globalIndex": "err124",
         "position": {
          "x": 159.65891000000002,
          "y": -62.99212999999999
@@ -6608,7 +6698,7 @@
       "objs": [
        "ae779897cb00e4f0e7"
       ],
-      "globalIndex": "err122",
+      "globalIndex": "err124",
       "pos": {
        "x": 159.65891000000002,
        "y": -62.99212999999999
@@ -6633,7 +6723,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err123",
+        "globalIndex": "err125",
         "position": {
          "x": 106.102363,
          "y": -27.55906
@@ -6653,7 +6743,7 @@
       "objs": [
        "5fd2429ac7233002e6"
       ],
-      "globalIndex": "err123",
+      "globalIndex": "err125",
       "pos": {
        "x": 106.102363,
        "y": -27.55906
@@ -6678,7 +6768,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err124",
+        "globalIndex": "err126",
         "position": {
          "x": 107.69040999999999,
          "y": -19.291339999999998
@@ -6698,7 +6788,7 @@
       "objs": [
        "378748d63c62cb36e7"
       ],
-      "globalIndex": "err124",
+      "globalIndex": "err126",
       "pos": {
        "x": 107.69040999999999,
        "y": -19.291339999999998
@@ -6723,7 +6813,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err125",
+        "globalIndex": "err127",
         "position": {
          "x": 125.393703,
          "y": -27.55906
@@ -6743,7 +6833,7 @@
       "objs": [
        "e781ca317d83eeb0e6"
       ],
-      "globalIndex": "err125",
+      "globalIndex": "err127",
       "pos": {
        "x": 125.393703,
        "y": -27.55906
@@ -6768,7 +6858,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err126",
+        "globalIndex": "err128",
         "position": {
          "x": 115.551183,
          "y": -22.44094
@@ -6788,55 +6878,10 @@
       "objs": [
        "ff012d946f246900e6"
       ],
-      "globalIndex": "err126",
+      "globalIndex": "err128",
       "pos": {
        "x": 115.551183,
        "y": -22.44094
-      },
-      "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
-     },
-     {
-      "visible": true,
-      "errorType": "Connection Error",
-      "errorObjType": "SMD Pad",
-      "ruleName": "Common",
-      "obj1": {
-       "typeName": "SMD Pad",
-       "suffix": "(GND): RMIC1_2"
-      },
-      "isFree": false,
-      "net": "GND",
-      "explanation": {
-       "str": "{obj1} is disconnected from other objects of the same network",
-       "param": {
-        "obj1": "Object 1",
-        "type": "ConnectError"
-       },
-       "errData": {
-        "globalIndex": "err127",
-        "position": {
-         "x": 81.70616,
-         "y": -35.43307
-        },
-        "name": "Common",
-        "obj1": "405bc893ad243d0be7",
-        "obj1Type": "SMD Pad",
-        "net": "GND",
-        "isFree": false,
-        "layerIds": [
-         1
-        ],
-        "errorType": "No Connection",
-        "obj1Suffix": "(GND): RMIC1_2"
-       }
-      },
-      "objs": [
-       "405bc893ad243d0be7"
-      ],
-      "globalIndex": "err127",
-      "pos": {
-       "x": 81.70616,
-       "y": -35.43307
       },
       "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
      },
@@ -6858,7 +6903,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err128",
+        "globalIndex": "err129",
         "position": {
          "x": 196.94882,
          "y": -472.6573900000001
@@ -6878,7 +6923,7 @@
       "objs": [
        "5ba323e77449b9c7e14"
       ],
-      "globalIndex": "err128",
+      "globalIndex": "err129",
       "pos": {
        "x": 196.94882,
        "y": -472.6573900000001
@@ -6903,7 +6948,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err129",
+        "globalIndex": "err130",
         "position": {
          "x": 206.00436,
          "y": -472.55889
@@ -6923,7 +6968,7 @@
       "objs": [
        "b4b9a3e39c2ff332e13"
       ],
-      "globalIndex": "err129",
+      "globalIndex": "err130",
       "pos": {
        "x": 206.00436,
        "y": -472.55889
@@ -6948,7 +6993,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err130",
+        "globalIndex": "err131",
         "position": {
          "x": 196.94882,
          "y": -247.65739
@@ -6968,7 +7013,7 @@
       "objs": [
        "9e689e8bdf1ff7e7e14"
       ],
-      "globalIndex": "err130",
+      "globalIndex": "err131",
       "pos": {
        "x": 196.94882,
        "y": -247.65739
@@ -6993,7 +7038,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err131",
+        "globalIndex": "err132",
         "position": {
          "x": 206.00436000000002,
          "y": -247.55888999999996
@@ -7013,7 +7058,7 @@
       "objs": [
        "28309262ea3f1012e13"
       ],
-      "globalIndex": "err131",
+      "globalIndex": "err132",
       "pos": {
        "x": 206.00436000000002,
        "y": -247.55888999999996
@@ -7038,7 +7083,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err132",
+        "globalIndex": "err133",
         "position": {
          "x": 196.94882,
          "y": -322.6573900000001
@@ -7058,7 +7103,7 @@
       "objs": [
        "bfc56ad743cc166de14"
       ],
-      "globalIndex": "err132",
+      "globalIndex": "err133",
       "pos": {
        "x": 196.94882,
        "y": -322.6573900000001
@@ -7083,7 +7128,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err133",
+        "globalIndex": "err134",
         "position": {
          "x": 206.00436000000002,
          "y": -322.55889
@@ -7103,7 +7148,7 @@
       "objs": [
        "052baf3d4849a6e4e13"
       ],
-      "globalIndex": "err133",
+      "globalIndex": "err134",
       "pos": {
        "x": 206.00436000000002,
        "y": -322.55889
@@ -7128,7 +7173,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err134",
+        "globalIndex": "err135",
         "position": {
          "x": 196.94882,
          "y": -397.6573900000001
@@ -7148,7 +7193,7 @@
       "objs": [
        "b5839ad22cb610b1e14"
       ],
-      "globalIndex": "err134",
+      "globalIndex": "err135",
       "pos": {
        "x": 196.94882,
        "y": -397.6573900000001
@@ -7173,7 +7218,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err135",
+        "globalIndex": "err136",
         "position": {
          "x": 206.00436,
          "y": -397.55889
@@ -7193,7 +7238,7 @@
       "objs": [
        "39317da95adfac6ce13"
       ],
-      "globalIndex": "err135",
+      "globalIndex": "err136",
       "pos": {
        "x": 206.00436,
        "y": -397.55889
@@ -7218,7 +7263,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err136",
+        "globalIndex": "err137",
         "position": {
          "x": 234.44881999999996,
          "y": -547.65739
@@ -7238,7 +7283,7 @@
       "objs": [
        "a7b8a3babebe7d37e14"
       ],
-      "globalIndex": "err136",
+      "globalIndex": "err137",
       "pos": {
        "x": 234.44881999999996,
        "y": -547.65739
@@ -7263,7 +7308,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err137",
+        "globalIndex": "err138",
         "position": {
          "x": 243.50436,
          "y": -547.5588899999999
@@ -7283,7 +7328,7 @@
       "objs": [
        "eb3abb2f8b9f38cbe13"
       ],
-      "globalIndex": "err137",
+      "globalIndex": "err138",
       "pos": {
        "x": 243.50436,
        "y": -547.5588899999999
@@ -7308,7 +7353,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err138",
+        "globalIndex": "err139",
         "position": {
          "x": 271.94881999999996,
          "y": -472.65739
@@ -7328,7 +7373,7 @@
       "objs": [
        "eada8c084d062727e14"
       ],
-      "globalIndex": "err138",
+      "globalIndex": "err139",
       "pos": {
        "x": 271.94881999999996,
        "y": -472.65739
@@ -7353,7 +7398,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err139",
+        "globalIndex": "err140",
         "position": {
          "x": 281.00435999999996,
          "y": -472.5588900000001
@@ -7373,7 +7418,7 @@
       "objs": [
        "8677a3a87701a259e13"
       ],
-      "globalIndex": "err139",
+      "globalIndex": "err140",
       "pos": {
        "x": 281.00435999999996,
        "y": -472.5588900000001
@@ -7398,7 +7443,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err140",
+        "globalIndex": "err141",
         "position": {
          "x": 346.94881999999996,
          "y": -472.65739
@@ -7418,7 +7463,7 @@
       "objs": [
        "af011af91c2a371ee14"
       ],
-      "globalIndex": "err140",
+      "globalIndex": "err141",
       "pos": {
        "x": 346.94881999999996,
        "y": -472.65739
@@ -7443,7 +7488,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err141",
+        "globalIndex": "err142",
         "position": {
          "x": 356.00435999999996,
          "y": -472.5588900000001
@@ -7463,7 +7508,7 @@
       "objs": [
        "24f874bab1737470e13"
       ],
-      "globalIndex": "err141",
+      "globalIndex": "err142",
       "pos": {
        "x": 356.00435999999996,
        "y": -472.5588900000001
@@ -7488,7 +7533,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err142",
+        "globalIndex": "err143",
         "position": {
          "x": 271.94881999999996,
          "y": -397.65738999999996
@@ -7508,7 +7553,7 @@
       "objs": [
        "ea6f26c5038b3d69e14"
       ],
-      "globalIndex": "err142",
+      "globalIndex": "err143",
       "pos": {
        "x": 271.94881999999996,
        "y": -397.65738999999996
@@ -7533,7 +7578,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err143",
+        "globalIndex": "err144",
         "position": {
          "x": 281.00435999999996,
          "y": -397.5588900000001
@@ -7553,7 +7598,7 @@
       "objs": [
        "41c2617ff22c6e3ce13"
       ],
-      "globalIndex": "err143",
+      "globalIndex": "err144",
       "pos": {
        "x": 281.00435999999996,
        "y": -397.5588900000001
@@ -7578,7 +7623,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err144",
+        "globalIndex": "err145",
         "position": {
          "x": 271.94881999999996,
          "y": -322.65738999999996
@@ -7598,7 +7643,7 @@
       "objs": [
        "47f32fd9add74ec8e14"
       ],
-      "globalIndex": "err144",
+      "globalIndex": "err145",
       "pos": {
        "x": 271.94881999999996,
        "y": -322.65738999999996
@@ -7623,7 +7668,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err145",
+        "globalIndex": "err146",
         "position": {
          "x": 281.00435999999996,
          "y": -322.5588900000001
@@ -7643,7 +7688,7 @@
       "objs": [
        "4b6322402e400b33e13"
       ],
-      "globalIndex": "err145",
+      "globalIndex": "err146",
       "pos": {
        "x": 281.00435999999996,
        "y": -322.5588900000001
@@ -7668,7 +7713,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err146",
+        "globalIndex": "err147",
         "position": {
          "x": 384.44881999999996,
          "y": -164.98022000000003
@@ -7688,7 +7733,7 @@
       "objs": [
        "52ee9a52a0e7f22de14"
       ],
-      "globalIndex": "err146",
+      "globalIndex": "err147",
       "pos": {
        "x": 384.44881999999996,
        "y": -164.98022000000003
@@ -7713,7 +7758,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err147",
+        "globalIndex": "err148",
         "position": {
          "x": 393.50436,
          "y": -164.88172
@@ -7733,7 +7778,7 @@
       "objs": [
        "b64cc1fe22274f49e13"
       ],
-      "globalIndex": "err147",
+      "globalIndex": "err148",
       "pos": {
        "x": 393.50436,
        "y": -164.88172
@@ -7758,7 +7803,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err148",
+        "globalIndex": "err149",
         "position": {
          "x": 421.94881999999996,
          "y": -510.15739
@@ -7778,7 +7823,7 @@
       "objs": [
        "f09adcd000cfc7afe14"
       ],
-      "globalIndex": "err148",
+      "globalIndex": "err149",
       "pos": {
        "x": 421.94881999999996,
        "y": -510.15739
@@ -7803,7 +7848,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err149",
+        "globalIndex": "err150",
         "position": {
          "x": 431.00435999999996,
          "y": -510.0588899999999
@@ -7823,7 +7868,7 @@
       "objs": [
        "6189df6e151348d7e13"
       ],
-      "globalIndex": "err149",
+      "globalIndex": "err150",
       "pos": {
        "x": 431.00435999999996,
        "y": -510.0588899999999
@@ -7848,7 +7893,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err150",
+        "globalIndex": "err151",
         "position": {
          "x": 421.94881999999996,
          "y": -247.65738999999996
@@ -7868,7 +7913,7 @@
       "objs": [
        "c03e89988b8548ece14"
       ],
-      "globalIndex": "err150",
+      "globalIndex": "err151",
       "pos": {
        "x": 421.94881999999996,
        "y": -247.65738999999996
@@ -7893,7 +7938,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err151",
+        "globalIndex": "err152",
         "position": {
          "x": 431.00435999999996,
          "y": -247.55889
@@ -7913,7 +7958,7 @@
       "objs": [
        "8cb58244556c8013e13"
       ],
-      "globalIndex": "err151",
+      "globalIndex": "err152",
       "pos": {
        "x": 431.00435999999996,
        "y": -247.55889
@@ -7938,7 +7983,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err152",
+        "globalIndex": "err153",
         "position": {
          "x": 421.94881999999996,
          "y": -397.65738999999996
@@ -7958,7 +8003,7 @@
       "objs": [
        "c91cb2a5c639645fe14"
       ],
-      "globalIndex": "err152",
+      "globalIndex": "err153",
       "pos": {
        "x": 421.94881999999996,
        "y": -397.65738999999996
@@ -7983,7 +8028,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err153",
+        "globalIndex": "err154",
         "position": {
          "x": 431.00435999999996,
          "y": -397.5588900000001
@@ -8003,7 +8048,7 @@
       "objs": [
        "32ab77d5534ecc59e13"
       ],
-      "globalIndex": "err153",
+      "globalIndex": "err154",
       "pos": {
        "x": 431.00435999999996,
        "y": -397.5588900000001
@@ -8028,7 +8073,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err154",
+        "globalIndex": "err155",
         "position": {
          "x": 346.94881999999996,
          "y": -247.65738999999996
@@ -8048,7 +8093,7 @@
       "objs": [
        "b8c0b5d2fa40562ee14"
       ],
-      "globalIndex": "err154",
+      "globalIndex": "err155",
       "pos": {
        "x": 346.94881999999996,
        "y": -247.65738999999996
@@ -8073,7 +8118,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err155",
+        "globalIndex": "err156",
         "position": {
          "x": 356.00435999999996,
          "y": -247.55889
@@ -8093,7 +8138,7 @@
       "objs": [
        "b3c2f6e465df64a7e13"
       ],
-      "globalIndex": "err155",
+      "globalIndex": "err156",
       "pos": {
        "x": 356.00435999999996,
        "y": -247.55889
@@ -8118,7 +8163,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err156",
+        "globalIndex": "err157",
         "position": {
          "x": 346.94881999999996,
          "y": -397.65738999999996
@@ -8138,7 +8183,7 @@
       "objs": [
        "0e230c25556292dce14"
       ],
-      "globalIndex": "err156",
+      "globalIndex": "err157",
       "pos": {
        "x": 346.94881999999996,
        "y": -397.65738999999996
@@ -8163,7 +8208,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err157",
+        "globalIndex": "err158",
         "position": {
          "x": 356.00435999999996,
          "y": -397.5588900000001
@@ -8183,7 +8228,7 @@
       "objs": [
        "a8d47af106998d16e13"
       ],
-      "globalIndex": "err157",
+      "globalIndex": "err158",
       "pos": {
        "x": 356.00435999999996,
        "y": -397.5588900000001
@@ -8208,7 +8253,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err158",
+        "globalIndex": "err159",
         "position": {
          "x": 271.94881999999996,
          "y": -247.65738999999996
@@ -8228,7 +8273,7 @@
       "objs": [
        "ea221dad048e2b1ee14"
       ],
-      "globalIndex": "err158",
+      "globalIndex": "err159",
       "pos": {
        "x": 271.94881999999996,
        "y": -247.65738999999996
@@ -8253,7 +8298,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err159",
+        "globalIndex": "err160",
         "position": {
          "x": 281.00435999999996,
          "y": -247.55888999999996
@@ -8273,7 +8318,7 @@
       "objs": [
        "bcba3a8f486b9729e13"
       ],
-      "globalIndex": "err159",
+      "globalIndex": "err160",
       "pos": {
        "x": 281.00435999999996,
        "y": -247.55888999999996
@@ -8298,7 +8343,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err160",
+        "globalIndex": "err161",
         "position": {
          "x": 421.94881999999996,
          "y": -322.65738999999996
@@ -8318,7 +8363,7 @@
       "objs": [
        "b87cb5aa814e7ff6e14"
       ],
-      "globalIndex": "err160",
+      "globalIndex": "err161",
       "pos": {
        "x": 421.94881999999996,
        "y": -322.65738999999996
@@ -8343,7 +8388,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err161",
+        "globalIndex": "err162",
         "position": {
          "x": 431.00435999999996,
          "y": -322.5588900000001
@@ -8363,7 +8408,7 @@
       "objs": [
        "e7865e31de6448d3e13"
       ],
-      "globalIndex": "err161",
+      "globalIndex": "err162",
       "pos": {
        "x": 431.00435999999996,
        "y": -322.5588900000001
@@ -8388,7 +8433,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err162",
+        "globalIndex": "err163",
         "position": {
          "x": 346.94881999999996,
          "y": -322.65738999999996
@@ -8408,7 +8453,7 @@
       "objs": [
        "a18bd172ddf311e5e14"
       ],
-      "globalIndex": "err162",
+      "globalIndex": "err163",
       "pos": {
        "x": 346.94881999999996,
        "y": -322.65738999999996
@@ -8433,7 +8478,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err163",
+        "globalIndex": "err164",
         "position": {
          "x": 356.00435999999996,
          "y": -322.5588900000001
@@ -8453,7 +8498,7 @@
       "objs": [
        "8e57a157521ec160e13"
       ],
-      "globalIndex": "err163",
+      "globalIndex": "err164",
       "pos": {
        "x": 356.00435999999996,
        "y": -322.5588900000001
@@ -8478,7 +8523,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err164",
+        "globalIndex": "err165",
         "position": {
          "x": 346.94881999999996,
          "y": -547.65739
@@ -8498,7 +8543,7 @@
       "objs": [
        "87e141fc8e85f00de14"
       ],
-      "globalIndex": "err164",
+      "globalIndex": "err165",
       "pos": {
        "x": 346.94881999999996,
        "y": -547.65739
@@ -8523,7 +8568,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err165",
+        "globalIndex": "err166",
         "position": {
          "x": 356.00435999999996,
          "y": -547.5588899999999
@@ -8543,55 +8588,10 @@
       "objs": [
        "41099ebf8f1836fae13"
       ],
-      "globalIndex": "err165",
+      "globalIndex": "err166",
       "pos": {
        "x": 356.00435999999996,
        "y": -547.5588899999999
-      },
-      "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
-     },
-     {
-      "visible": true,
-      "errorType": "Connection Error",
-      "errorObjType": "SMD Pad",
-      "ruleName": "Common",
-      "obj1": {
-       "typeName": "SMD Pad",
-       "suffix": "(GND): CMIC1_2"
-      },
-      "isFree": false,
-      "net": "GND",
-      "explanation": {
-       "str": "{obj1} is disconnected from other objects of the same network",
-       "param": {
-        "obj1": "Object 1",
-        "type": "ConnectError"
-       },
-       "errData": {
-        "globalIndex": "err166",
-        "position": {
-         "x": 89.76378,
-         "y": -23.228250000000003
-        },
-        "name": "Common",
-        "obj1": "efce070fafd32672e14",
-        "obj1Type": "SMD Pad",
-        "net": "GND",
-        "isFree": false,
-        "layerIds": [
-         1
-        ],
-        "errorType": "No Connection",
-        "obj1Suffix": "(GND): CMIC1_2"
-       }
-      },
-      "objs": [
-       "efce070fafd32672e14"
-      ],
-      "globalIndex": "err166",
-      "pos": {
-       "x": 89.76378,
-       "y": -23.228250000000003
       },
       "parentId": "DRCTab|_|Errors|_|Connection Error|_|GND"
      },
@@ -11131,96 +11131,6 @@
       "ruleName": "Common",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(3V3): MIC1_5"
-      },
-      "isFree": false,
-      "net": "3V3",
-      "explanation": {
-       "str": "{obj1} is disconnected from other objects of the same network",
-       "param": {
-        "obj1": "Object 1",
-        "type": "ConnectError"
-       },
-       "errData": {
-        "globalIndex": "err223",
-        "position": {
-         "x": 83.80416,
-         "y": -29.527749999999997
-        },
-        "name": "Common",
-        "obj1": "654bce332e561e7fe16",
-        "obj1Type": "SMD Pad",
-        "net": "3V3",
-        "isFree": false,
-        "layerIds": [
-         1
-        ],
-        "errorType": "No Connection",
-        "obj1Suffix": "(3V3): MIC1_5"
-       }
-      },
-      "objs": [
-       "654bce332e561e7fe16"
-      ],
-      "globalIndex": "err223",
-      "pos": {
-       "x": 83.80416,
-       "y": -29.527749999999997
-      },
-      "parentId": "DRCTab|_|Errors|_|Connection Error|_|3V3"
-     },
-     {
-      "visible": true,
-      "errorType": "Connection Error",
-      "errorObjType": "SMD Pad",
-      "ruleName": "Common",
-      "obj1": {
-       "typeName": "SMD Pad",
-       "suffix": "(3V3): CMIC1_1"
-      },
-      "isFree": false,
-      "net": "3V3",
-      "explanation": {
-       "str": "{obj1} is disconnected from other objects of the same network",
-       "param": {
-        "obj1": "Object 1",
-        "type": "ConnectError"
-       },
-       "errData": {
-        "globalIndex": "err224",
-        "position": {
-         "x": 89.76378,
-         "y": -28.740250000000003
-        },
-        "name": "Common",
-        "obj1": "efce070fafd32672e15",
-        "obj1Type": "SMD Pad",
-        "net": "3V3",
-        "isFree": false,
-        "layerIds": [
-         1
-        ],
-        "errorType": "No Connection",
-        "obj1Suffix": "(3V3): CMIC1_1"
-       }
-      },
-      "objs": [
-       "efce070fafd32672e15"
-      ],
-      "globalIndex": "err224",
-      "pos": {
-       "x": 89.76378,
-       "y": -28.740250000000003
-      },
-      "parentId": "DRCTab|_|Errors|_|Connection Error|_|3V3"
-     },
-     {
-      "visible": true,
-      "errorType": "Connection Error",
-      "errorObjType": "SMD Pad",
-      "ruleName": "Common",
-      "obj1": {
-       "typeName": "SMD Pad",
        "suffix": "(3V3): C1_1"
       },
       "isFree": false,
@@ -11232,7 +11142,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err225",
+        "globalIndex": "err223",
         "position": {
          "x": 43.7008,
          "y": -36.61417
@@ -11252,7 +11162,7 @@
       "objs": [
        "13ec9ac602f49d63e16"
       ],
-      "globalIndex": "err225",
+      "globalIndex": "err223",
       "pos": {
        "x": 43.7008,
        "y": -36.61417
@@ -11277,7 +11187,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err226",
+        "globalIndex": "err224",
         "position": {
          "x": 44.8818,
          "y": -43.70079
@@ -11297,7 +11207,7 @@
       "objs": [
        "2572fae18fb938d7e15"
       ],
-      "globalIndex": "err226",
+      "globalIndex": "err224",
       "pos": {
        "x": 44.8818,
        "y": -43.70079
@@ -11322,7 +11232,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err227",
+        "globalIndex": "err225",
         "position": {
          "x": 200.97101,
          "y": -74.40945
@@ -11342,7 +11252,7 @@
       "objs": [
        "5a138574ecb0c0f6e8"
       ],
-      "globalIndex": "err227",
+      "globalIndex": "err225",
       "pos": {
        "x": 200.97101,
        "y": -74.40945
@@ -11367,7 +11277,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err228",
+        "globalIndex": "err226",
         "position": {
          "x": 202.36220000000003,
          "y": -67.29362
@@ -11387,7 +11297,7 @@
       "objs": [
        "599143336d281af6e8"
       ],
-      "globalIndex": "err228",
+      "globalIndex": "err226",
       "pos": {
        "x": 202.36220000000003,
        "y": -67.29362
@@ -11412,7 +11322,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err229",
+        "globalIndex": "err227",
         "position": {
          "x": 48.326960000000014,
          "y": -51.77147000000001
@@ -11432,7 +11342,7 @@
       "objs": [
        "e0a400a1b7700b2ee55"
       ],
-      "globalIndex": "err229",
+      "globalIndex": "err227",
       "pos": {
        "x": 48.326960000000014,
        "y": -51.77147000000001
@@ -11457,7 +11367,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err230",
+        "globalIndex": "err228",
         "position": {
          "x": 192.51969,
          "y": -67.29362
@@ -11477,7 +11387,7 @@
       "objs": [
        "cf330ae9ea311d39e8"
       ],
-      "globalIndex": "err230",
+      "globalIndex": "err228",
       "pos": {
        "x": 192.51969,
        "y": -67.29362
@@ -11502,7 +11412,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err231",
+        "globalIndex": "err229",
         "position": {
          "x": 217.51943,
          "y": -100.77720999999998
@@ -11522,7 +11432,7 @@
       "objs": [
        "a9cc4ee5f0675d74e31"
       ],
-      "globalIndex": "err231",
+      "globalIndex": "err229",
       "pos": {
        "x": 217.51943,
        "y": -100.77720999999998
@@ -11547,7 +11457,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err232",
+        "globalIndex": "err230",
         "position": {
          "x": 225.38045999999997,
          "y": -94.48819
@@ -11567,7 +11477,7 @@
       "objs": [
        "9bdd4f705e0178d0e8"
       ],
-      "globalIndex": "err232",
+      "globalIndex": "err230",
       "pos": {
        "x": 225.38045999999997,
        "y": -94.48819
@@ -11592,7 +11502,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err233",
+        "globalIndex": "err231",
         "position": {
          "x": 192.91339,
          "y": -87.37236000000001
@@ -11612,7 +11522,7 @@
       "objs": [
        "823df943eb3255ace8"
       ],
-      "globalIndex": "err233",
+      "globalIndex": "err231",
       "pos": {
        "x": 192.91339,
        "y": -87.37236000000001
@@ -11637,7 +11547,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err234",
+        "globalIndex": "err232",
         "position": {
          "x": 201.96840999999998,
          "y": -94.48819
@@ -11657,7 +11567,7 @@
       "objs": [
        "1409cc59d9d2e63ae15"
       ],
-      "globalIndex": "err234",
+      "globalIndex": "err232",
       "pos": {
        "x": 201.96840999999998,
        "y": -94.48819
@@ -11682,7 +11592,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err235",
+        "globalIndex": "err233",
         "position": {
          "x": 213.58243,
          "y": -111.82121
@@ -11702,7 +11612,7 @@
       "objs": [
        "a9cc4ee5f0675d74e29"
       ],
-      "globalIndex": "err235",
+      "globalIndex": "err233",
       "pos": {
        "x": 213.58243,
        "y": -111.82121
@@ -11727,7 +11637,7 @@
         "type": "ConnectError"
        },
        "errData": {
-        "globalIndex": "err236",
+        "globalIndex": "err234",
         "position": {
          "x": 59.238719999999994,
          "y": -44.09449
@@ -11747,10 +11657,100 @@
       "objs": [
        "5a73e9911448152fe8"
       ],
-      "globalIndex": "err236",
+      "globalIndex": "err234",
       "pos": {
        "x": 59.238719999999994,
        "y": -44.09449
+      },
+      "parentId": "DRCTab|_|Errors|_|Connection Error|_|3V3"
+     },
+     {
+      "visible": true,
+      "errorType": "Connection Error",
+      "errorObjType": "SMD Pad",
+      "ruleName": "Common",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(3V3): CMIC1_1"
+      },
+      "isFree": false,
+      "net": "3V3",
+      "explanation": {
+       "str": "{obj1} is disconnected from other objects of the same network",
+       "param": {
+        "obj1": "Object 1",
+        "type": "ConnectError"
+       },
+       "errData": {
+        "globalIndex": "err235",
+        "position": {
+         "x": 89.76378,
+         "y": -28.740250000000003
+        },
+        "name": "Common",
+        "obj1": "efce070fafd32672e15",
+        "obj1Type": "SMD Pad",
+        "net": "3V3",
+        "isFree": false,
+        "layerIds": [
+         2
+        ],
+        "errorType": "No Connection",
+        "obj1Suffix": "(3V3): CMIC1_1"
+       }
+      },
+      "objs": [
+       "efce070fafd32672e15"
+      ],
+      "globalIndex": "err235",
+      "pos": {
+       "x": 89.76378,
+       "y": -28.740250000000003
+      },
+      "parentId": "DRCTab|_|Errors|_|Connection Error|_|3V3"
+     },
+     {
+      "visible": true,
+      "errorType": "Connection Error",
+      "errorObjType": "SMD Pad",
+      "ruleName": "Common",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(3V3): MIC1_5"
+      },
+      "isFree": false,
+      "net": "3V3",
+      "explanation": {
+       "str": "{obj1} is disconnected from other objects of the same network",
+       "param": {
+        "obj1": "Object 1",
+        "type": "ConnectError"
+       },
+       "errData": {
+        "globalIndex": "err236",
+        "position": {
+         "x": 73.67616000000001,
+         "y": -29.527749999999997
+        },
+        "name": "Common",
+        "obj1": "654bce332e561e7fe16",
+        "obj1Type": "SMD Pad",
+        "net": "3V3",
+        "isFree": false,
+        "layerIds": [
+         2
+        ],
+        "errorType": "No Connection",
+        "obj1Suffix": "(3V3): MIC1_5"
+       }
+      },
+      "objs": [
+       "654bce332e561e7fe16"
+      ],
+      "globalIndex": "err236",
+      "pos": {
+       "x": 73.67616000000001,
+       "y": -29.527749999999997
       },
       "parentId": "DRCTab|_|Errors|_|Connection Error|_|3V3"
      },
@@ -25657,7 +25657,7 @@
       "ruleName": "Common",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(MIC_WS): U1_5"
+       "suffix": "(MIC_WS): MIC1_1"
       },
       "isFree": false,
       "net": "MIC_WS",
@@ -25669,6 +25669,51 @@
        },
        "errData": {
         "globalIndex": "err530",
+        "position": {
+         "x": 73.67616000000001,
+         "y": -22.440749999999994
+        },
+        "name": "Common",
+        "obj1": "654bce332e561e7fe13",
+        "obj1Type": "SMD Pad",
+        "net": "MIC_WS",
+        "isFree": false,
+        "layerIds": [
+         2
+        ],
+        "errorType": "No Connection",
+        "obj1Suffix": "(MIC_WS): MIC1_1"
+       }
+      },
+      "objs": [
+       "654bce332e561e7fe13"
+      ],
+      "globalIndex": "err530",
+      "pos": {
+       "x": 73.67616000000001,
+       "y": -22.440749999999994
+      },
+      "parentId": "DRCTab|_|Errors|_|Connection Error|_|MIC_WS"
+     },
+     {
+      "visible": true,
+      "errorType": "Connection Error",
+      "errorObjType": "SMD Pad",
+      "ruleName": "Common",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(MIC_WS): U1_5"
+      },
+      "isFree": false,
+      "net": "MIC_WS",
+      "explanation": {
+       "str": "{obj1} is disconnected from other objects of the same network",
+       "param": {
+        "obj1": "Object 1",
+        "type": "ConnectError"
+       },
+       "errData": {
+        "globalIndex": "err531",
         "position": {
          "x": 63.32696,
          "y": -51.77147000000001
@@ -25688,55 +25733,10 @@
       "objs": [
        "e0a400a1b7700b2ee58"
       ],
-      "globalIndex": "err530",
+      "globalIndex": "err531",
       "pos": {
        "x": 63.32696,
        "y": -51.77147000000001
-      },
-      "parentId": "DRCTab|_|Errors|_|Connection Error|_|MIC_WS"
-     },
-     {
-      "visible": true,
-      "errorType": "Connection Error",
-      "errorObjType": "SMD Pad",
-      "ruleName": "Common",
-      "obj1": {
-       "typeName": "SMD Pad",
-       "suffix": "(MIC_WS): MIC1_1"
-      },
-      "isFree": false,
-      "net": "MIC_WS",
-      "explanation": {
-       "str": "{obj1} is disconnected from other objects of the same network",
-       "param": {
-        "obj1": "Object 1",
-        "type": "ConnectError"
-       },
-       "errData": {
-        "globalIndex": "err531",
-        "position": {
-         "x": 83.80416,
-         "y": -22.440749999999994
-        },
-        "name": "Common",
-        "obj1": "654bce332e561e7fe13",
-        "obj1Type": "SMD Pad",
-        "net": "MIC_WS",
-        "isFree": false,
-        "layerIds": [
-         1
-        ],
-        "errorType": "No Connection",
-        "obj1Suffix": "(MIC_WS): MIC1_1"
-       }
-      },
-      "objs": [
-       "654bce332e561e7fe13"
-      ],
-      "globalIndex": "err531",
-      "pos": {
-       "x": 83.80416,
-       "y": -22.440749999999994
       },
       "parentId": "DRCTab|_|Errors|_|Connection Error|_|MIC_WS"
      }
@@ -25756,7 +25756,7 @@
       "ruleName": "Common",
       "obj1": {
        "typeName": "SMD Pad",
-       "suffix": "(MIC_BCLK): U1_4"
+       "suffix": "(MIC_BCLK): MIC1_4"
       },
       "isFree": false,
       "net": "MIC_BCLK",
@@ -25768,6 +25768,51 @@
        },
        "errData": {
         "globalIndex": "err532",
+        "position": {
+         "x": 76.91216,
+         "y": -29.527749999999997
+        },
+        "name": "Common",
+        "obj1": "654bce332e561e7fe15",
+        "obj1Type": "SMD Pad",
+        "net": "MIC_BCLK",
+        "isFree": false,
+        "layerIds": [
+         2
+        ],
+        "errorType": "No Connection",
+        "obj1Suffix": "(MIC_BCLK): MIC1_4"
+       }
+      },
+      "objs": [
+       "654bce332e561e7fe15"
+      ],
+      "globalIndex": "err532",
+      "pos": {
+       "x": 76.91216,
+       "y": -29.527749999999997
+      },
+      "parentId": "DRCTab|_|Errors|_|Connection Error|_|MIC_BCLK"
+     },
+     {
+      "visible": true,
+      "errorType": "Connection Error",
+      "errorObjType": "SMD Pad",
+      "ruleName": "Common",
+      "obj1": {
+       "typeName": "SMD Pad",
+       "suffix": "(MIC_BCLK): U1_4"
+      },
+      "isFree": false,
+      "net": "MIC_BCLK",
+      "explanation": {
+       "str": "{obj1} is disconnected from other objects of the same network",
+       "param": {
+        "obj1": "Object 1",
+        "type": "ConnectError"
+       },
+       "errData": {
+        "globalIndex": "err533",
         "position": {
          "x": 58.32696000000001,
          "y": -51.77147000000001
@@ -25787,55 +25832,10 @@
       "objs": [
        "e0a400a1b7700b2ee57"
       ],
-      "globalIndex": "err532",
+      "globalIndex": "err533",
       "pos": {
        "x": 58.32696000000001,
        "y": -51.77147000000001
-      },
-      "parentId": "DRCTab|_|Errors|_|Connection Error|_|MIC_BCLK"
-     },
-     {
-      "visible": true,
-      "errorType": "Connection Error",
-      "errorObjType": "SMD Pad",
-      "ruleName": "Common",
-      "obj1": {
-       "typeName": "SMD Pad",
-       "suffix": "(MIC_BCLK): MIC1_4"
-      },
-      "isFree": false,
-      "net": "MIC_BCLK",
-      "explanation": {
-       "str": "{obj1} is disconnected from other objects of the same network",
-       "param": {
-        "obj1": "Object 1",
-        "type": "ConnectError"
-       },
-       "errData": {
-        "globalIndex": "err533",
-        "position": {
-         "x": 80.56816,
-         "y": -29.527749999999997
-        },
-        "name": "Common",
-        "obj1": "654bce332e561e7fe15",
-        "obj1Type": "SMD Pad",
-        "net": "MIC_BCLK",
-        "isFree": false,
-        "layerIds": [
-         1
-        ],
-        "errorType": "No Connection",
-        "obj1Suffix": "(MIC_BCLK): MIC1_4"
-       }
-      },
-      "objs": [
-       "654bce332e561e7fe15"
-      ],
-      "globalIndex": "err533",
-      "pos": {
-       "x": 80.56816,
-       "y": -29.527749999999997
       },
       "parentId": "DRCTab|_|Errors|_|Connection Error|_|MIC_BCLK"
      }
@@ -25869,7 +25869,7 @@
         "globalIndex": "err534",
         "position": {
          "x": 75.77416000000001,
-         "y": -35.43307
+         "y": -35.43307000000001
         },
         "name": "Common",
         "obj1": "405bc893ad243d0be8",
@@ -25877,7 +25877,7 @@
         "net": "MIC_SD",
         "isFree": false,
         "layerIds": [
-         1
+         2
         ],
         "errorType": "No Connection",
         "obj1Suffix": "(MIC_SD): RMIC1_1"
@@ -25889,7 +25889,7 @@
       "globalIndex": "err534",
       "pos": {
        "x": 75.77416000000001,
-       "y": -35.43307
+       "y": -35.43307000000001
       },
       "parentId": "DRCTab|_|Errors|_|Connection Error|_|MIC_SD"
      },
@@ -25913,7 +25913,7 @@
        "errData": {
         "globalIndex": "err535",
         "position": {
-         "x": 83.80416,
+         "x": 73.67616000000001,
          "y": -25.98375
         },
         "name": "Common",
@@ -25922,7 +25922,7 @@
         "net": "MIC_SD",
         "isFree": false,
         "layerIds": [
-         1
+         2
         ],
         "errorType": "No Connection",
         "obj1Suffix": "(MIC_SD): MIC1_6"
@@ -25933,7 +25933,7 @@
       ],
       "globalIndex": "err535",
       "pos": {
-       "x": 83.80416,
+       "x": 73.67616000000001,
        "y": -25.98375
       },
       "parentId": "DRCTab|_|Errors|_|Connection Error|_|MIC_SD"

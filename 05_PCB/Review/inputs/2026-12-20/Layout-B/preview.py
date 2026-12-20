@@ -104,7 +104,8 @@ for side in (1,2):
    for i in range(8):dot(37,15.61+i*2.54,.66,'#263d42')
   if k in ('U2','U3','U4','U5','U6','U7','U8','L1','L2'):txt(*pt(x,y),k,12,white)
  if side==1:
-  txt(*pt(20,4.2),'MIC1',19,white)
+  dot(19.214,6.6,.65,gold);dot(19.214,6.6,.3,bg)
+  txt(*pt(19.2,4.3),'PORT',15,white)
   for k,pair in g['stabilizers'].items():
    for x,y in pair:
     dot(x,y,2.55,'#ff9461');dot(x,y,2.15,'#15333d')
@@ -119,7 +120,7 @@ for side in (1,2):
   for x,y,label in [(22,65,'左侧电池仓'),(22,70,'板外预留')]:txt(*pt(x,y),label,25)
  else:
   dot(19.214,6.6,.65,gold);dot(19.214,6.6,.3,bg)
-  for x,y,s1 in [(57,4.7,'POWER'),(77,25,'U8'),(19.2,4.3,'PORT'),(48,36,'RGB')]:txt(*pt(x,y),s1,15,white)
+  for x,y,s1 in [(57,4.7,'POWER'),(77,25,'U8'),(20,4.3,'MIC1'),(48,36,'RGB')]:txt(*pt(x,y),s1,15,white)
 d.line((80,1675,2560,1675),'#b8c9cb',2)
-txt(80,1730,'板框 113 × 142 mm    /    正面 36 位（含 22 个测试点）   ·   背面 169 位    /    器件轮廓与孔槽简化示意，非生产图',31,anchor='lm')
+txt(80,1730,'板框 113 × 142 mm    /    正面 33 位（含 22 个测试点）   ·   背面 172 位    /    器件轮廓与孔槽简化示意，非生产图',31,anchor='lm')
 im.save(b/'Preview.png')

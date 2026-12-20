@@ -26,7 +26,7 @@ for k,pair in g['stabilizers'].items():
   assert math.dist([u,v],[x,y+sign*11.9] if k=='K16' else [x+sign*11.9,y])<.001
   for dx,dy in [(2,0),(0,2)]:
    assert min(math.dist(m,[u-dx,-v+dy,u+dx,-v-dy]) for m in marks)<.002
-assert actual['MIC1'][2:]==[1,180] and actual['CMIC1'][2]==actual['RMIC1'][2]==1
+assert actual['MIC1'][2:]==[2,0] and actual['CMIC1'][2]==actual['RMIC1'][2]==2
 print(len(actual),len(holes),len(paths),len(nets))
 for k,v in g['pos'].items():
  if any(abs(i-j)>.002 for i,j in zip(v,actual[k])):print(k,actual[k])
