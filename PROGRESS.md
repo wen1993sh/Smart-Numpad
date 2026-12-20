@@ -1,4 +1,5 @@
 # Smart Numpad 进度 · 2026-12-19
+> [R6 有条件通过 G2 申请](05_PCB/Review/G2-R6-Conditional-Request.md)已整理，待独立裁定。602096P 仅为样品候选，未批准结构预研、正式布局或接电。
 
 > 2026-12-20 [Review-14 保护策略](05_PCB/Review/Response-14-G2-R6.md) · 保留 R6，电池包负责独立硬切断，允许先动作，BAT_OK 仅辅助卸载。602096P 整包保护与恢复证据缺失，暂停采购，G2 未通过。
 
