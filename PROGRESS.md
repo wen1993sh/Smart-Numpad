@@ -1,5 +1,7 @@
 # Smart Numpad 进度 · 2026-12-19
-> [R6 有条件通过 G2 申请](05_PCB/Review/G2-R6-Conditional-Request.md)已整理，待独立裁定。602096P 仅为样品候选，未批准结构预研、正式布局或接电。
+
+> [Review-15 · R6-CR-01](05_PCB/Review/Review-15-G2-R6-Conditional-Ruling.md) 已认可包内硬保护与 BAT_OK 辅助卸载分工。G2 未通过，仅限 R6 非通电结构草案、运动干涉分析及绝缘假件试装。602096P 仅作候选，102 × 21 × 6.5 mm 仅供试摆。不得冻结坐标、采购、接电、布局或投板。RV13-07、RV20-02/03/04 仍待补证，变更须按裁定第 7 节回审。
+> [R6 有条件通过 G2 申请](05_PCB/Review/G2-R6-Conditional-Request.md)已获 Review-15 答复。
 
 > 2026-12-20 [Review-14 保护策略](05_PCB/Review/Response-14-G2-R6.md) · 保留 R6，电池包负责独立硬切断，允许先动作，BAT_OK 仅辅助卸载。602096P 整包保护与恢复证据缺失，暂停采购，G2 未通过。
 
