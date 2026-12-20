@@ -80,6 +80,15 @@
         "source": "",
         "version": "1797519143903",
         "updateTime": 1797519143903
+      },
+      "340a7e6886e9370b": {
+        "uuid": "340a7e6886e9370b",
+        "title": "08_Battery",
+        "schematic_uuid": "4c0de61f97332023",
+        "zIndex": 8,
+        "source": "",
+        "version": "1797690547356",
+        "updateTime": 1797690547356
       }
     },
     "pcbs": {
