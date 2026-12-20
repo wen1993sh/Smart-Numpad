@@ -1,0 +1,98 @@
+[
+  {
+    "file": "01_Core.esch2",
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "sha256": "F057CB17211C3C9FDF7F61C7116793F10644736D61D2EE706000E7D0A513F1B3"
+  },
+  {
+    "file": "02_USB_IO.esch2",
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "sha256": "9BAE83D7551AA303C799D5FAD488FED86DCD680D3BB9F2BDADD1BB0A569CEEBD"
+  },
+  {
+    "file": "03_Matrix.esch2",
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "sha256": "40D414E6FE938AEEA4E9FE0477E994699DDA4A97535BD7C337D280F726F9C23D"
+  },
+  {
+    "file": "04_RGB.esch2",
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "sha256": "5AC9B6C0E394B36E995D229EF2E558E54D592B08515E009B27534AB0F6A8834A"
+  },
+  {
+    "file": "05_Power.esch2",
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "sha256": "43BF17E877245AB9C098ABA34CA1ECEB9FE9BC71392DCB6EEFE4360484588906"
+  },
+  {
+    "file": "06_Guards.esch2",
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "sha256": "60B0B34AA51C9208E6C37A82D4F2F8A8648087ECDF37CE605F98F171577C8724"
+  },
+  {
+    "file": "07_Interlocks.esch2",
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "sha256": "FD33CC4A2DE1B1EEE1E24B2E7D2706C9BE817ED2DF45CC03BC904CBEE061064B"
+  },
+  {
+    "file": "08_Battery.esch2",
+    "summary": {
+      "error": 0,
+      "warning": 0,
+      "info": 1,
+      "byCode": {
+        "REF_UNVERIFIABLE": 1
+      }
+    },
+    "sha256": "7700D462CD66DB12114A01612EED2917E445B142FBCF4BAFFED2C5A09AEEB032"
+  }
+]

@@ -1,0 +1,13 @@
+205 parts 567 pins 550 connected 115 nets. R4 delta and Protel OK
+Native BOM and assembly checked
+179 ERC objects explained; gate False
+196 rise nom corners V 3.5725 3.896 stress V 3.3488 4.1244 tau_max ms 78.914
+196 fall nom corners V 3.3574 3.7539 stress V 3.1337 3.9824 tau_max ms 78.914
+4.2 -> 3.3 crossing ms not guaranteed
+4.2 -> 3.2 crossing ms not guaranteed
+4.2 -> 3.0 crossing ms 173.203
+20 rise nom corners V 3.6208 3.9494 stress V 3.5709 4.0005 tau_max ms 7.944
+20 fall nom corners V 3.4013 3.8045 stress V 3.3514 3.8556 tau_max ms 7.944
+4.2 -> 3.3 crossing ms 22.743
+4.2 -> 3.2 crossing ms 14.997
+4.2 -> 3.0 crossing ms 9.757
