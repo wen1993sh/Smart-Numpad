@@ -1,5 +1,7 @@
 # Smart Numpad 进度 · 2026-12-20
 
+> [第三阶段 R2 复审包](05_PCB/Review/inputs/2026-12-20/Route-Power-USB-R2/README.md) · 按 [Review-20](05_PCB/Review/Review-20-G3-Route-Power-USB-R1.md) 调整 U4.5 渐宽引出、U4.4 回流及 UV_REF 保护。已重开复测，严格 DRC 未通过，318 条未连接涉及 66 网，另有 4 条原有间距报警。二维铜片自热仅相对 L2，热与六孔分流未签核。待复审决定能否进入第四阶段，禁止投板、接电。以下为历史。
+
 > [第三阶段 R1 复审包](05_PCB/Review/inputs/2026-12-20/Route-Power-USB-R1/README.md) · 已按 [Review-19](05_PCB/Review/Review-19-G3-Route-Power-USB.md) 重布六项，待复审决定能否进入第四阶段。重开后严格 DRC 未通过，317 条未连接涉及 66 网，另有 4 条 U3/J1 既有报警。穿体 20 → 1，仅余 U1 地焊盘。U2、U4 短颈热风险待核，禁止投板、接电。以下为历史。
 
 > [第三阶段电源与 USB 布线](05_PCB/Review/inputs/2026-12-20/Route-Power-USB/README.md) · [Review-18](05_PCB/Review/Review-18-G3-Layout-D.md) 有条件放行布线。已校正底面角度，保存重开后 49/115 网连通。严格 DRC 未通过，余 66 网、4 项封装间距报警。待复核回流、USB 阻抗和布线质量，再做信号、覆铜与 G3 验收。未放行投板或接电。以下为历史。
