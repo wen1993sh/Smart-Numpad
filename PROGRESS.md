@@ -1,4 +1,6 @@
-# Smart Numpad 进度 · 2026-12-20
+# Smart Numpad 进度 · 2026-12-21
+
+> [第四阶段信号试布 A](05_PCB/Review/inputs/2026-12-21/Route-Signal-A/README.md) · Review-21 放行 R2 后新增连通 51 网，累计 100/115。严格 DRC 未通过，182 条未连接及 4 条同封装间距报警。14 个信号网及 GND 未闭合。待增量审查两处 5V_LED 支路及 U1 出线方案。未进入第五阶段，禁止投板、接电。以下为历史。
 
 > [第三阶段 R2 复审包](05_PCB/Review/inputs/2026-12-20/Route-Power-USB-R2/README.md) · 按 [Review-20](05_PCB/Review/Review-20-G3-Route-Power-USB-R1.md) 调整 U4.5 渐宽引出、U4.4 回流及 UV_REF 保护。已重开复测，严格 DRC 未通过，318 条未连接涉及 66 网，另有 4 条原有间距报警。二维铜片自热仅相对 L2，热与六孔分流未签核。待复审决定能否进入第四阶段，禁止投板、接电。以下为历史。
 
